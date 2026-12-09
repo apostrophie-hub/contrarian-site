@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contrarian Design</title>
-<meta name="claude:search" content="One page website for Contrarian Design, a small web design studio with a bold, square cornered brand. An orange hero holds a giant black CONTRARIAN wordmark whose RAR letters face each other, and visitors can click any letter to flip it. Below are a manifesto, four real websites shown as one of one editions that scroll on hover, two flat price packages, a four step process, a project brief form that writes an email, and an FAQ. Black, paper and orange studio portfolio with a slash bar emblem.">
+<meta name="claude:search" content="One page website for Contrarian Design, a small web design studio with a bold, square cornered brand. An orange hero holds a giant black CONTRARIAN wordmark whose RAR letters face each other, and visitors can click any letter to flip it. Below are a manifesto, four real websites shown as one of one editions that scroll on hover, two flat price packages, a four step process, a project brief form that sends straight to the studio, and an FAQ. Black, paper and orange studio portfolio with a slash bar emblem.">
 <meta name="description" content="Custom websites for small businesses and founders. $500 landing page in 3 business days. $1,000 full site in 5. Every site one of one.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ff4a1c'/%3E%3Cpath fill='%230f0e0d' d='M12 12h7l12 40h-7zM24 12h7l12 40h-7zM36 12h7l12 40h-7z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -217,7 +217,7 @@ a.scr:focus-visible{outline-offset:-4px}
 <h2 style="margin-bottom:clamp(36px,5vw,64px)">I'm sold. What happens <em>next?</em></h2>
 <div class="steps">
 <div class="step"><div class="d">01</div><h3>Send the brief</h3><p class="mute">Two minutes. Tell us what you sell and what the site has to do.</p></div>
-<div class="step"><div class="d">02</div><h3>Lock the date</h3><p class="mute">We confirm the package, the price and your launch day.</p></div>
+<div class="step"><div class="d">02</div><h3>Lock the date</h3><p class="mute">We confirm your package and launch day. You pay to lock it.</p></div>
 <div class="step"><div class="d">03</div><h3>We make trouble</h3><p class="mute">Your site gets designed from a blank page and built for every screen.</p></div>
 <div class="step"><div class="d">04</div><h3>You launch</h3><p class="mute">Day 3 or day 5. Your one of one is ready to go live.</p></div>
 </div>
@@ -246,6 +246,8 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}legend{font-weight:600
 .out .acts{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .sm{min-height:48px;padding:0 18px;font:700 15px "Inter Tight",sans-serif;border:2px solid var(--paper);background:none;color:var(--paper);cursor:pointer}
 .err{color:#ff9b80;font-size:15px;min-height:1em}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ok{display:none;border:2px solid var(--red);padding:22px;background:#1b1917;margin-top:28px}.ok.on{display:grid;gap:10px}.ok h3{font-size:clamp(28px,3vw,40px)}
 .dark :focus-visible{outline-color:var(--paper)}
 @media(max-width:900px){.bgrid{grid-template-columns:1fr}}@media(max-width:560px){.two,.pk{grid-template-columns:1fr}}
 </style>
@@ -253,11 +255,14 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}legend{font-weight:600
 <div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true" style="color:var(--paper)"><use href="#grain"/></svg>05 / Start</span><span>Two minutes, tops</span></div>
 <div class="bgrid">
 <div><h2>Start your <em>brief.</em></h2>
-<p class="lede mute">Fill this in and we'll get everything we need to confirm your package, price and launch day. No account. No sales call required.</p>
+<p class="lede mute">Fill this in. Your price, payment link and launch date land in your inbox in minutes. No account. No sales call.</p>
 <p class="lede mute">Rather just email? <a href="mailto:jason@apostrophie.org">jason@apostrophie.org</a></p></div>
 <form id="f" novalidate>
 <div class="two"><label><span>Your name <b class="req" aria-hidden="true">*</b></span><input id="nm" name="nm" autocomplete="name" required></label>
 <label><span>Business name <b class="req" aria-hidden="true">*</b></span><input id="bz" name="bz" autocomplete="organization" required></label></div>
+<div class="two"><label><span>Your email <b class="req" aria-hidden="true">*</b></span><input id="em" name="em" type="email" autocomplete="email" inputmode="email" required></label>
+<label>Current website (if you have one)<input id="ur" name="ur" type="url" inputmode="url" placeholder="https://"></label></div>
+<label class="hp" aria-hidden="true">Company fax<input id="hp" name="company_fax" tabindex="-1" autocomplete="off"></label>
 <fieldset><legend>Package</legend><div class="pk">
 <label><input type="radio" name="pk" value="Landing page, $500, 3 business days" checked><span>Landing page<small>$500 · 3 days</small></span></label>
 <label><input type="radio" name="pk" value="Full site, $1,000, 5 business days"><span>Full site<small>$1,000 · 5 days</small></span></label>
@@ -265,11 +270,14 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}legend{font-weight:600
 </div></fieldset>
 <div class="two"><label>The site's main job<select id="gl" name="gl"><option>Get calls or inquiries</option><option>Take bookings</option><option>Sell products</option><option>Collect sign ups</option><option>Look legit when people search us</option><option>Launch something new</option></select></label>
 <label>When do you need it?<select id="dl" name="dl"><option>As soon as possible</option><option>Within 2 weeks</option><option>This month</option><option>Just exploring</option></select></label></div>
-<label>Current website (if you have one)<input id="ur" name="ur" type="url" inputmode="url" placeholder="https://"></label>
 <label><span>What do you sell, and who buys it? <b class="req" aria-hidden="true">*</b></span><textarea id="nt" name="nt" required placeholder="We bake sourdough for the neighborhood and want preorders online."></textarea></label>
 <p class="err" id="er" role="alert"></p>
-<button class="btn" type="submit"><i>→</i>Build my brief</button>
+<button class="btn" type="submit" id="sb"><i>→</i><span id="sbt">Send my brief</span></button>
 </form>
+</div>
+<div class="ok" id="ok" role="status" aria-live="polite">
+<h3>Brief <em>sent.</em></h3>
+<p>Check your inbox. Your payment link and launch date are on the way. Nothing there in 5 minutes? Check spam, or email <a href="mailto:jason@apostrophie.org">jason@apostrophie.org</a>.</p>
 </div>
 <div class="out" id="out" aria-live="polite">
 <p><strong>Your brief is ready.</strong> Open it in your email app and hit send, or copy it and send it to jason@apostrophie.org. Nothing has been sent yet.</p>
@@ -297,6 +305,9 @@ details p{padding:0 0 24px;max-width:40em;color:var(--mute)}
 <details><summary>What do I need to send?</summary><p>Your brief, your logo if you have one, and the words and photos you want on the site. The clock starts when those are in.</p></details>
 <details><summary>Do you use templates?</summary><p>No. Every page starts blank. That's the whole point of the name.</p></details>
 <details><summary>What if I need more than 5 pages?</summary><p>Tell us in your brief. We'll quote it up front, before any work starts, so the price never surprises you.</p></details>
+<details><summary>How do I pay?</summary><p>By card, through Stripe. You pay in full to lock your launch date. The payment link comes in the reply to your brief.</p></details>
+<details><summary>Can I ask for changes?</summary><p>Yes. 1 round of changes before launch is included. Changes after launch are quoted flat, up front.</p></details>
+<details><summary>What do I own?</summary><p>All of it. The design, the code, the domain and the hosting are yours, in your name. At launch we hand everything over and walk away. No monthly fees to us.</p></details>
 </div></div>
 </div></section>
 
@@ -348,15 +359,25 @@ const ro=new ResizeObserver(fitEnd);ro.observe(document.getElementById("grid"));
 /* package buttons preselect */
 for(const x of document.querySelectorAll("[data-pkg]"))x.addEventListener("click",()=>{document.querySelectorAll('input[name=pk]')[x.dataset.pkg==="full"?1:0].checked=true});
 /* brief */
-const f=document.getElementById("f"),out=document.getElementById("out"),pv=document.getElementById("pv"),ml=document.getElementById("ml"),er=document.getElementById("er");
+/* ENDPOINT: the Google Apps Script web app URL. Empty means fall back to the email draft. */
+const ENDPOINT="";
+const f=document.getElementById("f"),out=document.getElementById("out"),ok=document.getElementById("ok"),pv=document.getElementById("pv"),ml=document.getElementById("ml"),er=document.getElementById("er"),sb=document.getElementById("sb"),sbt=document.getElementById("sbt");
+const motion=()=>matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth";
 let body="";
-f.addEventListener("submit",e=>{e.preventDefault();const v=id=>document.getElementById(id).value.trim();
-const miss=[["nm","your name"],["bz","your business name"],["nt","what you sell"]].filter(([id])=>!v(id));
+const fallback=()=>{out.classList.add("on");out.scrollIntoView({behavior:motion(),block:"nearest"})};
+f.addEventListener("submit",async e=>{e.preventDefault();const v=id=>document.getElementById(id).value.trim();
+const miss=[["nm","your name"],["bz","your business name"],["em","your email"],["nt","what you sell"]].filter(([id])=>!v(id));
 if(miss.length){er.textContent="Add "+miss.map(m=>m[1]).join(", ")+" and try again.";document.getElementById(miss[0][0]).focus();return}
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v("em"))){er.textContent="Check your email address and try again.";document.getElementById("em").focus();return}
 er.textContent="";const pk=f.querySelector("input[name=pk]:checked").value;
-body=`Hi Contrarian,\n\nName: ${v("nm")}\nBusiness: ${v("bz")}\nPackage: ${pk}\nMain job of the site: ${v("gl")}\nTiming: ${v("dl")}\nCurrent site: ${v("ur")||"None yet"}\n\nWhat we sell and who buys it:\n${v("nt")}\n`;
+body=`Hi Contrarian,\n\nName: ${v("nm")}\nEmail: ${v("em")}\nBusiness: ${v("bz")}\nPackage: ${pk}\nMain job of the site: ${v("gl")}\nTiming: ${v("dl")}\nCurrent site: ${v("ur")||"None yet"}\n\nWhat we sell and who buys it:\n${v("nt")}\n`;
 pv.textContent=body;ml.href="mailto:jason@apostrophie.org?subject="+encodeURIComponent("New brief: "+v("bz"))+"&body="+encodeURIComponent(body);
-out.classList.add("on");out.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"nearest"})});
+if(!ENDPOINT){fallback();return}
+sb.disabled=true;sbt.textContent="Sending...";
+try{await fetch(ENDPOINT,{method:"POST",mode:"no-cors",body:new URLSearchParams({nm:v("nm"),em:v("em"),bz:v("bz"),pk,gl:v("gl"),dl:v("dl"),ur:v("ur"),nt:v("nt"),company_fax:v("hp"),src:location.href})});
+f.hidden=true;ok.classList.add("on");ok.scrollIntoView({behavior:motion(),block:"nearest"})}
+catch(err){fallback()}
+finally{sb.disabled=false;sbt.textContent="Send my brief"}});
 document.getElementById("cp").addEventListener("click",async()=>{const s=document.getElementById("cs");try{await navigator.clipboard.writeText(body);s.textContent="Copied"}catch(err){s.textContent="Copy blocked here. Select the text above."}});
 }
 </script>
