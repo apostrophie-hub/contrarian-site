@@ -166,7 +166,7 @@ a.scr:focus-visible{outline-offset:-4px}
 <div class="whead"><h2>Every site, one of <em>one.</em></h2>
 <p><b>No templates. No repeats.</b>Each site below was designed from a blank page for one business, and it looks like nobody else. Hover a screen and it scrolls like the real thing.</p></div>
 <div class="grid" id="grid"></div>
-<div class="next"><div><span class="lab" style="color:var(--soft)">No. 007</span><h3>This edition is <em>open.</em></h3><p>The next one of one could be yours.</p></div><a class="btn" href="#brief"><i>→</i>Start your brief</a></div>
+<div class="next"><div><span class="lab" style="color:var(--soft)">No. 008</span><h3>This edition is <em>open.</em></h3><p>The next one of one could be yours.</p></div><a class="btn" href="#brief"><i>→</i>Start your brief</a></div>
 </div></section>
 
 <style>
@@ -350,7 +350,8 @@ const W=[
 {no:"003",n:"Brown Paper Doll",k:"Fashion blog",d:"A fashion and lifestyle blog with an illustrated paper doll masthead.",u:"brownpaperdoll.com",href:"https://brownpaperdoll.com/",img:"work/brownpaperdoll.jpg",alt:"Brown Paper Doll website header, illustrated paper doll with outfits around the logo",fit:1},
 {no:"004",n:"Apostrophie",k:"Holding company",d:"One wordmark on black. Nothing else, on purpose.",u:"apostrophie.org",href:"https://apostrophie.org/",img:"work/apostrophie.jpg",alt:"Apostrophie website, white serif wordmark centered on black",fit:1},
 {no:"005",n:"Garden Park Publishing",k:"Publisher",d:"A family run press with six imprints, from devotionals to kids' activity books. The site opens like a pop up book: the house rises off the pages into a quiet painted garden. Every imprint is a seed packet, every button goes straight to the shelf.",u:"gardenparkpublishing.com",href:"https://gardenparkpublishing.com/",img:"work/gardenpark.jpg?v=popup2",alt:"Garden Park Publishing website, the brick house standing on an open book in a painted rose garden with old oaks, foxgloves and a small stream, then the six imprints shown as seed packets"},
-{no:"006",n:"On The Way To Winning",k:"Story platform",d:"The stories of people, brands, businesses and organizations before they were winning.",u:"onthewaytowinning.com",href:"https://onthewaytowinning.com/",img:"work/otwtw.jpg",alt:"On The Way To Winning website, black and sand with the On The Way To Winning wordmark"}];
+{no:"006",n:"On The Way To Winning",k:"Story platform",d:"The stories of people, brands, businesses and organizations before they were winning.",u:"onthewaytowinning.com",href:"https://onthewaytowinning.com/",img:"work/otwtw.jpg",alt:"On The Way To Winning website, black and sand with the On The Way To Winning wordmark"},
+{no:"007",n:"Edgeproof",k:"Crypto trade intelligence",d:"A dark, quiet product site with a working demo. One trade, priced on 12 exchanges and chains, cheapest first. Visitors use the whole app on sample data before they join the waitlist.",u:"edgeproof.apostrophie.org",href:"https://edgeproof.apostrophie.org/",img:"work/edgeproof.jpg?v=1",alt:"Edgeproof website, near black with a blue accent, showing one crypto trade priced on 12 venues with the cheapest route in green"}];
 document.getElementById("grid").innerHTML=W.map(w=>{const img=`<img src="${w.img}" alt="${esc(w.alt)}" loading="lazy" class="${w.fit?"fit":""}"><span class="ed" aria-hidden="true">1/1</span>`;return `<article class="shot"${w.href?"":` tabindex="0"`} aria-label="${esc(w.n)}, edition ${w.no}">
 <div class="chrome" aria-hidden="true"><b></b><b></b><b></b><em>${esc(w.u)}</em></div>
 ${w.href?`<a class="scr" href="${w.href}" target="_blank" rel="noopener">${img}</a>`:`<div class="scr">${img}</div>`}
