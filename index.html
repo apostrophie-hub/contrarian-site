@@ -150,6 +150,8 @@ nav :focus-visible{outline-color:var(--paper)}
 a.scr:focus-visible{outline-offset:-4px}
 .scr img{position:absolute;left:0;top:0;width:100%;height:auto;display:block;transition:transform 4.5s cubic-bezier(.45,0,.2,1)}
 .scr img.fit{height:100%;object-fit:cover;object-position:top center}
+.scr video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s ease}
+.scr video.on{opacity:1}
 .shot:hover .scr img,.shot:focus-within .scr img{transform:translateY(var(--end,0px))}
 .ed{position:absolute;right:0;top:0;background:var(--red);color:var(--ink);font:400 22px/1 "Anton",sans-serif;padding:10px 12px}
 .cap{display:grid;grid-template-columns:1fr auto;gap:6px 16px;padding:18px 20px 20px;border-top:2px solid var(--ink);align-items:start}
@@ -348,17 +350,28 @@ const W=[
 {no:"001",n:"Made of Moments",k:"Gift concierge",d:"Birthdays, holidays and just because gifts, planned, wrapped and delivered across Greater Atlanta.",u:"madeofmomentsgifting.com",href:"https://madeofmomentsgifting.com/",img:"work/madeofmoments.jpg",alt:"Made of Moments website, soft blue gift concierge design with a bow crest logo and gallery"},
 {no:"002",n:"Six Figs",k:"Job board",d:"Jobs that pay $100K or more, with the pay shown up front on every listing.",u:"sixfigs",href:"",img:"work/sixfigs.jpg",alt:"Six Figs website, black and lime job board with salary chart and listings"},
 {no:"003",n:"Brown Paper Doll",k:"Fashion blog",d:"A fashion and lifestyle blog with an illustrated paper doll masthead.",u:"brownpaperdoll.com",href:"https://brownpaperdoll.com/",img:"work/brownpaperdoll.jpg",alt:"Brown Paper Doll website header, illustrated paper doll with outfits around the logo",fit:1},
-{no:"004",n:"Apostrophie",k:"Holding company",d:"A holding company still being built, so the site breathes. Countless specks of light swirl slowly around a soft glowing cloud, edge to edge. No scroll, no menu. Just the wordmark and something alive behind it.",u:"apostrophie.org",href:"https://apostrophie.org/",img:"work/apostrophie.jpg?v=cloud5",alt:"Apostrophie website, white serif wordmark over a dark field of tiny violet and coral specks swirling around a soft glowing cloud",fit:1},
+{no:"004",n:"Apostrophie",k:"Venture holding company",d:"Home to a growing family of ventures in publishing, design and trading tools. The site says it without a word: countless specks of light swirl around a glowing core, the energy behind everything it builds. No scroll, no menu. Just the name.",u:"apostrophie.org",href:"https://apostrophie.org/",img:"work/apostrophie.jpg?v=hd1",vid:"work/apostrophie.mp4?v=1",alt:"Apostrophie website, white serif wordmark over a dark field of tiny violet and coral specks swirling around a soft glowing cloud",fit:1},
 {no:"005",n:"Garden Park Publishing",k:"Publisher",d:"A family run press with six imprints, from devotionals to kids' activity books. The site opens like a pop up book: the house rises off the pages into a quiet painted garden. Every imprint gets a framed bookplate, the Gospel Series stands in its own little bookcase, and every button goes straight to the shelf.",u:"gardenparkpublishing.com",href:"https://gardenparkpublishing.com/",img:"work/gardenpark.jpg?v=bookcase1",alt:"Garden Park Publishing website, the brick house standing on an open book in a painted rose garden, then the six imprints on framed bookplate cards, then the four Gospel Series word search books standing in a wooden bookcase"},
 {no:"006",n:"On The Way To Winning",k:"Story platform",d:"A home for the stories before the success. We rebuilt the official wordmark in layers, so the sand W settles in behind it and its rules run out to the edges of the screen. Four kinds of stories meet at a crossroads, the big line lights up word by word as you scroll, and the page ends on an open road with the W on the horizon.",u:"onthewaytowinning.com",href:"https://onthewaytowinning.com/",img:"work/otwtw.jpg?v=redesign1",alt:"On The Way To Winning website, the layered W wordmark on white, a black ticker, four story categories meeting at a crossroads around a black W sign, a black statement band, and a road running to the W on the horizon"},
 {no:"007",n:"Edgeproof",k:"Crypto trade intelligence",d:"A dark, quiet product site with a working demo. One trade, priced on 12 exchanges and chains, cheapest first. Visitors use the whole app on sample data before they join the waitlist.",u:"edgeproof.apostrophie.org",href:"https://edgeproof.apostrophie.org/",img:"work/edgeproof.jpg?v=2",alt:"Edgeproof website, near black with a blue accent, showing one crypto trade priced on 12 venues with the cheapest route in green"}];
-document.getElementById("grid").innerHTML=W.map(w=>{const img=`<img src="${w.img}" alt="${esc(w.alt)}" loading="lazy" class="${w.fit?"fit":""}"><span class="ed" aria-hidden="true">1/1</span>`;return `<article class="shot"${w.href?"":` tabindex="0"`} aria-label="${esc(w.n)}, edition ${w.no}">
+document.getElementById("grid").innerHTML=W.map(w=>{const img=`<img src="${w.img}" alt="${esc(w.alt)}" loading="lazy" class="${w.fit?"fit":""}">${w.vid?`<video muted loop playsinline preload="none" aria-hidden="true" data-src="${w.vid}"></video>`:""}<span class="ed" aria-hidden="true">1/1</span>`;return `<article class="shot"${w.href?"":` tabindex="0"`} aria-label="${esc(w.n)}, edition ${w.no}">
 <div class="chrome" aria-hidden="true"><b></b><b></b><b></b><em>${esc(w.u)}</em></div>
 ${w.href?`<a class="scr" href="${w.href}" target="_blank" rel="noopener">${img}</a>`:`<div class="scr">${img}</div>`}
 <div class="cap"><h3>${esc(w.n)}</h3><span class="lab">No. ${w.no}</span><p>${esc(w.k)}. ${esc(w.d)}</p>${w.href?`<a href="${w.href}" target="_blank" rel="noopener">Visit the site ↗</a>`:""}</div></article>`}).join("");
 const fitEnd=()=>{for(const s of document.querySelectorAll(".scr")){const im=s.querySelector("img");if(im.classList.contains("fit"))continue;const d=s.clientHeight-im.offsetHeight;s.style.setProperty("--end",Math.min(0,d)+"px")}};
 for(const im of document.querySelectorAll(".scr img"))im.addEventListener("load",fitEnd);
 const ro=new ResizeObserver(fitEnd);ro.observe(document.getElementById("grid"));
+/* live sites with motion: play their loop on hover or focus, and on touch screens while the card is on screen */
+const noMotion=matchMedia("(prefers-reduced-motion: reduce)");
+for(const v of document.querySelectorAll(".scr video")){
+const card=v.closest(".shot");
+const go=()=>{if(noMotion.matches)return;if(!v.getAttribute("src"))v.src=v.dataset.src;const p=v.play();if(p)p.catch(()=>{})};
+const stop=()=>{v.pause();v.classList.remove("on")};
+v.addEventListener("playing",()=>v.classList.add("on"));
+card.addEventListener("mouseenter",go);card.addEventListener("mouseleave",stop);
+card.addEventListener("focusin",go);card.addEventListener("focusout",stop);
+if(matchMedia("(hover: none)").matches){const io=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?go():stop()},{threshold:.6});io.observe(card)}
+}
 /* package buttons preselect */
 for(const x of document.querySelectorAll("[data-pkg]"))x.addEventListener("click",()=>{document.querySelectorAll('input[name=pk]')[x.dataset.pkg==="full"?1:0].checked=true});
 /* brief */
