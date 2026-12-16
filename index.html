@@ -167,7 +167,7 @@ a.scr:focus-visible{outline-offset:-4px}
 <section class="band" id="work"><div class="wrap">
 <div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>02 / The work</span><span>Prove it</span></div>
 <div class="whead"><h2>Every site, one of <em>one.</em></h2>
-<p><b>No templates. No repeats.</b>Each site below was designed from a blank page for one business, and it looks like nobody else. Hover a screen and it scrolls like the real thing. One of them is a store: hover that one and a pencil sketch builds the room.</p></div>
+<p><b>No templates. No repeats.</b>Each site below was designed from a blank page for one business, and it looks like nobody else. Hover a screen and it scrolls like the real thing. One of them is a store: that one goes back to a pencil sketch and builds itself.</p></div>
 <div class="grid" id="grid"></div>
 <div class="next"><div><span class="lab" style="color:var(--soft)">No. 011</span><h3>This edition is <em>open.</em></h3><p>The next one of one could be yours.</p></div><a class="btn" href="#brief"><i>→</i>Start your brief</a></div>
 </div></section>
@@ -357,7 +357,7 @@ const W=[
 {no:"007",n:"Edgeproof",k:"Crypto trade intelligence",d:"A dark, quiet product site with a working demo. One trade, priced on 12 exchanges and chains, cheapest first. Visitors use the whole app on sample data before they join the waitlist.",u:"edgeproof.apostrophie.org",href:"https://edgeproof.apostrophie.org/",img:"work/edgeproof.jpg?v=2",alt:"Edgeproof website, near black with a blue accent, showing one crypto trade priced on 12 venues with the cheapest route in green"},
 {no:"008",n:"Six Figs",k:"Job board",d:"Media, marketing and advertising jobs that pay six figures. The pay sits up front on every listing, a live chart shows what each level earns, and every estimate shows its math. Search, filter, save and ask for an intro, all on one page.",u:"sixfigs.apostrophie.org",href:"https://sixfigs.apostrophie.org/",img:"work/sixfigs.jpg?v=live1",alt:"Six Figs website, black hero with the lime Six Figs logo, a find jobs that pay $100K+ headline, a search bar and a salary chart by level, then a list of roles with lime pay pills"},
 {no:"009",n:"JOT Social",k:"Growth studio",d:"Outcome based social for growth brands, on a site that behaves like the feed it sells. A goal ring fills as you scroll and pings at the end. The hero is a lock screen of results, the math is a sentence you fill in, creators watch their Bench card build as they apply, and the brief is a chat.",u:"jotsocialmedia.com",href:"https://jotsocialmedia.com/",img:"work/jotsocial.jpg?v=1",t:9,alt:"JOT Social website, a cobalt hero with a phone lock screen of results inside a pink goal ring, then an outcome receipt, a story viewer, a fill in the blanks calculator, six engine parts in rings, a trending list, an AI answer, a pink creators section with a live Bench card, pricing with speed rings, locked settings toggles, a DM thread and a brief written as a chat"},
-{no:"010",n:"Shellys London",k:"Store of the future",d:"A concept store for a British shoe icon that wanted people talking and through the door. It starts as a pencil sketch. Hover and the walls go up, the oak goes down, the shoes land and the lights come on.",u:"contrarian.apostrophie.org/work/shellys-london",href:"/work/shellys-london/",own:1,img:"work/shellyslondon.jpg?v=1",vid:"work/shellyslondon.mp4?v=1",alt:"Pencil sketch of the Shellys London concept store with orange notes: a shelf wall of platform shoes, a long black seat, glass cases and a tall column with the Shellys London logo",fit:1}];
+{no:"010",n:"Shellys London",k:"Store of the future",d:"A concept store for a British shoe icon that wanted people talking and through the door. Here is the finished design. Now watch it go back to a pencil sketch and build itself: walls up, oak down, shoes in, lights on.",u:"contrarian.apostrophie.org/work/shellys-london",href:"/work/shellys-london/",own:1,img:"work/shellyslondon.jpg?v=2",vid:"work/shellyslondon.mp4?v=2",alt:"The finished Shellys London concept store: a marble shelf wall of platform shoes, a long black tufted seat, glass cases with one bright orange pair, an oak chevron floor and a tall column with the Shellys London logo",fit:1}];
 document.getElementById("grid").innerHTML=W.map(w=>{const img=`<img src="${w.img}" alt="${esc(w.alt)}" loading="lazy" class="${w.fit?"fit":""}"${w.t?` style="transition-duration:${+w.t}s"`:""}>${w.vid?`<video muted loop playsinline preload="none" aria-hidden="true" data-src="${w.vid}"${w.own?" data-own":""}></video>`:""}<span class="ed" aria-hidden="true">1/1</span>`;return `<article class="shot"${w.href?"":` tabindex="0"`} aria-label="${esc(w.n)}, edition ${w.no}">
 <div class="chrome" aria-hidden="true"><b></b><b></b><b></b><em>${esc(w.u)}</em></div>
 ${w.href?`<a class="scr" href="${w.href}"${w.own?"":` target="_blank" rel="noopener"`}>${img}</a>`:`<div class="scr">${img}</div>`}
@@ -370,9 +370,11 @@ const ro=new ResizeObserver(fitEnd);ro.observe(document.getElementById("grid"));
 const noMotion=matchMedia("(prefers-reduced-motion: reduce)");
 for(const v of document.querySelectorAll(".scr video")){
 const card=v.closest(".shot");
-const own="own" in v.dataset;
-const go=()=>{if(noMotion.matches)return;if(!v.getAttribute("src"))v.src=v.dataset.src;if(own&&v.paused&&v.currentTime)v.currentTime=0;const p=v.play();if(p)p.catch(()=>{})};
-const stop=()=>{v.pause();v.classList.remove("on")};
+const own="own" in v.dataset;let wait=0;
+const go=()=>{if(noMotion.matches)return;if(!v.getAttribute("src"))v.src=v.dataset.src;clearTimeout(wait);
+/* finished work first, then the film from second zero. On a phone the finished picture holds a beat before the film starts */
+const run=()=>{const p=v.play();if(p)p.catch(()=>{})};if(!own||!v.paused){run();return}if(v.currentTime)v.currentTime=0;if(matchMedia("(hover: none)").matches)wait=setTimeout(run,1300);else run()};
+const stop=()=>{clearTimeout(wait);v.pause();v.classList.remove("on")};
 v.addEventListener("playing",()=>v.classList.add("on"));
 card.addEventListener("mouseenter",go);card.addEventListener("mouseleave",stop);
 card.addEventListener("focusin",go);card.addEventListener("focusout",stop);
