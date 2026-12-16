@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shellys London, store of the future | Contrarian Design</title>
-<meta name="description" content="How Contrarian designed a store of the future for Shellys London: the brief, the mood board, the palette, a sketch that turns into a store, the floor plan, the pieces and the light.">
+<meta name="description" content="How Contrarian designed a store of the future for Shellys London: the brief, 80 years of history in one sole, two mood boards, the palette, a sketch that turns into a store, the floor plan, the pieces, the light and the street.">
 <link rel="canonical" href="https://contrarian.apostrophie.org/work/shellys-london/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Shellys London, store of the future">
@@ -60,7 +60,7 @@ nav .go:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--paper)}n
 
 <nav aria-label="Main"><div class="wrap">
 <a class="mk" href="/" aria-label="Contrarian home"><svg viewBox="0 0 144 28" class="gr" aria-hidden="true" style="height:15px"><use href="#grain"/></svg><span>CONT<b>RA<i>R</i></b>IAN</span></a>
-<ul><li><a href="/#work">All work</a></li><li><a href="#mood">Mood</a></li><li><a href="#sketch">Sketch</a></li><li><a href="#light">Light</a></li></ul>
+<ul><li><a href="/#work">All work</a></li><li><a href="#story">Story</a></li><li><a href="#mood">Mood</a></li><li><a href="#sketch">Sketch</a></li><li><a href="#light">Light</a></li></ul>
 <a class="go" href="/#brief"><i>→</i>Start your brief</a>
 </div></nav>
 
@@ -101,16 +101,48 @@ nav .go:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--paper)}n
 <div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>1 / The brief</span><span>You write it. We read it twice.</span></div>
 <div class="two">
 <div><h2>Great shoes need a stage.</h2>
-<p class="lede" style="margin-top:28px">Shellys London has dressed loud feet for more than 50 years. When the brand came to us, the question was simple: what would make someone stop, walk in and pull out a phone?</p></div>
+<p class="lede" style="margin-top:28px">Shellys London has dressed loud feet since the 1940s. When the brand came to us, the question was simple: what would make someone stop, walk in and pull out a phone?</p></div>
 <div class="sheet"><dl>
 <div><dt>From</dt><dd>Shellys London</dd></div>
-<div><dt>Known for</dt><dd>Women's platform shoes and boots with British roots, including the Union Jack boots the Spice Girls made famous.</dd></div>
+<div><dt>Known for</dt><dd>Platform shoes and boots with British roots. One glitter Union Jack boot from about 1997 is now in Northampton Museum.</dd></div>
 <div><dt>They asked for</dt><dd class="loud">A modern store that gets people <u>talking</u> and gets them <u>through the door.</u></dd></div>
 <div><dt>We had to draw</dt><dd>Concept stores for global flagship locations, the mood behind them, and renderings real enough to walk into.</dd></div>
 <div><dt>Our one rule</dt><dd>No dead corners. Every piece earns a look, a seat or a photo.</dd></div>
 </dl></div>
 </div>
 </div></section>
+
+<style>
+.story{position:relative;height:660vh;background:#fbead3}
+.story .pin1{position:sticky;top:var(--nav);height:calc(100svh - var(--nav));overflow:hidden;background:var(--wall,#fbead3);color:var(--on,#0f0e0d)}
+.story video,.story .ph0{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+.eras{position:absolute;left:var(--pad);bottom:clamp(20px,4vh,48px);width:min(24.5vw,380px);display:grid}
+.eras div{grid-area:1/1;align-self:end;opacity:0;visibility:hidden;transition:opacity .28s,visibility .28s}.eras div.on{opacity:1;visibility:visible;transition-delay:.16s}
+.eras h3{font-size:clamp(30px,3.1vw,50px);line-height:1;margin-bottom:12px}.eras p{font-size:clamp(16px,1.25vw,19px);line-height:1.42;font-weight:500}
+.eras .yr{display:none}
+.soles{position:absolute;right:var(--pad);bottom:clamp(20px,4vh,48px);list-style:none;margin:0;padding:0;display:flex;flex-direction:column;align-items:flex-end;gap:3px}
+.soles button{display:flex;align-items:center;gap:12px;border:0;background:none;color:inherit;padding:0;cursor:pointer;min-height:26px;font:600 15px/1 "Inter Tight",sans-serif}
+.soles i{display:block;width:104px;height:18px;background:var(--m);opacity:0;transform:translateX(26px);transition:opacity .35s,transform .5s cubic-bezier(.2,.8,.2,1)}.soles .in i{opacity:1;transform:none}
+.soles button::after{content:"";position:absolute;right:0;width:104px;height:18px;border:1.5px solid currentColor;opacity:.32;pointer-events:none}
+.soles span{opacity:.62;transition:opacity .2s}.soles [aria-current=true] span,.soles button:hover span{opacity:1;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.story :focus-visible{outline-color:currentColor}
+@media(max-width:760px),(max-aspect-ratio:1/1){
+.story{height:560vh}.story video,.story .ph0{height:min(125vw,calc(100% - 218px));inset:0 0 auto 0;object-position:50% 62%;-webkit-mask:linear-gradient(#000 84%,transparent);mask:linear-gradient(#000 84%,transparent)}
+.eras{width:auto;right:calc(var(--pad) + 74px);bottom:18px;min-height:172px}.eras div{align-self:start}.eras h3{font-size:clamp(27px,7.6vw,38px);margin-bottom:8px}.eras p{font-size:16px}
+.soles{bottom:24px;gap:1px}.soles span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.soles i,.soles button::after{width:58px;height:15px}.soles button{min-height:24px}}
+@media(prefers-reduced-motion:reduce){.story{height:auto}.story .pin1{position:relative;top:0}}
+.src{font-size:15px;color:var(--mute);max-width:56em}
+</style>
+<section id="story"><div class="band" style="padding-bottom:clamp(36px,4vw,64px)"><div class="wrap">
+<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>2 / The story</span><span>You tell us where you came from.</span></div>
+<div class="mhead" style="margin:0"><h2>80 years. One sole.</h2><p class="lede">Before we drew a store, we studied the family. Shellys changed with every street scene, and every change left something behind. So we stacked it up. Scroll, and each era slides in under the boot.</p></div>
+</div></div>
+<div class="story" id="soleF" style="--wall:#fbead3;--on:#0f0e0d"><div class="pin1">
+<video id="soleV" muted playsinline preload="none" poster="img/sole-0.jpg?v=1" aria-label="A black patent Chelsea boot stands on a crepe sole. Layer by layer the sole grows: white rubber, black and white stripes, chrome studs, silver glitter, ribbed black rubber and, last, white marble for the store. The wall behind it changes color and year each time"></video>
+<div class="eras" id="eras"><div class=on><h3><span class="yr">1945. </span>It starts as a family shop.</h3><p>Winkle pickers, Chelsea boots and thick crepe soles for the Teddy Boys. The brand's own history puts the first shop on Carnaby Street.</p></div><div><h3><span class="yr">1965. </span>Women get the good shoes.</h3><p>Shellys puts the women of London in platforms and Chelsea boots. The way Shellys tells it, nobody did it sooner.</p></div><div><h3><span class="yr">1977. </span>The band walks in.</h3><p>The Jam dress sharp in black and white. Shellys supplies the shoes.</p></div><div><h3><span class="yr">1980. </span>Then the designers.</h3><p>Vivienne Westwood. Jean Paul Gaultier. Katharine Hamnett. John Richmond. Shellys works with all four.</p></div><div><h3><span class="yr">1997. </span>Platforms take the stage.</h3><p>The Spice Girls make them loud. One glitter boot that Shellys made around then is now in a museum.</p></div><div><h3><span class="yr">2012. </span>The brand starts over.</h3><p>A new creative director, a first online store, the same loud feet.</p></div><div><h3><span class="yr">Next. </span>Now it needs a room.</h3><p>Six layers of history and nowhere to stand on them. So the next layer is not a shoe. It is a store.</p></div></div>
+<ol class="soles" id="soles" reversed><li><button type="button" data-k="6" style="--m:linear-gradient(100deg,#f7f6f4 0 30%,#c6c9ce 31% 33%,#f4f3f1 34% 62%,#d5d7db 63% 64%,#f7f6f4 65%)" aria-current="false"><span>Next</span><i></i></button></li><li><button type="button" data-k="5" style="--m:repeating-linear-gradient(90deg,#1b1b1d 0 3px,#3a3a3d 3px 5px)" aria-current="false"><span>2012</span><i></i></button></li><li><button type="button" data-k="4" style="--m:radial-gradient(#fff 22%,transparent 24%) 0 0/5px 5px,radial-gradient(#8f949b 22%,transparent 24%) 2px 3px/5px 5px,#c9ccd1" aria-current="false"><span>1997</span><i></i></button></li><li><button type="button" data-k="3" style="--m:radial-gradient(circle at 50% 50%,#e9ebee 0 28%,#17171a 34%) 0 50%/10px 100%" aria-current="false"><span>1980</span><i></i></button></li><li><button type="button" data-k="2" style="--m:repeating-linear-gradient(90deg,#111 0 5px,#f4f2ee 5px 10px)" aria-current="false"><span>1977</span><i></i></button></li><li><button type="button" data-k="1" style="--m:#f4f2ee" aria-current="false"><span>1965</span><i></i></button></li><li><button type="button" data-k="0" style="--m:#c98f4c" class=in aria-current="true"><span>1945</span><i></i></button></li></ol>
+</div></div>
+</section>
 
 <style>
 .mood{background:#fff}
@@ -137,11 +169,27 @@ nav .go:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--paper)}n
 .says{grid-area:28/1/35/8;align-self:center}
 .says p{font:400 clamp(30px,3.1vw,44px)/1.02 "Anton",sans-serif;text-transform:uppercase;text-wrap:balance}
 @media(max-width:900px){.mhead{grid-template-columns:1fr}.wall{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:auto;gap:36px 18px;grid-auto-flow:dense}.pin,.says{grid-area:auto!important}.pin .im{height:auto;aspect-ratio:4/5}.pin::after{display:none}.pin .im{border-bottom:10px solid var(--ink)}.b,.d,.g{grid-column:1/-1!important}.b .im,.d .im{aspect-ratio:5/4}.g .im{aspect-ratio:25/16}.f .im{aspect-ratio:4/5}.pin figcaption{padding-top:14px;font-size:15px}.says{order:9;align-self:start}.says p{font-size:clamp(27px,7.4vw,44px)}}
+.bt h3{font-size:clamp(32px,4vw,56px)}.bt{margin-bottom:clamp(20px,2.4vw,32px)}.bt.two2{display:grid;grid-template-columns:1.3fr 1fr;gap:16px 56px;align-items:end;margin:clamp(56px,7vw,104px) 0 clamp(32px,4vw,56px)}
+.day3{display:grid;grid-template-columns:repeat(3,1fr);margin:0 calc(-1*var(--pad))}.day3 figure{margin:0;position:relative;overflow:hidden}.day3 img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform 1.6s cubic-bezier(.2,.7,.1,1)}.day3 figure:hover img{transform:scale(1.04)}
+.day3 figcaption{position:absolute;left:0;right:0;top:0;padding:clamp(16px,2vw,32px);font-size:clamp(15px,1.15vw,17px);line-height:1.4;font-weight:500;max-width:25em}.day3 b{display:block;font:400 clamp(24px,2.5vw,40px)/1 "Anton",sans-serif;text-transform:uppercase;margin-bottom:8px}.day3 em{font-style:normal;font-weight:700;display:block;margin-top:4px}.day3 em::before{content:"";display:inline-block;width:6px;height:.95em;background:var(--red);transform:skewX(16deg);margin:0 10px 0 3px;vertical-align:-.12em}
+.sws7{display:flex;height:clamp(28px,3.6vw,52px);margin:0 calc(-1*var(--pad))}.sws7 i{flex:1}
+@media(max-width:900px){.bt.two2{grid-template-columns:1fr}}
+@media(max-width:760px){.day3{grid-template-columns:1fr}}
 </style>
 <section class="band mood" id="mood"><div class="wrap">
-<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>2 / The mood</span><span>You point. We pin.</span></div>
+<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>3 / The mood</span><span>You point. We pin.</span></div>
 <div class="mhead"><h2>What does cool feel like?</h2>
-<p class="lede">Before we draw a wall, we find the feeling. Ours was part front row, part backstage: hard shine, black leather, bold stripes and one thing that should not be there. Then we asked what each picture would become in the room.</p></div>
+<p class="lede">Before we draw a wall, we find the feeling. This time we pinned two boards, and they did not agree. One was all daylight. The other came out at night. Then we asked what each picture would become in the room.</p></div>
+<div class="bt"><h3>Board one. Daylight.</h3></div>
+</div>
+<div class="day3">
+<figure><img loading="lazy" src="img/day-white.jpg?v=1" width="1200" height="1500" alt="A white boot on a ribbed white platform among a milk bottle, a teacup, eggs and a record, everything painted the same white"><figcaption><b>White out</b>Paint everything one white and only the shape is left.<em>Became the marble room</em></figcaption></figure>
+<figure><img loading="lazy" src="img/day-gold.jpg?v=1" width="1200" height="1500" alt="A silver glitter boot on a white platform beside a mirror ball, in front of two empty gold picture frames on a cream wall"><figcaption><b>The gold frame</b>Frame anything and people look twice.<em>Became the glass case at the door</em></figcaption></figure>
+<figure><img loading="lazy" src="img/day-soft.jpg?v=1" width="1200" height="1500" alt="A coral patent boot on a cream platform, on a coral plinth, with a cream arch and powder blue steps behind it"><figcaption><b>Something sweet</b>Powder blue, cream and one hit of coral.<em>Became the pop up light</em></figcaption></figure>
+</div>
+<div class="sws7" role="img" aria-label="The seven colors of board one: two pale grays, mid gray, charcoal, cream, powder blue and coral"><i style="background:#f2f2f2"></i><i style="background:#e4e4e4"></i><i style="background:#9b9b9b"></i><i style="background:#404040"></i><i style="background:#feedd9"></i><i style="background:#dde4ee"></i><i style="background:#ff8582"></i></div>
+<div class="wrap">
+<div class="bt two2"><h3>Board two. After dark.</h3><p class="lede">Part front row, part backstage: hard shine, black leather, bold stripes and one thing that should not be there.</p></div>
 <div class="wall">
 <figure class="pin a"><div class="im"><img loading="lazy" src="img/mood-platform.jpg?v=1" width="1000" height="1250" alt="A black patent loafer with a thick ribbed white platform, standing on white blocks"></div><figcaption><b>The platform</b>The sole is the star. Lift it and people look.<em>Became the stepped plinths</em></figcaption></figure>
 <figure class="pin b"><div class="im"><img loading="lazy" src="img/mood-stripe.jpg?v=1" width="1250" height="1000" alt="Folds of black and white striped fabric"></div><figcaption><b>The stripe</b>Black, white, no apology.<em>Became the palette</em></figcaption></figure>
@@ -151,7 +199,7 @@ nav .go:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--paper)}n
 <figure class="pin f"><div class="im"><img loading="lazy" src="img/mood-glass.jpg?v=1" width="1000" height="1000" alt="A black lace up platform boot floating on glass blocks over black marble"></div><figcaption><b>Boot on glass</b>Take away the table and the shoe floats.<em>Became the glass cases</em></figcaption></figure>
 <figure class="pin g"><div class="im"><img loading="lazy" src="img/mood-noir.jpg?v=1" width="1250" height="800" alt="Two bone white platform Mary Janes on steps of black marble with white veins"></div><figcaption><b>Black marble</b>Weight, under all that light.<em>Became the dark end of the palette</em></figcaption></figure>
 <figure class="pin h"><div class="im"><img loading="lazy" src="img/mood-ivy.jpg?v=1" width="1000" height="1250" alt="A wall of glossy green ivy"></div><figcaption><b>Something alive</b>We loved it. It did not need to be there.<em>Stayed on the board</em></figcaption></figure>
-<div class="says"><p>A mood board is not decoration. It is the first yes.</p></div>
+<div class="says"><p>Neither board won. That is why the store has a light switch.</p></div>
 </div>
 </div></section>
 
@@ -168,7 +216,7 @@ nav .go:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--paper)}n
 @media(max-width:760px){.stripes{flex-direction:column;height:820px}.stripes span{padding:16px}}
 </style>
 <section class="band pal" id="palette" style="padding-left:0;padding-right:0"><div class="wrap" style="padding:0 var(--pad);max-width:calc(1240px + 10vw)">
-<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>3 / The palette</span><span>You say yes or no. We cut.</span></div>
+<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>4 / The palette</span><span>You say yes or no. We cut.</span></div>
 <div class="mhead" style="margin:0"><h2>Wear the room like a shirt.</h2><p class="lede">Nine materials and one color, cut into the stripe Shellys already owned. Open a stripe to see what it does.</p></div></div>
 <div class="stripes" id="stripes">
 <button type="button" aria-expanded="true" style="background-image:url(img/mat-marble.jpg?v=1)"><span><b>White marble</b><small>The walls, the counter and the seat base. Quiet until you get close.</small></span></button>
@@ -201,7 +249,7 @@ nav .go:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--paper)}n
 @media(prefers-reduced-motion:reduce){.film{height:auto}.stick{position:static;height:auto}}
 </style>
 <section id="sketch" style="background:var(--paper)"><div class="band" style="padding-bottom:clamp(24px,3vw,48px)"><div class="wrap">
-<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>4 / The sketch</span><span>You watch it stand up.</span></div>
+<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>5 / The sketch</span><span>You watch it stand up.</span></div>
 <div class="mhead" style="margin:0"><h2>Then the pencil turns into a place.</h2><p class="lede">It starts on paper, notes and all. Scroll to build the store with us, or press play and let it build itself.</p></div>
 </div></div>
 <div class="film" id="film"><div class="stick">
@@ -225,7 +273,7 @@ nav .go:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--paper)}n
 @media(max-width:900px){.pgrid{grid-template-columns:1fr}}
 </style>
 <section class="band plan" id="plan"><div class="wrap">
-<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>5 / The plan</span><span>You walk it before it exists.</span></div>
+<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>6 / The plan</span><span>You walk it before it exists.</span></div>
 <div class="pgrid">
 <div class="pmap"><img loading="lazy" src="img/plan.jpg?v=1" width="1400" height="1400" alt="The store seen from above: a glass case at the front, a lit column on the right, a black leather seat in the middle, a counter and a marble shelf wall at the back">
 <svg viewBox="0 0 1400 1400" aria-hidden="true"><path id="route" class="route" pathLength="1" d="M100 1337L577 1337L940 1337L940 1273L1124 1273L940 1273L940 1053L940 244L940 489L504 489L504 791L455 791L455 475"/><g class="stop"><rect x="550" y="1310" width="54" height="54"/><text x="577" y="1350">1</text></g><g class="stop"><rect x="1097" y="1246" width="54" height="54"/><text x="1124" y="1286">2</text></g><g class="stop"><rect x="913" y="1026" width="54" height="54"/><text x="940" y="1066">3</text></g><g class="stop"><rect x="913" y="217" width="54" height="54"/><text x="940" y="257">4</text></g><g class="stop"><rect x="477" y="764" width="54" height="54"/><text x="504" y="804">5</text></g><g class="stop"><rect x="428" y="448" width="54" height="54"/><text x="455" y="488">6</text></g></svg></div>
@@ -254,7 +302,7 @@ nav .go:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--paper)}n
 @media(max-width:760px){.pc,.pc:nth-child(4n+2),.pc:nth-child(4n+3){grid-column:1/-1}.pc:nth-child(n) .sw{aspect-ratio:16/11}}
 </style>
 <section class="band pieces" id="pieces"><div class="wrap">
-<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>6 / The pieces</span><span>You ask for one more. We draw it.</span></div>
+<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>7 / The pieces</span><span>You ask for one more. We draw it.</span></div>
 <div class="mhead"><h2>Nothing came from a catalog.</h2><p class="lede">Six pieces, drawn for this store and no other. Each one starts as a line. <span class="hov">Hover</span><span class="tap">Tap</span> to see the pencil again.</p></div>
 <div class="pcs"><figure class="pc"><div class="sw"><img loading="lazy" src="img/wall-sketch.jpg?v=1" width="1280" height="800" alt="" aria-hidden="true"><img class="r" loading="lazy" src="img/wall.jpg?v=1" width="1280" height="800" alt="The broken grid: a wall of offset steel shelves over a mirror, each holding one platform shoe"></div><figcaption><b>The broken grid</b>Steel shelves that refuse to line up, over a mirror that doubles them. One shoe per perch, so every pair gets a solo.</figcaption></figure>
 <figure class="pc"><div class="sw"><img loading="lazy" src="img/vitrine-sketch.jpg?v=1" width="1280" height="800" alt="" aria-hidden="true"><img class="r" loading="lazy" src="img/vitrine.jpg?v=1" width="1280" height="800" alt="The one pair: a long glass case with a black frame, marble base and marble lid, showing a black loafer and an orange pair"></div><figcaption><b>The one pair</b>A glass case at the threshold with a marble lid. Change the pair inside and the whole front of the store changes.</figcaption></figure>
@@ -282,7 +330,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;heigh
 @media(max-width:760px){.mix{height:auto;min-height:0;overflow:visible}.mix canvas,.mix img{position:relative;height:108vw}.desk{position:relative;right:0;bottom:0;width:100%;border-width:2px 0}}
 </style>
 <section class="light" id="light"><div class="wrap" style="padding:0 var(--pad);max-width:calc(1240px + 10vw)">
-<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>7 / The light</span><span>You get the switch.</span></div>
+<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>8 / The light</span><span>You get the switch.</span></div>
 <div class="mhead" style="margin:0"><h2>New store by 9 PM.</h2><p class="lede" style="color:#cfc9c0">A flagship has to be worth a second visit. So the room changes its mood without moving a wall: one look for shopping, another for a launch, a live set or a Tuesday. Go on, hit the lights.</p></div></div>
 <div class="mix" id="mix"><img id="mixstill" loading="lazy" src="img/light-night.jpg?v=1" width="1600" height="1000" alt="The store after hours: the street is dark, the shelf wall and the glass cases glow, and the Shellys London column is lit">
 <canvas id="cv" width="1600" height="1000" hidden role="img" aria-label="The Shellys London store. Use the light controls to change the color and the daylight."></canvas>
@@ -293,6 +341,16 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;heigh
 <button type="button" data-m="pink" aria-pressed="false"><i style="--c:#ff5fc0"></i>Pop up</button>
 <button type="button" data-m="ice" aria-pressed="false"><i style="--c:#3d6bff"></i>Live set</button></div>
 <label><span>Night</span><input id="day" type="range" min="0" max="100" value="0" aria-label="Daylight, from night to day"><span>Day</span></label></div></div>
+</section>
+
+<style>
+.street{background:#060505;color:#fff;padding:clamp(64px,9vw,140px) 0 0}.street .lede{color:#cfc9c0}.street figure{margin:clamp(32px,4vw,56px) 0 0}.street img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(max-width:760px){.street img{aspect-ratio:4/5;object-position:42% 50%}}
+</style>
+<section class="street" id="street"><div class="wrap" style="padding:0 var(--pad);max-width:calc(1240px + 10vw)">
+<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>9 / The street</span><span>You promised to stop traffic.</span></div>
+<div class="mhead" style="margin:0"><h2>Back on Carnaby Street.</h2><p class="lede">The family's story starts there, so we put the store there. Wet pavement, long exposure, all of London in a hurry. One person is not.</p></div></div>
+<figure><img loading="lazy" src="img/street.jpg?v=1" width="2400" height="1350" alt="The Shellys London store on a rainy London street at dusk. People walk past as blurs, one under an umbrella. One woman in a coral coat stands still at the window, taking a picture of an orange pair of boots in a glass case"></figure>
 </section>
 
 <style>
@@ -310,22 +368,22 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 <section class="band" id="handover"><div class="wrap">
-<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>8 / The handover</span><span>You keep all of it.</span></div>
+<div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true"><use href="#grain"/></svg>10 / The handover</span><span>You keep all of it.</span></div>
 <div class="two"><h2>So what did Shellys walk away with?</h2>
 <ul class="got">
-<li><span>1</span>mood board<small>The feeling, agreed on before anyone drew a wall.</small></li>
+<li><span>2</span>mood boards<small>One for day, one for night, agreed on before anyone drew a wall.</small></li>
 <li><span>1</span>palette<small>Every finish, cut and named.</small></li>
 <li><span>1</span>floor plan<small>The walk from the door to the register.</small></li>
 <li><span>6</span>custom pieces<small>Drawn for one store. Found in no other.</small></li>
 <li><span>2</span>flagship renderings<small>Real enough to walk into, before a single brick.</small></li>
 </ul></div>
 <div class="fin"><img loading="lazy" src="img/final.jpg?v=1" width="2000" height="1250" alt="The finished Shellys London concept store by day: white marble walls, chevron oak floor, a long black tufted seat, glass cases with black frames and platform shoes in black, white and one loud orange"></div>
-<p class="small">This is a concept design, not a built store. We rebuilt the original drawings in 3D for this page and added the light show. The shoes are stand ins we modeled ourselves, not Shellys products.</p>
+<p class="small">This is a concept design, not a built store. We rebuilt the original drawings in 3D for this page. The light show, the growing sole and the street view are new. The shoes are stand ins we modeled ourselves, not Shellys products, and the mood pictures are our own. Dates come from the brand's own timeline, except 1997, which comes from Northampton Museums.</p>
 </div></section>
 
 <section class="band end" aria-label="Start a project"><div class="wrap">
 <h2>Your turn.</h2>
-<div class="row"><p class="lede" style="font-weight:500">That's how we work. A brief, a mood, a sketch, then the real thing. Your website gets the same eye: designed from a blank page, for your business and nobody else's.</p>
+<div class="row"><p class="lede" style="font-weight:500">That's how we work. A brief, a story, a sketch, then the real thing. Your website gets the same eye: designed from a blank page, for your business and nobody else's.</p>
 <div class="cta"><a class="btn k" href="/#brief"><i>→</i>Start your brief</a><a class="ghost" href="/#work">See more work</a></div></div>
 </div></section>
 <footer><div class="wrap"><a class="mk" href="/" aria-label="Contrarian home"><svg viewBox="0 0 144 28" class="gr" aria-hidden="true" style="height:16px;color:var(--paper)"><use href="#grain"/></svg><span>CONT<b>RA<i>R</i></b>IAN</span></a>
@@ -338,6 +396,21 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],cal
 /* palette: one stripe open at a time */
 const st=$$("#stripes button"),open=b=>st.forEach(x=>x.setAttribute("aria-expanded",x===b));
 st.forEach(b=>{b.addEventListener("click",()=>open(b));b.addEventListener("focus",()=>open(b));if(!touch)b.addEventListener("mouseenter",()=>open(b))});
+
+/* the sole: scroll stacks the eras */
+{const v=$("#soleV"),box=$("#soleF"),er=$$("#eras div"),bt=$$("#soles button"),W=["#fbead3", "#d3e1f1", "#e0e0e0", "#1c1c20", "#ff9c97", "#f1f1f1", "#ff5a2c"],O=["#0f0e0d", "#0f0e0d", "#0f0e0d", "#ffffff", "#0f0e0d", "#0f0e0d", "#0f0e0d"],END=9.55,at=i=>i?.5+(i-1)*1.4+.5:0,hold=i=>i===6?END:i?.5+(i-1)*1.4+1.2:.1;let want=0,cur=0,ready=false,loaded=false,k0=-1;
+const tall=matchMedia("(max-width:760px),(max-aspect-ratio:1/1)").matches;if(tall)v.poster="img/sole-0-tall.jpg?v=1";
+const load=()=>{if(loaded)return;loaded=true;const u=tall?"sole-tall.mp4?v=1":"sole.mp4?v=1",set=x=>{v.preload="auto";v.src=x;v.load()};fetch(u).then(r=>r.ok?r.blob():Promise.reject()).then(b=>set(URL.createObjectURL(b))).catch(()=>set(u))};
+v.addEventListener("loadeddata",()=>{ready=true;kick()});
+const paint=t=>{let k=0;for(let i=0;i<7;i++)if(t>=at(i)-.001)k=i;if(k===k0)return;k0=k;box.style.setProperty("--wall",W[k]);box.style.setProperty("--on",O[k]);er.forEach((e,i)=>e.classList.toggle("on",i===k));bt.forEach(b=>{const i=+b.dataset.k;b.classList.toggle("in",i<=k);b.setAttribute("aria-current",i===k)})};
+const span=()=>box.offsetHeight-innerHeight+66,top=()=>box.getBoundingClientRect().top-66;let raf=0;
+/* the film moves between eras and rests on each one */
+const tick=()=>{raf=0;cur+=(want-cur)*.2;if(Math.abs(want-cur)<.012)cur=want;if(ready&&!v.seeking&&Math.abs(v.currentTime-cur)>.018)v.currentTime=Math.min(cur,(v.duration||END)-.04);paint(cur);if(cur!==want||(ready&&v.seeking))raf=requestAnimationFrame(tick)};
+const kick=()=>{if(!raf)raf=requestAnimationFrame(tick)};
+const read=()=>{const p=Math.min(1,Math.max(0,-top()/span()));want=Math.min(1,p/.95)*END};
+bt.forEach(b=>b.addEventListener("click",()=>{load();const t=hold(+b.dataset.k);if(calm){want=cur=t;if(ready)v.currentTime=t;paint(t);return}scrollTo({top:scrollY+top()+t/END*.95*span(),behavior:"smooth"})}));
+new IntersectionObserver(e=>{if(e[0].isIntersecting)load()},{rootMargin:"1400px"}).observe(box);
+paint(0);if(!calm){addEventListener("scroll",()=>{read();kick()},{passive:true});read();kick()}}
 
 /* film: scroll drives it, play runs it */
 {const v=$("#scrub"),film=$("#film"),rail=$("#rail"),ph=$$(".ph"),pl=$("#pl"),END=9.5,CUT=[0,1.6,4.5,7];let want=0,cur=0,playing=false,ready=false,loaded=false,lastY=0;
