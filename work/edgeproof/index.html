@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edgeproof, brand and website | Contrarian Design</title>
+<meta name="claude:search" content="Contrarian Design case study for Edgeproof, a crypto trade intelligence product in early access. A cost line you can raise, the receipt for one trade, the brand strategy that leads with cost instead of profit, the plain language voice, the logo with its dashed cost line, a film, Chainfare on 12 venues, a 24 hour cost clock, the gap test with 5 checks and a trap, the fair test with a luck count, a working copy of the site and its demo, a launch campaign and the handover.">
+<meta name="description" content="How Contrarian built Edgeproof, the crypto tool that shows the full cost of a trade before you make it: the strategy, the logo, the voice, the website and a working demo. A gap is not a profit.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Edgeproof. A gap is not a profit.">
+<meta property="og:description" content="The crypto tool that shows the full cost of a trade before you make it. Add the costs and watch the gap shrink.">
+<meta property="og:image" content="https://contrarian.apostrophie.org/work/edgeproof/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07090c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ff4a1c'/%3E%3Cpath fill='%230f0e0d' d='M12 12h7l12 40h-7zM24 12h7l12 40h-7zM36 12h7l12 40h-7z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07090c;--s1:#0c0f13;--s2:#11151a;--s3:#171c23;--ln:#1b2027;--ln2:#272d36;--ink:#e8ebef;--mu:#8c939d;--di:#5f6670;--ac:#4f8cff;--up:#2fcf89;--dn:#ff6262;--wa:#e5ad4a;--paper:#e8ebef;--pmu:#4b525c;--red:#ff4a1c;--pad:max(5vw,20px);--nav:66px;--h:"Inter Tight",Inter,Arial,sans-serif;--b:Inter,Arial,sans-serif;--m:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--b);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video,svg,canvas{display:block;max-width:100%}img{height:auto}[hidden]{display:none!important}p{margin:0}a{color:inherit}ul,ol,dl,figure,dd{margin:0;padding:0;list-style:none}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.wrap{max-width:1320px;margin:0 auto}
+.m{font-family:var(--m);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.g{color:var(--up)}.r{color:var(--dn)}.b_{color:var(--ac)}.a_{color:var(--wa)}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform 1s cubic-bezier(.16,1,.3,1)}.js .rv.in{opacity:1;transform:none}
+.tk{width:22px;height:22px;flex:none}
+
+/* Contrarian bar */
+nav.cn{position:sticky;top:0;z-index:40;background:#040507;color:#fff;font-family:"Inter Tight",sans-serif;border-bottom:1px solid var(--ln)}
+nav.cn .wrap{max-width:none;display:flex;align-items:center;justify-content:space-between;gap:12px 24px;padding:10px var(--pad);height:var(--nav)}
+.gr{display:inline-block;height:14px;width:auto;aspect-ratio:144/28;vertical-align:-2px;flex:none}
+.mk{font:400 27px/1 "Anton",sans-serif;text-decoration:none;letter-spacing:.02em;display:inline-flex;align-items:center;gap:12px;white-space:nowrap}.mk b{font-weight:400;color:var(--red)}.mk b i{display:inline-block;transform:scaleX(-1);font-style:normal}
+nav.cn ul{display:flex;gap:4px;font-weight:600;font-size:15px}nav.cn ul a{text-decoration:none;display:inline-block;padding:10px 12px;white-space:nowrap;transition:background .15s,color .15s}nav.cn ul a:hover{background:var(--ac);color:var(--bg)}
+.go{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 16px 0 4px;background:var(--ac);color:var(--bg);text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap;transition:transform .2s,box-shadow .2s}.go i{display:grid;place-items:center;width:38px;height:38px;background:var(--bg);color:#fff;font-style:normal}.go:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #fff}
+@media(max-width:900px){nav.cn ul{display:none}}@media(max-width:520px){.mk .gr{display:none}.go{font-size:14px}}@media(max-width:350px){.mk{font-size:22px}.go{padding-right:10px;gap:7px}}
+
+/* shared */
+.band{padding:clamp(84px,10vw,160px) var(--pad);position:relative}
+.s1{background:var(--s1)}.pp{background:var(--paper);color:var(--bg)}.bl{background:var(--ac);color:var(--bg)}
+.sl{display:flex;justify-content:space-between;gap:8px 24px;border-top:1px solid var(--ln2);padding-top:14px;margin-bottom:clamp(40px,5.6vw,84px);font:500 13.5px/1.4 var(--b)}
+.sl span:first-child{display:inline-flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:12.5px}.sl span:last-child{color:var(--mu);text-align:right}
+.pp .sl{border-color:#07090c33}.pp .sl span:last-child{color:var(--pmu)}
+@media(max-width:560px){.sl{flex-direction:column}.sl span:last-child{text-align:left}}
+h1,h2,h3{font-family:var(--h);font-weight:700;letter-spacing:-.045em;line-height:.95;margin:0;text-wrap:balance}
+h2{font-size:clamp(44px,7vw,112px)}
+.lede{font-size:clamp(18px,1.45vw,21px);line-height:1.6;max-width:34em;color:#b9bfc7}.lede+.lede{margin-top:1em}.pp .lede{color:#2c323a}.lede b{color:var(--ink);font-weight:600}.pp .lede b{color:var(--bg)}
+.two{display:grid;grid-template-columns:1.15fr 1fr;gap:32px clamp(32px,6vw,104px);align-items:end}@media(max-width:900px){.two{grid-template-columns:1fr}}
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;background:var(--s2);border:1px solid var(--ln2);border-radius:12px;padding:4px}
+.seg button{border:0;background:none;border-radius:9px;padding:0 16px;min-height:40px;font:600 14px/1 var(--b);white-space:nowrap;cursor:pointer;color:var(--mu);transition:background .15s,color .15s}
+.seg button:hover{color:var(--ink)}.seg button[aria-pressed=true]{background:var(--ac);color:var(--bg)}
+.lab{display:block;font:700 12px/16px var(--b);letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin:0 0 10px}
+.fine{font-size:13.5px;color:var(--mu);margin-top:16px;max-width:60em}.pp .fine{color:var(--pmu)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 20px;border:1px solid var(--ac);border-radius:12px;background:var(--ac);color:var(--bg);font:700 15.5px/1 var(--b);text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #fff}
+.btn.o{background:transparent;color:var(--ink);border-color:var(--ln2)}.btn.o:hover{border-color:var(--mu);box-shadow:4px 4px 0 var(--ac)}
+.lnk{font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(28px,4vw,56px) var(--pad) clamp(56px,6vw,96px);background:var(--bg)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(48% 60% at 78% 32%,rgba(79,140,255,.20),transparent 70%),radial-gradient(40% 50% at 10% 90%,rgba(47,207,137,.07),transparent 70%),repeating-linear-gradient(90deg,transparent 0 79px,rgba(255,255,255,.028) 79px 80px);pointer-events:none}
+.hero .wrap{position:relative}
+.kick{display:flex;align-items:center;gap:12px;font:700 12.5px/1 var(--b);letter-spacing:.12em;text-transform:uppercase;color:var(--ac)}
+.hero .top_{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between;align-items:flex-end;margin-top:22px}
+.hero h1{font-size:clamp(50px,7.6vw,124px);letter-spacing:-.05em}
+.hero h1 .gap_{font-family:var(--m);font-weight:600;letter-spacing:-.06em;color:var(--ac)}
+.hero .side{max-width:27em;color:#b9bfc7;font-size:clamp(17px,1.3vw,19px);line-height:1.55}.hero .side a{color:#fff;font-weight:600}
+.stage{position:relative;margin-top:clamp(30px,4vw,56px);border:1px solid var(--ln2);border-radius:20px;background:linear-gradient(180deg,rgba(12,15,19,.92),rgba(7,9,12,.92));box-shadow:0 60px 140px -60px rgba(79,140,255,.45);overflow:hidden}
+.stage .bar{display:flex;align-items:center;gap:16px;height:44px;padding:0 16px;border-bottom:1px solid var(--ln);font-size:13px;color:var(--mu)}
+.stage .bar .d{display:flex;gap:6px}.stage .bar .d i{width:10px;height:10px;border-radius:50%;background:var(--ln2)}.stage .bar b{color:var(--ink);font-weight:600}.stage .bar .sp{margin-left:auto;color:var(--mu);font-size:12px}
+.chart{display:grid;grid-template-columns:minmax(270px,330px) minmax(0,1fr)}
+#cl{width:100%;height:auto;align-self:center}
+.ldg{border-right:1px solid var(--ln);padding:clamp(18px,2vw,28px);display:flex;flex-direction:column}
+.ldg small{display:block;font:600 12px/1 var(--b);letter-spacing:.1em;text-transform:uppercase;color:var(--mu)}
+.ldg .big{display:block;font:600 clamp(50px,5vw,76px)/1 var(--m);letter-spacing:-.06em;margin:10px 0 18px;transition:color .4s}
+.ldg .row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;font:500 14px/1.3 var(--m)}
+.ldg .row.gp{border-bottom:1px solid var(--ln);padding-bottom:10px;margin-bottom:4px}
+.chip{display:flex;align-items:center;gap:10px;width:100%;min-height:36px;padding:0 8px;margin:0 -8px;width:calc(100% + 16px);border:0;border-radius:8px;background:none;font:500 14px/1 var(--m);color:var(--mu);cursor:pointer;transition:background .2s,color .2s;text-align:left}
+.chip:hover{background:var(--s2);color:var(--ink)}
+.chip i{width:12px;height:12px;border-radius:3px;border:1.5px solid currentColor;flex:none;transition:background .2s,border-color .2s}
+.chip span{flex:1}.chip b{font-weight:500}
+.chip[aria-pressed=true]{color:#ffb0b0}.chip[aria-pressed=true] i{background:var(--dn);border-color:var(--dn)}.chip[aria-pressed=true] b{color:var(--dn);font-weight:600}
+.ldg .sum{border-top:1px solid var(--ln2);margin-top:8px;padding-top:8px}
+.ldg .sum .row b{font-weight:600}
+.ldg .btn{margin-top:auto;min-height:42px;font-size:14px;width:100%}
+.ldg .sp_{height:16px}
+@media(max-width:860px){.chart{grid-template-columns:1fr}.ldg{border-right:0;border-bottom:1px solid var(--ln)}}
+@media(max-width:640px){.stage .bar>span:nth-of-type(2){display:none}.end .dash{display:none}}
+.hero .fine{margin-top:14px}
+
+/* facts */
+.facts{background:var(--s1);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.facts .in_{display:grid;grid-template-columns:1.1fr 1fr 1.4fr 1.2fr;gap:28px clamp(24px,4vw,64px);padding:clamp(30px,3.6vw,54px) var(--pad);max-width:calc(1320px + 2*var(--pad));margin:0 auto;align-items:start}
+.facts .lg{display:flex;align-items:center;gap:14px;background:var(--bg);border:1px solid var(--ln2);padding:20px 22px;border-radius:14px;font:650 30px/1 var(--h);letter-spacing:-.02em}
+.facts .lg svg{width:40px;height:40px}
+.facts dt{font-weight:700;margin-bottom:4px;font-family:var(--h);letter-spacing:-.01em;font-size:18px}
+.facts dd{color:var(--mu)}
+@media(max-width:1000px){.facts .in_{grid-template-columns:1fr 1fr}}@media(max-width:560px){.facts .in_{grid-template-columns:1fr}}
+
+/* 1 receipt */
+.rcp_{display:grid;grid-template-columns:1fr minmax(0,470px);gap:48px clamp(32px,6vw,110px);align-items:center;margin-top:clamp(44px,5vw,80px)}
+@media(max-width:900px){.rcp_{grid-template-columns:1fr}}
+.sev{font:600 clamp(110px,17vw,260px)/.82 var(--m);letter-spacing:-.07em;color:var(--up);text-shadow:0 0 60px rgba(47,207,137,.25)}
+.sev+p{font:600 clamp(22px,2.2vw,32px)/1.2 var(--h);letter-spacing:-.02em;margin-top:18px;max-width:16em}
+.sev+p span{color:var(--mu)}
+.rcp{position:relative;background:#f4f5f2;color:#0d1014;font:500 14.5px/1.5 var(--m);padding:30px 30px 36px;transform:rotate(-1.6deg);box-shadow:0 50px 100px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.04);--zz:radial-gradient(circle at 8px 0,transparent 7px,#f4f5f2 7.5px)}
+.rcp::after{content:"";position:absolute;left:0;right:0;bottom:-14px;height:14px;background:var(--zz);background-size:16px 14px}
+.rcp .hd_{display:flex;align-items:center;gap:10px;font:650 17px/1 var(--h);letter-spacing:-.01em}
+.rcp .hd_ svg{width:22px;height:22px}
+.rcp .hd_ em{margin-left:auto;font:700 10.5px/1 var(--b);font-style:normal;letter-spacing:.12em;color:#8a5a00;background:#fbe9c5;padding:5px 7px;border-radius:4px}
+.rcp .mt{color:#5b616a;font-size:12.5px;margin:14px 0 16px;line-height:1.55}
+.rcp .ln{display:flex;justify-content:space-between;gap:12px;padding:5px 0}
+.rcp hr{border:0;border-top:2px dashed #b9bdc4;margin:12px 0}
+.rcp .tot{font-weight:700;font-size:17px}
+.rcp .tot.g2 b{color:#0f8a57}.rcp .tot.r2 b{color:#c8323a}
+.rcp .vs{font-size:12.5px;color:#5b616a;text-transform:uppercase;letter-spacing:.08em;margin-top:18px}
+.rcp .diff{display:flex;justify-content:space-between;align-items:baseline;margin-top:10px;background:#0d1014;color:#fff;padding:12px 14px;border-radius:6px;font-weight:700}
+.rcp .diff b{color:var(--up);font-size:24px}
+.rcp .bc{height:34px;margin-top:20px;background:repeating-linear-gradient(90deg,#0d1014 0 2px,transparent 2px 4px,#0d1014 4px 5px,transparent 5px 9px,#0d1014 9px 12px,transparent 12px 13px);opacity:.85}
+
+/* 2 idea */
+.brief{border-top:1px solid #07090c33;margin-top:clamp(44px,5vw,80px)}
+.brief>div{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:8px 32px;padding:22px 0;border-bottom:1px solid #07090c33}
+.brief dt{font:700 12.5px/1.6 var(--b);letter-spacing:.1em;text-transform:uppercase;color:#1f5fd6}
+.brief dd{font:500 clamp(19px,1.7vw,25px)/1.35 var(--h);letter-spacing:-.015em}
+@media(max-width:640px){.brief>div{grid-template-columns:1fr}}
+.say{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:clamp(56px,6vw,96px)}
+@media(max-width:800px){.say{grid-template-columns:1fr}}
+.say>div{border-radius:18px;padding:clamp(22px,2.6vw,36px)}
+.say .no{background:#d9dde3}.say .yes{background:var(--bg);color:var(--ink)}
+.say h3{font:700 12.5px/1.4 var(--b);letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px}.say .no h3{color:var(--pmu)}.say .yes h3{color:var(--ac)}
+.say ul{display:grid;gap:12px}
+.say .no li{font:600 clamp(24px,2.6vw,38px)/1.1 var(--h);letter-spacing:-.03em;color:#6c737d}
+.say .no li span{position:relative;display:inline-block}
+.say .no li span::after{content:"";position:absolute;left:-3%;right:-3%;top:52%;height:.11em;background:var(--dn);transform:scaleX(0);transform-origin:0 50%;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.say.in .no li span::after{transform:scaleX(1)}
+.say.in .no li:nth-child(2) span::after{transition-delay:.12s}.say.in .no li:nth-child(3) span::after{transition-delay:.24s}.say.in .no li:nth-child(4) span::after{transition-delay:.36s}.say.in .no li:nth-child(5) span::after{transition-delay:.48s}.say.in .no li:nth-child(6) span::after{transition-delay:.6s}
+.say .yes li{font:600 clamp(22px,2.3vw,33px)/1.15 var(--h);letter-spacing:-.025em;padding-left:30px;position:relative}
+.say .yes li::before{content:"";position:absolute;left:0;top:.42em;width:16px;height:9px;border-left:2.5px solid var(--up);border-bottom:2.5px solid var(--up);transform:rotate(-45deg)}
+.say .yes .fine{margin-top:22px}
+.nev{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#07090c22;border:1px solid #07090c22;border-radius:18px;overflow:hidden;margin-top:20px}
+.nev div{background:#f2f4f6;padding:26px 24px}.nev svg{width:28px;height:28px;margin-bottom:16px}
+.nev h4{font:700 19px/1.2 var(--h);letter-spacing:-.015em;margin:0 0 8px}.nev p{font-size:15px;color:var(--pmu)}
+@media(max-width:960px){.nev{grid-template-columns:1fr 1fr}}@media(max-width:520px){.nev{grid-template-columns:1fr}}
+
+/* 3 mark */
+.mark_{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,6vw,104px);align-items:center;margin-top:clamp(44px,5vw,80px)}
+@media(max-width:900px){.mark_{grid-template-columns:1fr}}
+.bigm{position:relative;aspect-ratio:1;border-radius:28px;background:radial-gradient(70% 70% at 50% 40%,rgba(79,140,255,.16),transparent 70%),var(--bg);border:1px solid var(--ln2);display:grid;place-items:center}
+.bigm svg{width:72%;height:auto;overflow:visible}
+.bigm .cost{transition:opacity .5s,transform .6s}.bigm.off .cost{opacity:0;transform:translateY(1.2px)}
+.bigm .lbl{position:absolute;font:600 12px/1 var(--m);letter-spacing:.02em;color:var(--mu);transition:opacity .4s}
+.bigm.off .lbl.c{opacity:0}
+.mcap{font:600 clamp(22px,2.4vw,34px)/1.15 var(--h);letter-spacing:-.025em;margin:22px 0 22px;min-height:2.3em}
+.lay{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(40px,5vw,72px)}
+.lay>div{background:var(--bg);border:1px solid var(--ln2);border-radius:16px;padding:18px 18px 22px}
+.lay svg{width:100%;height:auto;aspect-ratio:1;background:var(--s1);border-radius:10px;margin-bottom:16px}
+.lay h4{font:700 18px/1.2 var(--h);margin:0 0 6px}.lay p{font-size:15px;color:var(--mu)}
+@media(max-width:760px){.lay{grid-template-columns:1fr}}
+.sizes{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:14px;margin-top:14px}
+.sizes>div{background:var(--bg);border:1px solid var(--ln2);border-radius:16px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:200px}
+.sizes .lk{display:flex;align-items:center;gap:16px;font:650 clamp(34px,3.4vw,52px)/1 var(--h);letter-spacing:-.025em}.sizes .lk svg{width:1.1em;height:1.1em}
+.sizes .ic{width:104px;height:104px;border-radius:24px;background:linear-gradient(160deg,#141a24,#07090c);border:1px solid #2b3442;display:grid;place-items:center;box-shadow:0 20px 50px -20px rgba(79,140,255,.6)}
+.sizes .ic svg{width:66px;height:66px}
+.sizes .fv{display:flex;align-items:flex-end;gap:18px}.sizes .fv svg{flex:none}
+.sizes small{font-size:13.5px;color:var(--mu)}
+@media(max-width:900px){.sizes{grid-template-columns:1fr}}
+.pal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:14px}
+.pal div{border-radius:14px;padding:16px 16px 18px;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end;font:700 16px/1.2 var(--h)}
+.pal small{display:block;font:500 12.5px/1.4 var(--m);margin-top:6px;opacity:.85}
+@media(max-width:960px){.pal{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:520px){.pal{grid-template-columns:1fr 1fr}}
+.rule_{font:600 clamp(20px,2vw,28px)/1.3 var(--h);letter-spacing:-.02em;margin-top:24px;max-width:40em}
+.ty{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.ty>div{background:var(--bg);border:1px solid var(--ln2);border-radius:16px;padding:22px}
+.ty b{display:block;font-size:clamp(34px,3.4vw,50px);line-height:1;margin-bottom:12px;font-weight:600;letter-spacing:-.03em}
+.ty span{font-size:15px;color:var(--mu)}
+@media(max-width:860px){.ty{grid-template-columns:1fr}}
+
+/* 4 film */
+.reel{position:relative;max-width:calc(1320px + 2*var(--pad));margin:0 auto;padding:0 var(--pad) clamp(84px,10vw,160px)}
+.reel .fr_{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--ln2);box-shadow:0 60px 140px -60px rgba(79,140,255,.5);background:#000}
+.reel video{width:100%;height:auto;aspect-ratio:1920/1200}
+.tg{position:absolute;right:16px;bottom:16px;width:48px;height:48px;border-radius:12px;border:1px solid #ffffff33;background:rgba(7,9,12,.7);backdrop-filter:blur(8px);display:grid;place-items:center;cursor:pointer;color:#fff}
+.tg svg{width:16px;height:18px}
+
+/* 5 lanes */
+.chf{margin-top:clamp(44px,5vw,80px);border:1px solid var(--ln2);border-radius:20px;background:var(--s1);padding:clamp(18px,2.4vw,32px)}
+.chf .top{display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;align-items:center}
+.chf .top h3{font:650 clamp(20px,1.8vw,26px)/1.2 var(--h);letter-spacing:-.02em}
+.tl3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 26px}
+.tl3 div{background:var(--s2);border-radius:14px;padding:16px 18px}
+.tl3 small{display:block;font-size:13px;color:var(--mu)}.tl3 b{display:block;font:600 clamp(28px,3vw,44px)/1.1 var(--m);letter-spacing:-.04em;margin:4px 0 2px}.tl3 span{font-size:13px;color:var(--mu)}
+.tl3 .sv{background:rgba(47,207,137,.1)}.tl3 .sv b{color:var(--up)}
+@media(max-width:640px){.tl3{grid-template-columns:1fr}}
+.lane{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 10.5em;gap:16px;align-items:center;padding:7px 0;border-top:1px solid var(--ln)}
+.lane:first-of-type{border-top:0}
+.lane .n{font-weight:600;font-size:15.5px}.lane .n small{font-weight:500;font-size:12px;color:var(--mu);margin-left:8px}
+.lane .tr{position:relative;height:22px;border-radius:6px;background:repeating-linear-gradient(90deg,#121820 0 18px,#0f141a 18px 36px);overflow:hidden}
+.lane .tr span{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:6px;background:linear-gradient(90deg,#2a3240,#3d4757);transition:width 1.1s cubic-bezier(.16,1,.3,1)}
+.lane.best .tr span{background:linear-gradient(90deg,#167a52,var(--up));box-shadow:0 0 24px rgba(47,207,137,.55)}
+.lane.worst .tr span{background:linear-gradient(90deg,#6e2a2d,var(--dn));box-shadow:0 0 24px rgba(255,98,98,.4)}
+.lane .v{text-align:right;font:500 14px/1 var(--m);color:var(--mu)}.lane .v b{color:var(--ink);font-weight:600;font-size:16px;margin-right:10px}
+.lane.best .n,.lane.best .v b{color:var(--up)}.lane.worst .v b{color:var(--dn)}
+@media(max-width:640px){.lane{grid-template-columns:minmax(0,6.6em) minmax(0,1fr) 5.6em;gap:10px}.lane .n small{display:none}.lane .v span{display:none}.lane .v b{margin:0;font-size:14.5px}}
+.nm_{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.nm_ div{border:1px solid var(--ln2);border-radius:16px;padding:20px 22px}
+.nm_ b{display:block;font:650 24px/1.1 var(--h);letter-spacing:-.02em;margin-bottom:8px}.nm_ p{font-size:15px;color:var(--mu)}
+.nm_ .x b{text-decoration:line-through;text-decoration-color:var(--dn);text-decoration-thickness:3px;color:var(--mu)}
+.nm_ .k{border-color:rgba(79,140,255,.5);background:rgba(79,140,255,.06)}.nm_ .k b{color:var(--ac)}
+@media(max-width:760px){.nm_{grid-template-columns:1fr}}
+
+/* 6 clock */
+.clk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px clamp(32px,6vw,104px);align-items:center;margin-top:clamp(44px,5vw,80px)}
+@media(max-width:900px){.clk{grid-template-columns:1fr}}
+.dialw{position:relative;max-width:620px;width:100%;margin:0 auto}
+#dial{width:100%;height:auto;overflow:visible;touch-action:none}
+#dial .w{transition:opacity .25s,transform .9s cubic-bezier(.16,1,.3,1);transform-origin:300px 300px}
+.js #dial:not(.in) .w{transform:scale(.55);opacity:0}
+#dial .w.dim{opacity:.32}
+.dc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;pointer-events:none;width:40%}
+.dc .vd{display:inline-block;font:700 12px/1 var(--b);letter-spacing:.08em;text-transform:uppercase;border-radius:6px;padding:6px 9px}
+.vd.good{background:rgba(47,207,137,.14);color:var(--up)}.vd.avg{background:rgba(229,173,74,.14);color:var(--wa)}.vd.wait{background:rgba(255,98,98,.14);color:var(--dn)}
+.dc b{display:block;font:600 clamp(34px,4.4vw,58px)/1 var(--m);letter-spacing:-.05em;margin:12px 0 6px}
+.dc span{display:block;font-size:13.5px;color:var(--mu);line-height:1.35}
+.vtx{font:500 clamp(18px,1.5vw,21px)/1.5 var(--b);color:#c9ced5;margin-top:22px;max-width:30em}
+.lg_{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--mu);margin-top:18px}.lg_ i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:7px;vertical-align:-1px}
+.hr_{margin-top:20px;max-width:420px}.hr_ label{font-size:13.5px;color:var(--mu);display:block}.hr_ input{width:100%;accent-color:var(--ac);height:40px}
+
+/* 7 gaps */
+.gt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:clamp(44px,5vw,80px)}
+@media(max-width:960px){.gt{grid-template-columns:1fr}}
+.pn{background:var(--s1);border:1px solid var(--ln2);border-radius:20px;padding:clamp(20px,2.4vw,32px)}
+.pn h3{font:650 clamp(22px,2vw,28px)/1.15 var(--h);letter-spacing:-.02em;margin-bottom:6px}
+.pn>p.s{font-size:15px;color:var(--mu)}
+.ctl{margin-top:22px}.ctl label{display:flex;justify-content:space-between;align-items:baseline;font-weight:600}
+.ctl output{font:600 26px var(--m);color:var(--ac)}
+.ctl input{width:100%;accent-color:var(--ac);height:44px;margin:4px 0 0}
+.vr2{margin:18px 0 14px;font-size:15px;color:var(--mu)}.vr2 b{display:block;font:600 clamp(40px,4.4vw,60px)/1 var(--m);letter-spacing:-.05em;margin-bottom:6px}
+.br{display:grid;grid-template-columns:minmax(0,8.6em) minmax(0,1fr) 6.4em;gap:12px;align-items:center;padding:7px 0;font-size:14.5px}
+.br .t{height:12px;background:var(--s3);border-radius:6px;overflow:hidden}.br .t span{display:block;height:100%;border-radius:6px;transition:width .3s}
+.br .v{text-align:right;font:600 14px var(--m)}
+.be{display:flex;justify-content:space-between;border-top:1px solid var(--ln);margin-top:14px;padding-top:16px;font-size:15px;color:var(--mu)}.be b{color:var(--ink);font:600 17px var(--m)}
+.trap .gp{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:18px 0 6px}
+.trap .gp b{font:600 clamp(44px,5vw,68px)/1 var(--m);letter-spacing:-.05em;color:var(--ac);text-decoration:line-through;text-decoration-color:var(--dn);text-decoration-thickness:5px}
+.trap .gp em{font:700 13px/1 var(--b);font-style:normal;letter-spacing:.1em;color:var(--bg);background:var(--dn);padding:7px 10px;border-radius:6px}
+.gates{display:grid;gap:8px;margin-top:18px;counter-reset:g}
+.gate{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:start;padding:12px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--ln)}
+.gate i{font:700 11.5px/1 var(--b);font-style:normal;letter-spacing:.06em;text-align:center;border-radius:6px;padding:7px 0}
+.gate.p i{background:rgba(47,207,137,.12);color:var(--up)}.gate.f{border-color:rgba(255,98,98,.35)}.gate.f i{background:rgba(255,98,98,.14);color:var(--dn)}
+.gate b{display:block;font-weight:600;font-size:15px}.gate span{font-size:14px;color:var(--mu)}
+.js .gate{opacity:0;transform:translateX(-14px);transition:opacity .5s,transform .6s cubic-bezier(.16,1,.3,1)}.gates.in .gate{opacity:1;transform:none}
+.gates.in .gate:nth-child(2){transition-delay:.12s}.gates.in .gate:nth-child(3){transition-delay:.24s}.gates.in .gate:nth-child(4){transition-delay:.36s}.gates.in .gate:nth-child(5){transition-delay:.48s}
+
+/* 8 luck */
+.ft3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--ln2);border:1px solid var(--ln2);border-radius:20px;overflow:hidden;margin-top:clamp(44px,5vw,80px)}
+.ft3>div{background:var(--bg);padding:clamp(20px,2.4vw,32px)}
+.ft3 b{display:block;font:600 clamp(48px,6vw,92px)/1 var(--m);letter-spacing:-.06em;margin-bottom:12px}
+.ft3 p{color:var(--mu);font-size:15.5px;max-width:22em}
+@media(max-width:860px){.ft3{grid-template-columns:1fr}}
+.split{display:flex;height:40px;border-radius:8px;overflow:hidden;font:600 13px/1 var(--b);margin-top:18px;white-space:nowrap}
+.split span{display:flex;align-items:center;padding:0 12px}.split .a{width:70%;background:#1f2630;color:#b9bfc7}.split .b{width:30%;background:rgba(79,140,255,.3);color:#e4edff;border-left:2px solid var(--ac)}
+.luck{margin-top:14px;background:var(--s1);border:1px solid var(--ln2);border-radius:20px;padding:clamp(20px,2.4vw,32px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px clamp(24px,4vw,64px);align-items:center}
+@media(max-width:860px){.luck{grid-template-columns:1fr}}
+.grid200{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:5px}
+.grid200 i{aspect-ratio:1;border-radius:3px;background:#1a2029;transition:background .3s,box-shadow .3s,transform .3s}
+.grid200 i.sc{background:#2a3340}
+.grid200 i.lk{background:var(--wa);box-shadow:0 0 18px rgba(229,173,74,.6);transform:scale(1.18)}
+.luck h3{font:650 clamp(26px,2.6vw,38px)/1.1 var(--h);letter-spacing:-.025em}.luck h3 b{color:var(--wa)}
+.luck p{color:var(--mu);margin-top:12px}
+
+/* 9 site */
+.frs{position:relative;padding-bottom:60px;margin-top:clamp(44px,5vw,80px)}
+.fr{position:relative;background:#000;border:1px solid var(--ln2);border-radius:16px;padding:12px;box-shadow:14px 14px 0 var(--ac)}
+.fr.dk_{width:min(100%,1120px)}
+.fr .bar_{display:flex;align-items:center;gap:7px;padding:2px 4px 12px}.fr .bar_ i{width:11px;height:11px;border-radius:50%;background:#2A2D33}.fr .bar_ i:first-child{background:var(--ac)}.fr .bar_ em{margin-left:12px;font:500 12.5px/1 var(--b);font-style:normal;color:var(--mu)}
+.fr .bar_ button{margin-left:auto;min-height:32px;padding:0 12px;border-radius:8px;border:1px solid var(--ln2);background:var(--s2);font:600 13px/1 var(--b);cursor:pointer;color:var(--ink)}.fr .bar_ button:hover{border-color:var(--ac)}
+.vp{position:relative;overflow:hidden;border-radius:8px;background:var(--bg)}.vp iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:var(--bg)}
+.dk_ .vp{aspect-ratio:1280/800}.ph_ .vp{aspect-ratio:390/780;border-radius:22px}
+.fr.ph_{position:absolute;right:0;bottom:0;width:clamp(200px,24vw,320px);padding:9px;border-radius:32px;box-shadow:10px 10px 0 var(--up)}
+@media(max-width:760px){.fr.ph_{position:relative;margin:-60px 0 0 auto;width:62vw}.frs{padding-bottom:0}}
+.feats{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(40px,5vw,72px)}
+.feats li{display:inline-flex;align-items:center;gap:10px;background:var(--s1);border:1px solid var(--ln2);border-radius:999px;padding:9px 16px;font-weight:600;font-size:15px}
+.feats li::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--ac)}
+
+/* 10 kit */
+.kit{max-width:calc(1320px + 2*var(--pad));margin:0 auto;padding:0 var(--pad)}
+.kit img{width:100%;border-radius:20px;border:1px solid var(--ln2)}
+
+/* 11 handover */
+.got li{display:grid;grid-template-columns:minmax(1.9em,auto) 1fr;gap:18px;align-items:center;border-top:1px solid var(--ln2);padding:16px 0;font:600 clamp(44px,5vw,72px)/1 var(--m);letter-spacing:-.06em}
+.got li:last-child{border-bottom:1px solid var(--ln2)}
+.got li:nth-child(6){color:var(--up)}
+.got span{font:600 21px/1.3 var(--h);letter-spacing:-.01em}
+.got small{display:block;font:400 16px/1.45 var(--b);color:var(--mu);letter-spacing:0;margin-top:3px}
+.small{font-size:14.5px;line-height:1.6;color:var(--mu);max-width:64em;margin-top:clamp(44px,5vw,80px)}
+
+/* end */
+.end h2{font-size:clamp(52px,11vw,190px);line-height:.88}
+.end .row{display:flex;flex-wrap:wrap;gap:28px 48px;align-items:end;justify-content:space-between;margin-top:clamp(36px,5vw,80px)}
+.end .lede{color:#0c1a33}
+.end .cta{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center}
+.end .btn{background:var(--bg);color:#fff;border-color:var(--bg)}.end .btn:hover{box-shadow:5px 5px 0 #fff}
+.end .dash{position:absolute;left:0;right:0;top:46%;height:3px;background:repeating-linear-gradient(90deg,#07090c40 0 18px,transparent 18px 32px);pointer-events:none}
+footer{background:#040507;color:#fff;padding:28px var(--pad);font:400 14px/1.4 "Inter Tight",sans-serif}
+footer .wrap{max-width:none;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between;color:var(--mu)}
+footer .mk{color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="grain" viewBox="0 0 144 28">
+<path fill="currentColor" d="M8 0h6L6 28H0zM22 0h6l-8 28h-6zM36 0h6l-8 28h-6zM50 0h6l-8 28h-6z"/>
+<path style="fill:var(--gb,#ff4a1c)" d="M58 0h6l8 28h-6zM72 0h6l8 28h-6zM86 0h6l8 28h-6z"/>
+<path fill="currentColor" d="M110 0h6l-8 28h-6zM124 0h6l-8 28h-6zM138 0h6l-8 28h-6z"/>
+</symbol>
+<symbol id="ep" viewBox="0 0 22 22"><rect x="1" y="1" width="20" height="20" rx="5" fill="none" stroke="#4f8cff" stroke-width="1.6"/><path d="M5 15.5h12" stroke="#5f6670" stroke-width="1.5" stroke-dasharray="2 2"/><path d="M5 13l4-4 3 2.2L17 5.5" fill="none" stroke="#e8ebef" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<nav class="cn" aria-label="Main"><div class="wrap">
+<a class="mk" href="https://contrarian.apostrophie.org/" aria-label="Contrarian home"><svg viewBox="0 0 144 28" class="gr" aria-hidden="true" style="height:15px"><use href="#grain"/></svg><span>CONT<b>RA<i>R</i></b>IAN</span></a>
+<ul><li><a href="https://contrarian.apostrophie.org/#work">All work</a></li><li><a href="#mark">The mark</a></li><li><a href="#chainfare">Chainfare</a></li><li><a href="#site">The site</a></li></ul>
+<a class="go" href="https://contrarian.apostrophie.org/#brief"><i>→</i>Start your brief</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<p class="kick"><svg class="tk" aria-hidden="true"><use href="#ep"/></svg>Edgeproof &nbsp;·&nbsp; Crypto trade intelligence &nbsp;·&nbsp; Edition No. 007</p>
+<div class="top_"><h1>A <span class="gap_">gap</span> is not a profit.</h1>
+<p class="side">Edgeproof shows the full cost of a crypto trade before you make it, on 2 exchanges and 10 chains. We built the strategy, the logo, the voice and the website, with a demo that works. <a href="https://edgeproof.apostrophie.org/" target="_blank" rel="noopener">Visit Edgeproof ↗</a></p></div>
+
+<div class="stage" id="stage">
+<div class="bar"><span class="d" aria-hidden="true"><i></i><i></i><i></i></span><b>Gap scanner</b><span>ETH: buy on Arbitrum, bridge, sell on Base</span><span class="sp">Sample route · $500 trade</span></div>
+<div class="chart">
+<div class="ldg"><div aria-live="polite"><small id="roL">Price gap</small><span class="big b_" id="roBig">+$4.70</span></div>
+<div class="row gp"><span>Price gap</span><b class="b_">+$4.70</b></div>
+<div id="chips" role="group" aria-label="Costs to add"></div>
+<div class="sum"><div class="row"><span>Costs</span><b class="r" id="roC">−$0.00</b></div><div class="row"><span>You keep</span><b class="g" id="roK">+$4.70</b></div></div>
+<div class="sp_"></div><button type="button" class="btn o" id="cAll">Add every cost</button></div>
+<svg id="cl" viewBox="0 0 1200 460" role="img" aria-label="A price line climbs to a $4.70 gap. A dashed cost line rises as each cost is added. The part of the line above the cost line is what you keep."></svg>
+</div>
+</div>
+<p class="fine">Add the costs one at a time, or all at once. The route and every number come from the sample data on the Edgeproof site. Paper only.</p>
+</div></header>
+
+<div class="facts"><div class="in_"><div class="lg"><svg aria-hidden="true"><use href="#ep"/></svg>Edgeproof</div>
+<dl style="display:contents"><div><dt>The job</dt><dd>Turn a private price gap scanner into a crypto product that people can trust before it launches</dd></div>
+<div><dt>What we made</dt><dd>The strategy, the logo, the plain language voice, the name Chainfare, the website and a working demo app</dd></div>
+<div><dt>Where it stands</dt><dd>Early access site live since December 11, 2026, with a waitlist and a full demo on sample data</dd></div></dl></div></div>
+
+<section class="band" id="question"><div class="wrap"><div class="sl"><span><svg class="tk" aria-hidden="true"><use href="#ep"/></svg>1 / The question</span><span>Start with the receipt.</span></div>
+<div class="two"><h2>What does a trade really cost?</h2><p class="lede">Crypto apps show you a price. Few show you the cost. It hides in fees, spread, price impact and gas, and it changes from one venue to the next. Edgeproof prints all of it, like a receipt, before you pay.</p></div>
+<div class="rcp_"><div class="rv"><div class="sev m" id="sev">$75</div><p>The difference on one $10,000 trade. <span>Same coin, same size, same minute. Only the venue changed.</span></p></div>
+<div class="rcp rv" aria-label="A receipt for buying $10,000 of ETH with USDC. On Base: route fees $15.00, price impact $14.85, gas $0.15, all in $30.00. The same trade on Coinbase costs $105.00 all in. The difference is $75.00. Sample data.">
+<div class="hd_"><svg aria-hidden="true" viewBox="0 0 22 22"><rect x="1" y="1" width="20" height="20" rx="5" fill="none" stroke="#2f6fe8" stroke-width="1.6"/><path d="M5 15.5h12" stroke="#8a919b" stroke-width="1.5" stroke-dasharray="2 2"/><path d="M5 13l4-4 3 2.2L17 5.5" fill="none" stroke="#0d1014" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Edgeproof<em>SAMPLE</em></div>
+<p class="mt">COST CHECK · Buy $10,000 of ETH with USDC<br>Dec 1, 2026 · 2:00 PM ET · Chainfare, 12 venues</p>
+<div class="ln"><span>Route fees</span><span>$15.00</span></div>
+<div class="ln"><span>Price impact</span><span>$14.85</span></div>
+<div class="ln"><span>Gas</span><span>$0.15</span></div>
+<hr><div class="ln tot g2"><span>All in on Base</span><b>$30.00</b></div>
+<p class="vs">Same trade, most expensive venue</p>
+<div class="ln tot r2"><span>All in on Coinbase</span><b>$105.00</b></div>
+<div class="diff"><span>You keep the difference</span><b>$75.00</b></div>
+<div class="bc" aria-hidden="true"></div>
+</div></div>
+</div></section>
+
+<section class="band pp" id="idea"><div class="wrap"><div class="sl"><span><svg class="tk" aria-hidden="true"><use href="#ep"/></svg>2 / The idea</span><span>Lead with the cost.</span></div>
+<div class="two"><h2>Proof, not promises.</h2><div><p class="lede">Crypto marketing sells the upside. We gave Edgeproof the opposite job: show the math, take out every cost, and say what is not built yet.</p><p class="lede">The brief began as a hunt for price gaps. The research said most gaps vanish after costs, but every trader pays costs on every trade. So we moved the lead. Edgeproof does not open with profit. It opens with <b>“Pay less for every crypto trade.”</b></p></div></div>
+<dl class="brief">
+<div><dt>The client</dt><dd>Apostrophie had a private scanner that found price gaps between Kraken and Coinbase, on paper only.</dd></div>
+<div><dt>The problem</dt><dd>Every crypto tool promises an edge. Traders have learned not to believe any of them.</dd></div>
+<div><dt>The insight</dt><dd>A price gap looks like profit. After fees, gas, bridges, slippage and tax, most gaps become zero or less.</dd></div>
+<div><dt>The position</dt><dd>The honest terminal. It shows the full cost before the trade, and it never trades for you.</dd></div>
+<div><dt>The promise</dt><dd>Know the full cost before you trade.</dd></div>
+<div><dt>The voice</dt><dd>Plain language, written to the ASD-STE100 standard: short sentences, one idea each, the same word for the same thing.</dd></div>
+</dl>
+<div class="say rv" id="say"><div class="no"><h3>What the category says</h3><ul><li><span>To the moon</span></li><li><span>Guaranteed returns</span></li><li><span>Risk free</span></li><li><span>100x signals</span></li><li><span>Never miss a pump</span></li></ul></div>
+<div class="yes"><h3>What Edgeproof says</h3><ul><li>Pay less for every crypto trade.</li><li>A price gap is not a profit.</li><li>Most gaps become zero or less.</li><li>Edgeproof gives information. It does not trade.</li></ul><p class="fine">Every line on the right is on the live site.</p></div></div>
+<div class="nev rv">
+<div><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="5" y="3" width="18" height="22" rx="3" fill="none" stroke="#2f6fe8" stroke-width="1.6"/><path d="M9 10h10M9 14h10M9 18h6" stroke="#4b525c" stroke-width="1.6" stroke-linecap="round"/></svg><h4>It does not place orders</h4><p>No version can buy, sell or move funds. You make each trade yourself.</p></div>
+<div><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="4" y="7" width="20" height="14" rx="3" fill="none" stroke="#2f6fe8" stroke-width="1.6"/><path d="M4 12h20" stroke="#4b525c" stroke-width="1.6"/></svg><h4>It does not hold your money</h4><p>Your funds stay on your exchange or in your wallet.</p></div>
+<div><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="6" y="12" width="16" height="12" rx="3" fill="none" stroke="#2f6fe8" stroke-width="1.6"/><path d="M10 12V9a4 4 0 018 0v3" fill="none" stroke="#4b525c" stroke-width="1.6"/></svg><h4>It does not need your wallet</h4><p>It reads public market data. A read only key is optional, and it stays on your computer.</p></div>
+<div><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="4" y="6" width="20" height="16" rx="3" fill="none" stroke="#2f6fe8" stroke-width="1.6"/><path d="M9 14l3 3 7-7" fill="none" stroke="#4b525c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h4>It shows only fresh prices</h4><p>When a source fails, its last value comes off the screen. Old prices never pass as new.</p></div>
+</div>
+</div></section>
+
+<section class="band s1" id="mark"><div class="wrap"><div class="sl"><span><svg class="tk" aria-hidden="true"><use href="#ep"/></svg>3 / The mark</span><span>Draw the cost.</span></div>
+<div class="two"><h2>Why is there a dashed line?</h2><p class="lede">Most trading logos are a line going up. Ours also draws the line it has to clear. The dashed line is the cost. The edge is a move that stays above it. The frame is the screen where you check, before you trade.</p></div>
+<div class="mark_"><div class="bigm" id="bigm"><svg viewBox="0 0 22 22" role="img" aria-label="The Edgeproof mark: a rounded blue square, a dashed grey cost line near the bottom, and a white line that rises above it."><rect x="1" y="1" width="20" height="20" rx="5" fill="none" stroke="#4f8cff" stroke-width="1.1"/><path class="cost" d="M5 15.5h12" stroke="#8c939d" stroke-width="1" stroke-dasharray="1.4 1.4"/><path d="M5 13l4-4 3 2.2L17 5.5" fill="none" stroke="#e8ebef" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span class="lbl c" style="left:16%;bottom:16.5%">COST</span><span class="lbl" style="right:16%;top:14%;color:#e8ebef">EDGE</span><span class="lbl" style="left:6%;top:4.5%;color:#4f8cff">FRAME</span></div>
+<div><p class="mcap" id="mcap">With the cost line, it is a promise: an edge, after every cost.</p><button class="btn o" id="mtog" aria-pressed="false">Take the cost line away</button>
+<p class="fine" style="max-width:28em">The mark is 22 pixels wide on the site. It still has 3 parts at that size, because each part is one stroke.</p></div></div>
+<div class="lay rv">
+<div><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="1" width="20" height="20" rx="5" fill="none" stroke="#4f8cff" stroke-width="1"/><path d="M5 15.5h12" stroke="#2a313b" stroke-width=".9" stroke-dasharray="1.4 1.4"/><path d="M5 13l4-4 3 2.2L17 5.5" fill="none" stroke="#2a313b" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg><h4>The frame</h4><p>Signal Blue, with soft corners. The screen where you look before you act.</p></div>
+<div><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="1" width="20" height="20" rx="5" fill="none" stroke="#2a313b" stroke-width="1"/><path d="M5 15.5h12" stroke="#c3c8cf" stroke-width="1" stroke-dasharray="1.4 1.4"/><path d="M5 13l4-4 3 2.2L17 5.5" fill="none" stroke="#2a313b" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg><h4>The cost line</h4><p>Dashed and grey, because it is made of many small charges: fees, spread, gas, bridges, tax.</p></div>
+<div><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="1" width="20" height="20" rx="5" fill="none" stroke="#2a313b" stroke-width="1"/><path d="M5 15.5h12" stroke="#2a313b" stroke-width=".9" stroke-dasharray="1.4 1.4"/><path d="M5 13l4-4 3 2.2L17 5.5" fill="none" stroke="#e8ebef" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg><h4>The edge</h4><p>A move that stays above the cost line from start to end. That is the proof in the name.</p></div>
+</div>
+<div class="sizes rv">
+<div><div class="lk"><svg aria-hidden="true"><use href="#ep"/></svg>Edgeproof</div><small>The lockup. Inter Tight at 650, set a little tight.</small></div>
+<div><div class="ic"><svg aria-hidden="true"><use href="#ep"/></svg></div><small>The app icon, for the home screen at launch.</small></div>
+<div><div class="fv"><svg width="16" height="16" aria-hidden="true"><use href="#ep"/></svg><svg width="22" height="22" aria-hidden="true"><use href="#ep"/></svg><svg width="32" height="32" aria-hidden="true"><use href="#ep"/></svg><svg width="64" height="64" aria-hidden="true"><use href="#ep"/></svg></div><small>16, 22, 32 and 64 pixels. Each stroke still reads.</small></div>
+</div>
+<div class="pal rv">
+<div style="background:#07090c;color:#e8ebef;border:1px solid #272d36">Night<small>#07090C · the room</small></div>
+<div style="background:#4f8cff;color:#07090c">Signal Blue<small>#4F8CFF · look here</small></div>
+<div style="background:#2fcf89;color:#07090c">Keep Green<small>#2FCF89 · good for you</small></div>
+<div style="background:#ff6262;color:#07090c">Cost Red<small>#FF6262 · costs you</small></div>
+<div style="background:#e5ad4a;color:#07090c">Caution Amber<small>#E5AD4A · sample, or careful</small></div>
+<div style="background:#e8ebef;color:#07090c">Paper<small>#E8EBEF · the words</small></div>
+</div>
+<p class="rule_ rv">One rule for color, on every screen of the site and the demo: <span class="g">green</span> is good for you, <span class="r">red</span> costs you, <span class="b_">blue</span> is where to look, <span class="a_">amber</span> is sample data or a warning.</p>
+<div class="ty rv"><div><b style="font-family:var(--h);font-weight:700;letter-spacing:-.04em">Inter Tight</b><span>Headlines. Tight and calm, never loud.</span></div><div><b style="font-family:var(--b);font-weight:500">Inter</b><span>Everything you read: steps, checks, answers, small print.</span></div><div><b class="m" style="font-weight:600">$30.00</b><span>JetBrains Mono for every number, so columns line up and no cost can hide.</span></div></div>
+</div></section>
+
+<section class="band" id="film" style="padding-bottom:clamp(40px,5vw,80px)"><div class="wrap"><div class="sl"><span><svg class="tk" aria-hidden="true"><use href="#ep"/></svg>4 / The film</span><span>Say it in 23 seconds.</span></div>
+<div class="two"><h2>Every cost, out loud.</h2><p class="lede">It opens on the mark. On a $125,000 trade, a line climbs to a $1,200 gap. Then the costs arrive one at a time, and the dashed line rises with them, until $350 is left. The camera pulls back to a $100,000 trade on 12 venues, $750 apart, and the lanes fold back into the mark.</p></div></div></section>
+<div class="reel"><div class="fr_"><video id="reel" muted loop playsinline preload="none" poster="img/film.jpg?v=2" data-src="film.mp4?v=2" width="1920" height="1200" aria-label="A film. It opens on the Edgeproof logo. On a $125,000 trade, a white price line climbs to a $1,200 price gap. Six costs arrive one at a time: pool fees, gas, a bridge fee, slippage, price movement and tax. A dashed cost line rises with each one, and the gap shrinks to $350. The text says: A gap is not a profit. Then a $100,000 trade appears on 12 venues as lanes, from Base at $300 to Coinbase at $1,050, $750 apart. The lanes fold back into the Edgeproof logo, with the line: Know the full cost before you trade."></video><button type="button" class="tg" id="reelb" aria-label="Play the film"><svg viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M3 1l13 8-13 8z"/></svg></button></div></div>
+
+<section class="band s1" id="chainfare"><div class="wrap"><div class="sl"><span><svg class="tk" aria-hidden="true"><use href="#ep"/></svg>5 / Chainfare</span><span>Name the fare.</span></div>
+<div class="two"><h2>Same trade. $75 apart.</h2><p class="lede">Chainfare prices one trade on 2 exchanges and 10 chains, with every cost in, cheapest first. We named it for what it shows: a fare is the price of a trip, and every route has one.</p></div>
+<div class="chf rv" id="chf"><div class="top"><h3 id="chT">Buy $10,000 of ETH with USDC</h3><div class="seg" role="group" aria-label="Sample trades" id="chS"></div></div>
+<div class="tl3" id="chTiles"></div>
+<div id="lanes"></div>
+<p class="fine">All in cost includes fees, spread, price impact and gas. Sample data from the Edgeproof site.</p></div>
+<div class="nm_ rv"><div class="x"><b>ChainEX</b><p>Our first name for it. An exchange in South Africa already uses it, so it went before anything was printed.</p></div>
+<div class="k"><b>Chainfare</b><p>A fare is the price of a trip. You see the fare for each route before you get on.</p></div>
+<div><b>Edgeproof</b><p>The brand stays above the feature, so the company is not tied to one crowded word.</p></div></div>
+</div></section>
+
+<section class="band" id="clock"><div class="wrap"><div class="sl"><span><svg class="tk" aria-hidden="true"><use href="#ep"/></svg>6 / The clock</span><span>Find the quiet hours.</span></div>
+<div class="two"><h2>Gas has a rush hour.</h2><p class="lede">Gas goes up when a network is busy. Spread goes up when there are fewer buyers and sellers. Edgeproof records the cost of a trade every 15 minutes, and tells you in a few words if now is a good time.</p></div>
+<div class="clk"><div class="dialw"><svg id="dial" viewBox="0 0 600 600" role="img" aria-label="A 24 hour clock of the cost of one trade. Each spoke is one hour. Longer spokes cost more."></svg>
+<div class="dc" aria-live="polite"><span class="vd" id="dV"></span><b id="dB"></b><span id="dS"></span></div></div>
+<div><div class="seg" role="group" aria-label="Sample trades" id="dSeg"></div>
+<p class="vtx" id="dT"></p>
+<div class="lg_"><span><i style="background:var(--up)"></i>Cheapest hours</span><span><i style="background:#3a4250"></i>Middle</span><span><i style="background:#c44a50"></i>Most expensive hours</span><span><i style="background:var(--ac)"></i>Now</span></div>
+<div class="hr_"><label for="dH">Pick an hour to see its cost</label><input type="range" id="dH" min="0" max="23" step="1" value="23"></div>
+<p class="fine">Average all in cost for each of the last 24 hours, at 2:00 PM ET. Sample data from the Edgeproof demo.</p></div></div>
+</div></section>
+
+<section class="band s1" id="gaps"><div class="wrap"><div class="sl"><span><svg class="tk" aria-hidden="true"><use href="#ep"/></svg>7 / The gap test</span><span>Take out every cost.</span></div>
+<div class="two"><h2>Most gaps die here.</h2><p class="lede">Edgeproof takes every cost out of a price gap, then runs 5 checks on the route. Most gaps end at zero or less, and the site says that this is correct. The biggest gaps get the hardest look, because a very large gap is often a trap.</p></div>
+<div class="gt"><div class="pn rv"><h3>Drag the gap</h3><p class="s">A $1,000 trade between Kraken and Coinbase. On popular coins, the gap is usually smaller than the cost to use it.</p>
+<div class="ctl"><label for="cg">Price gap between venues <output id="cgO">2.00%</output></label><input type="range" id="cg" min="0" max="4" step="0.05" value="2"></div>
+<div class="vr2" id="cgV" aria-live="polite"></div><div id="cgB"></div>
+<div class="be"><span>Gap that you need to break even</span><b>1.88%</b></div>
+<p class="fine">Fees 1.70% for both sides at entry levels, slippage 0.10%, price movement 0.08%, short term tax 45.79% as a worst case. The same math as the calculator on the site.</p></div>
+<div class="pn trap rv"><h3>The biggest gap is a trap</h3><p class="s">NOVA: buy on Base, send, sell on Coinbase. A $500 trade.</p>
+<div class="gp"><b>+$39.50</b><em>TRAP</em></div>
+<p class="s">Same name, different contract. These are two different tokens.</p>
+<div class="gates" id="gates">
+<div class="gate f"><i>FAIL</i><div><b>1. Same token on both sides</b><span>The token on Base and the token on Coinbase are different contracts with the same name.</span></div></div>
+<div class="gate f"><i>FAIL</i><div><b>2. Route open from start to end</b><span>Coinbase paused deposits for NOVA on Base. That is why the price looks wrong.</span></div></div>
+<div class="gate p"><i>PASS</i><div><b>3. Enough depth at your size</b><span>A $500 fill moves the price 0.22% on the buy and 0.28% on the sell.</span></div></div>
+<div class="gate f"><i>FAIL</i><div><b>4. Contract safety</b><span>The safety scan found a 5% sell tax on the Base contract.</span></div></div>
+<div class="gate p"><i>PASS</i><div><b>5. Fresh prices</b><span>The quotes were 0.9 and 0.7 seconds old.</span></div></div>
+</div><p class="fine">Sample route from the Edgeproof demo.</p></div></div>
+</div></section>
+
+<section class="band" id="setups"><div class="wrap"><div class="sl"><span><svg class="tk" aria-hidden="true"><use href="#ep"/></svg>8 / The fair test</span><span>Count the luck.</span></div>
+<div class="two"><h2>Test 200. About 5 pass by luck.</h2><p class="lede">A setup is a rule for when to buy and when to sell. Edgeproof tests each one on price history that it never saw. Then it tells you what most tools leave out: when you test many setups, a few pass by chance.</p></div>
+<div class="ft3 rv"><div><b>70<span style="color:var(--mu)">/</span><span class="b_">30</span></b><p>Train on the first 70% of the history. Lock the rule. Test only on the last 30%.</p><div class="split" aria-hidden="true"><span class="a">Train 70%</span><span class="b">Test 30%</span></div></div>
+<div><b>30</b><p>Trades on new data, at least, before a setup can show a signal. Each one pays fees and slippage.</p></div>
+<div><b class="a_" style="font-size:clamp(44px,5vw,80px);line-height:1.15">1 in 40</b><p>The chance that a setup with no real edge still passes this minimum. The site prints this next to the results.</p></div></div>
+<div class="luck rv" id="luck"><div class="grid200" id="g200" aria-hidden="true"></div>
+<div><h3>200 tests. About <b>5</b> can pass with no real edge.</h3><p>10 setups on 20 coins. So Edgeproof calls a passed setup a lead to watch on paper, not proof. That one sentence costs it a little hype and earns it a lot of trust.</p><p class="fine">The 5 amber squares show the expected count, not real results.</p></div></div>
+</div></section>
+
+<section class="band s1" id="site"><div class="wrap"><div class="sl"><span><svg class="tk" aria-hidden="true"><use href="#ep"/></svg>9 / The site</span><span>Let them use it.</span></div>
+<div class="two"><h2>Try it before you trust it.</h2><p class="lede">The whole app runs on the page, on sample data, with no account and no card. Locked parts keep their shape, blurred, and say which plan opens them. The demo is the sales page. This is the real site, running here. Open the demo and use it.</p></div>
+<div class="frs"><div class="fr dk_"><div class="bar_"><i></i><i></i><i></i><em id="frU">edgeproof.apostrophie.org</em><button type="button" id="frD">Open the demo</button></div><div class="vp" data-w="1280"><iframe data-src="site/index.html" title="A working copy of the Edgeproof website on a desktop screen" loading="lazy" width="1280" height="800"></iframe></div></div>
+<div class="fr ph_"><div class="vp" data-w="390"><iframe data-src="site/index.html" title="A working copy of the Edgeproof website on a phone" loading="lazy" width="390" height="780"></iframe></div></div></div>
+<ul class="feats rv"><li>Chainfare on 12 venues</li><li>The cheapest hours</li><li>Gap math, line by line</li><li>5 checks on each route</li><li>Trap warnings</li><li>Tests on unseen data</li><li>A luck estimate</li><li>22 data sources checked</li><li>Old prices removed</li><li>Blurred locks that sell the plan</li><li>An honest build status</li><li>No wallet, no orders</li></ul>
+</div></section>
+
+<section class="band" id="kit" style="padding-bottom:clamp(40px,5vw,80px)"><div class="wrap"><div class="sl"><span><svg class="tk" aria-hidden="true"><use href="#ep"/></svg>10 / The campaign</span><span>Take it off the screen.</span></div>
+<div class="two"><h2>Know the full cost.</h2><p class="lede">A launch set for the street and the lock screen. Each line comes from the site, each number comes from its sample data, and each piece says so in the small print.</p></div></div></section>
+<div class="kit rv"><picture><source media="(max-width:760px)" srcset="img/kit-tall.jpg?v=1"><img src="img/kit.jpg?v=1" width="2400" height="1500" loading="lazy" alt="Three posters and a phone. A blue poster says Same trade. $75 apart, over 12 cost lanes. A black poster says A gap is not a profit, over a line that clears a dashed cost line. A paper white poster says Gas has a rush hour, over a 24 hour cost clock. The phone shows Edgeproof alerts on the lock screen."></picture></div>
+
+<section class="band" id="handover"><div class="wrap"><div class="sl"><span><svg class="tk" aria-hidden="true"><use href="#ep"/></svg>11 / The handover</span><span>You keep all of it.</span></div>
+<div class="two" style="align-items:start"><h2>So what does Edgeproof own?</h2>
+<ul class="got"><li>1<span>mark<small>A line that has to clear its cost, in 3 strokes.</small></span></li><li>1<span>feature name<small>Chainfare, for the price of a route across chains.</small></span></li><li>12<span>venues<small>Priced side by side, cheapest first.</small></span></li><li>7<span>demo views<small>Cost check, gaps, tests, data checks, tickets, journal and settings.</small></span></li><li>5<span>checks<small>On every route, before a gap is shown.</small></span></li><li>0<span>orders<small>It will never place one, hold your money or ask for your wallet.</small></span></li></ul></div>
+<p class="small">Edgeproof and its logo belong to Edgeproof, an Apostrophie company. Edgeproof is in early access: a research tool, not investment advice. It does not hold funds or place orders. Every price, cost, route, hour and test result on this page is sample data from the Edgeproof site and demo, frozen at December 1, 2026, 2:00 PM ET, and none of it is a trade idea. The film, the posters and the phone alerts are new concept work for this page. The film uses larger sample trades than the site, and alerts are a planned feature. The working copy in section 9 is the real site with the same sample data. Crypto assets can lose all of their value.</p></div></section>
+
+<section class="band bl end" aria-label="Start a project"><span class="dash" aria-hidden="true"></span><div class="wrap" style="position:relative">
+<h2>What can you prove?</h2>
+<div class="row"><p class="lede" style="max-width:25em">Trust is the hardest thing to sell online and the easiest to fake. We build brands that show their math, right on the page. Bring us yours.</p>
+<div class="cta"><a class="btn" href="https://contrarian.apostrophie.org/#brief">Start your brief →</a><a class="lnk" href="https://contrarian.apostrophie.org/work/six-figs/">See the Six Figs page</a></div></div></div></section>
+<footer><div class="wrap"><a class="mk" href="https://contrarian.apostrophie.org/" aria-label="Contrarian home"><svg viewBox="0 0 144 28" class="gr" aria-hidden="true" style="height:16px;color:#fff"><use href="#grain"/></svg><span>CONT<b>RA<i>R</i></b>IAN</span></a>
+<span>© 2026 Contrarian Design. An Apostrophie company.</span>
+<a href="mailto:jason@apostrophie.org">jason@apostrophie.org</a></div></footer>
+
+<script>
+document.documentElement.classList.add('js');
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion: reduce)').matches,NS='http://www.w3.org/2000/svg',MINUS='−';
+const money=v=>(v<0?MINUS:'+')+'$'+Math.abs(v).toFixed(2);
+const seen=(el,fn,th=.25)=>{if(!el)return;if(!('IntersectionObserver' in window)){fn();return}const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){fn();o.disconnect()}}),{threshold:th});o.observe(el)};
+
+/* reveal */
+$$('.rv').forEach(el=>seen(el,()=>el.classList.add('in'),.12));
+
+/* ---------- hero: the cost line ---------- */
+const COSTS=[['Pool fees',.50],['Gas',.05],['Bridge',1.10],['Slippage',.30],['Price move',1.35],['Tax',.65]],GAP=4.70;
+const V=[.10,.34,.22,.62,.48,.95,.80,1.30,1.08,1.62,1.45,1.98,1.78,2.42,2.18,2.80,2.56,3.22,2.98,3.58,3.40,3.88,3.70,4.70];
+const X0=70,X1=1110,Y0=410,K=72,cx=i=>X0+i*(X1-X0)/(V.length-1),cy=v=>Y0-v*K;
+const on=COSTS.map(()=>false);let costNow=0,costTo=0,raf=0;
+{const pts=V.map((v,i)=>cx(i).toFixed(1)+','+cy(v).toFixed(1)).join(' ');
+ let g='<defs><linearGradient id="kg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fcf89" stop-opacity=".55"/><stop offset="1" stop-color="#2fcf89" stop-opacity=".08"/></linearGradient>'+
+ '<pattern id="hz" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ff6262" fill-opacity=".07"/><rect width="2.2" height="8" fill="#ff6262" fill-opacity=".34"/></pattern>'+
+ '<linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f8cff" stop-opacity=".22"/><stop offset="1" stop-color="#4f8cff" stop-opacity="0"/></linearGradient>'+
+ '<clipPath id="ck"><rect id="ckR" x="0" y="0" width="1200" height="'+Y0+'"/></clipPath><clipPath id="cc"><rect id="ccR" x="0" y="'+Y0+'" width="1200" height="0"/></clipPath>'+
+ '<filter id="gl" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="7"/></filter></defs>';
+ for(let d=0;d<=5;d++){const y=cy(d);g+='<line x1="'+X0+'" x2="1160" y1="'+y+'" y2="'+y+'" stroke="#141a21"/><text x="'+(X0-14)+'" y="'+(y+4)+'" text-anchor="end" fill="#5f6670" font-size="12" font-family="JetBrains Mono,monospace">$'+d+'</text>'}
+ const area='M'+cx(0)+','+Y0+' L'+pts.replace(/ /g,' L')+' L'+cx(V.length-1)+','+Y0+' Z';
+ g+='<path d="'+area+'" fill="url(#bg2)"/>';
+ g+='<path d="'+area+'" fill="url(#kg)" clip-path="url(#ck)"/>';
+ g+='<path d="'+area+'" fill="url(#hz)" clip-path="url(#cc)"/>';
+ g+='<polyline points="'+pts+'" fill="none" stroke="#4f8cff" stroke-width="7" stroke-opacity=".5" filter="url(#gl)"/>';
+ g+='<polyline id="pl" points="'+pts+'" fill="none" stroke="#e8ebef" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>';
+ g+='<g id="cln"><line x1="'+X0+'" x2="1160" y1="0" y2="0" stroke="#c3c8cf" stroke-width="2.4" stroke-dasharray="10 9"/> <text id="clT" x="'+(X0+6)+'" y="-12" fill="#ff8a8a" font-size="15" font-weight="600" font-family="JetBrains Mono,monospace">Costs −$0.00</text></g>';
+ const ex=cx(V.length-1),ey=cy(GAP);
+ g+='<circle cx="'+ex+'" cy="'+ey+'" r="16" fill="#4f8cff" opacity=".22"/><circle id="tip" cx="'+ex+'" cy="'+ey+'" r="7" fill="#fff" stroke="#4f8cff" stroke-width="3"/>';
+ g+='<text id="tipT" x="'+(ex-18)+'" y="'+(ey-20)+'" text-anchor="end" fill="#4f8cff" font-size="22" font-weight="600" font-family="JetBrains Mono,monospace">+$4.70</text>';
+ $('#cl').innerHTML=g;
+ const pl=$('#pl'),L=pl.getTotalLength?pl.getTotalLength():2000;
+ if(!calm){pl.style.strokeDasharray=L;pl.style.strokeDashoffset=L;seen($('#stage'),()=>{pl.style.transition='stroke-dashoffset 2.2s cubic-bezier(.4,0,.2,1)';pl.style.strokeDashoffset=0},.3)}
+}
+function drawCost(c){const y=cy(c);$('#cln').setAttribute('transform','translate(0,'+y.toFixed(2)+')');
+ $('#ckR').setAttribute('height',Math.max(0,y).toFixed(2));$('#ccR').setAttribute('y',y.toFixed(2));$('#ccR').setAttribute('height',Math.max(0,Y0-y).toFixed(2));
+ $('#clT').textContent=c<.005?'':'Costs '+MINUS+'$'+c.toFixed(2);const keep=GAP-c;
+ $('#roC').textContent=MINUS+'$'+c.toFixed(2);$('#roK').textContent=money(keep);
+ const big=$('#roBig');if(c<.005){big.textContent=money(GAP);big.className='big b_';$('#roL').textContent='Price gap'}else{big.textContent=money(keep);big.className='big '+(keep>0?'g':'r');$('#roL').textContent='You keep'}
+ $('#tipT').textContent=c<.005?'+$4.70':'keep '+money(keep);$('#tipT').setAttribute('fill',c<.005?'#4f8cff':'#2fcf89')}
+function setCost(){costTo=COSTS.reduce((s,c,i)=>s+(on[i]?c[1]:0),0);
+ $$('#chips .chip').forEach((b,i)=>b.setAttribute('aria-pressed',on[i]));
+ if(calm){costNow=costTo;drawCost(costNow);return}
+ cancelAnimationFrame(raf);const a=costNow,t0=performance.now();
+ const st=t=>{const p=Math.min(1,(t-t0)/650),e=1-Math.pow(1-p,3);costNow=a+(costTo-a)*e;drawCost(costNow);if(p<1)raf=requestAnimationFrame(st)};raf=requestAnimationFrame(st)}
+$('#chips').innerHTML=COSTS.map((c,i)=>'<button type="button" class="chip" aria-pressed="false" data-c="'+i+'"><i></i><span>'+c[0]+'</span><b>'+MINUS+'$'+c[1].toFixed(2)+'</b></button>').join('');
+let auto=null,touched=false;
+$('.ldg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;touched=true;clearTimeout(auto);
+ if(b.id==='cAll'){const all=on.every(x=>x);on.fill(!all);b.textContent=all?'Add every cost':'Start again'}else{const i=+b.dataset.c;on[i]=!on[i];$('#cAll').textContent=on.every(x=>x)?'Start again':'Add every cost'}setCost()});
+drawCost(0);
+if(calm){on.fill(true);setCost();$('#cAll').textContent='Start again'}
+else seen($('#stage'),()=>{let k=0;const nx=()=>{if(touched||k>=COSTS.length){if(k>=COSTS.length)$('#cAll').textContent='Start again';return}on[k++]=true;setCost();auto=setTimeout(nx,900)};auto=setTimeout(nx,2600)},.35);
+
+/* ---------- 1: count the $75 ---------- */
+seen($('#sev'),()=>{if(calm)return;const el=$('#sev'),t0=performance.now();const st=t=>{const p=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-p,4);el.textContent='$'+Math.round(75*e);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)},.4);
+
+/* ---------- mark ---------- */
+$('#mtog').addEventListener('click',e=>{const b=e.currentTarget,off=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',off);$('#bigm').classList.toggle('off',off);
+ b.textContent=off?'Put the cost line back':'Take the cost line away';$('#mcap').textContent=off?'Without it, it is one more chart going up.':'With the cost line, it is a promise: an edge, after every cost.'});
+
+/* ---------- sample data from the Edgeproof site ---------- */
+function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const EX={Kraken:1,Coinbase:1},SZ=10000,USD=p=>'$'+(p*SZ/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const TRADES=[
+ {tok:'ETH',seed:4,lo:.22,hi:.70,v:[['Base',.30],['Ethereum',.34],['Arbitrum',.36],['Hyperliquid',.41],['Solana',.52],['BNB Chain',.55],['Polygon',.63],['Avalanche',.68],['Monad',.74],['Tron',.86],['Kraken',.92],['Coinbase',1.05]]},
+ {tok:'SOL',seed:9,lo:.18,hi:.55,v:[['Solana',.28],['Hyperliquid',.35],['Base',.49],['BNB Chain',.53],['Arbitrum',.56],['Ethereum',.61],['Avalanche',.66],['Polygon',.72],['Monad',.78],['Tron',.88],['Kraken',.94],['Coinbase',1.08]]},
+ {tok:'BTC',seed:15,lo:.24,hi:.68,v:[['Base',.32],['Ethereum',.35],['Arbitrum',.40],['Hyperliquid',.43],['BNB Chain',.47],['Solana',.58],['Avalanche',.66],['Polygon',.74],['Monad',.81],['Tron',.89],['Kraken',.90],['Coinbase',1.03]]}];
+TRADES.forEach(T=>{T.now=T.v[0][1];T.best=T.v[0][0]});
+const N=96,NOWMIN=14*60;
+function costSeries(T){const r=rng(T.seed),ph=r()*24;let a=[];
+ for(let i=0;i<N;i++){const t=i/N*24;a.push(Math.sin((t+ph)/24*2*Math.PI)+.55*Math.sin((t*2+ph*1.7)/24*2*Math.PI)+(r()-.5)*.6)}
+ const mn=Math.min(...a),mx=Math.max(...a);a=a.map(v=>T.lo+(v-mn)/(mx-mn)*(T.hi-T.lo));
+ for(let k=0;k<6;k++)a[N-1-k]=a[N-1-k]*(k/6)+T.now*(1-k/6);return a}
+const SER=TRADES.map(costSeries);
+const minAt=i=>((NOWMIN-(N-1-i)*15)%1440+1440)%1440;
+const fmtMin=m=>{const h=Math.floor(m/60),mm=m%60;return((h+11)%12+1)+':'+String(mm).padStart(2,'0')+(h<12?' AM':' PM')};
+const clock=i=>fmtMin(minAt(i));
+function bestWin(a){let b=0,bv=Infinity;for(let i=0;i+8<=N;i++){const v=a.slice(i,i+8).reduce((x,y)=>x+y,0)/8;if(v<bv){bv=v;b=i}}return {i:b,v:bv}}
+function verdict(T,a){const cheaper=a.filter(v=>v>T.now).length/N,p=Math.round(cheaper*100),bw=bestWin(a);
+ const win=' The cheapest 2 hours today were '+clock(bw.i)+' to '+clock(bw.i+8)+', at about '+bw.v.toFixed(2)+'%.';
+ if(cheaper>=.6)return {c:'good',l:'Good time',t:'Now is cheaper than '+p+'% of the last 24 hours.'+win};
+ if(cheaper>=.35)return {c:'avg',l:'Average time',t:'Now is cheaper than '+p+'% of the last 24 hours.'+win};
+ return {c:'wait',l:'Wait if you can',t:'Now is more expensive than '+(100-p)+'% of the last 24 hours.'+win}}
+function hourly(a){const h=[];for(let i=0;i<24;i++)h.push(a.slice(i*4,i*4+4).reduce((x,y)=>x+y,0)/4);const s=[...h].sort((x,y)=>x-y),t1=s[7],t2=s[15];return h.map((v,i)=>({v,c:v<=t1?'lo':v>t2?'hi':'',m:minAt(i*4)}))}
+
+/* ---------- 5: Chainfare lanes ---------- */
+let cSel=0;
+const seg=(id,sel,fn)=>{$(id).innerHTML=TRADES.map((t,i)=>'<button type="button" data-i="'+i+'" aria-pressed="'+(i===sel)+'">'+t.tok+'</button>').join('');
+ $(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$(id+' button').forEach(x=>x.setAttribute('aria-pressed',x===b));fn(+b.dataset.i)})};
+let lanesShown=false;
+function lanes(){const T=TRADES[cSel],mx=T.v[T.v.length-1][1],w=T.v[T.v.length-1];
+ $('#chT').textContent='Buy $10,000 of '+T.tok+' with USDC';
+ $('#chTiles').innerHTML='<div><small>Cheapest now</small><b>'+USD(T.now)+'</b><span>'+T.best+', '+T.now.toFixed(2)+'%</span></div><div><small>Most expensive</small><b>'+USD(w[1])+'</b><span>'+w[0]+', '+w[1].toFixed(2)+'%</span></div><div class="sv"><small>You save</small><b>'+USD(w[1]-T.now)+'</b><span>on this one trade</span></div>';
+ if(!$('#lanes').children.length)$('#lanes').innerHTML=T.v.map(()=>'<div class="lane"><span class="n"></span><div class="tr"><span></span></div><span class="v"></span></div>').join('');
+ $$('#lanes .lane').forEach((el,i)=>{const r=T.v[i];el.className='lane'+(i===0?' best':i===T.v.length-1?' worst':'');
+  el.querySelector('.n').innerHTML=r[0]+'<small>'+(EX[r[0]]?'Exchange':'Chain')+'</small>';el.querySelector('.v').innerHTML='<b>'+USD(r[1])+'</b><span>'+r[1].toFixed(2)+'%</span>';
+  const bar=el.querySelector('.tr span');bar.style.transitionDelay=(lanesShown?0:i*.07)+'s';if(lanesShown||calm)bar.style.width=(r[1]/mx*100).toFixed(1)+'%'})}
+seg('#chS',0,i=>{cSel=i;lanes()});lanes();
+seen($('#chf'),()=>{lanesShown=true;$$('#lanes .tr span').forEach((b,i)=>{const T=TRADES[cSel];b.style.width=(T.v[i][1]/T.v[T.v.length-1][1]*100).toFixed(1)+'%'});setTimeout(()=>$$('#lanes .tr span').forEach(b=>b.style.transitionDelay='0s'),1600)},.2);
+
+/* ---------- 6: the clock ---------- */
+let dSel=0,dHr=23;const CX=300,CY=300,R0=150;
+function dial(){const a=SER[dSel],T=TRADES[dSel],h=hourly(a),lo=Math.min(...h.map(x=>x.v)),hi=Math.max(...h.map(x=>x.v)),vd=verdict(T,a);
+ const nan0=(NOWMIN/1440)*2*Math.PI-Math.PI/2;let g='<circle cx="300" cy="300" r="'+(R0-14)+'" fill="#0b0e12" stroke="#1b2027"/><circle cx="300" cy="300" r="282" fill="none" stroke="#141a21" stroke-dasharray="2 6"/><line x1="'+(CX+R0*Math.cos(nan0)).toFixed(1)+'" y1="'+(CY+R0*Math.sin(nan0)).toFixed(1)+'" x2="'+(CX+282*Math.cos(nan0)).toFixed(1)+'" y2="'+(CY+282*Math.sin(nan0)).toFixed(1)+'" stroke="#4f8cff" stroke-width="1.5" stroke-dasharray="3 5" opacity=".8"/>';
+ [[0,'12 AM'],[360,'6 AM'],[720,'12 PM'],[1080,'6 PM']].forEach(([m,l])=>{const an=(m/1440)*2*Math.PI-Math.PI/2,x=CX+300*Math.cos(an)*.98,y=CY+300*Math.sin(an)*.98;
+  g+='<text x="'+x.toFixed(1)+'" y="'+(y+4).toFixed(1)+'" text-anchor="middle" fill="#8c939d" font-size="13" font-weight="600" font-family="JetBrains Mono,monospace">'+l+'</text>'});
+ h.forEach((x,i)=>{const m=x.m+30,an=(m/1440)*2*Math.PI-Math.PI/2,half=(.5/24)*2*Math.PI*.78,len=26+(x.v-lo)/(hi-lo)*96,r1=R0,r2=R0+len;
+  const p=(r,t)=>(CX+r*Math.cos(t)).toFixed(1)+','+(CY+r*Math.sin(t)).toFixed(1);
+  const col=x.c==='lo'?'#2fcf89':x.c==='hi'?'#c44a50':'#3a4250';
+  g+='<path class="w'+(i===dHr?'':' ')+'" data-h="'+i+'" d="M'+p(r1,an-half)+' L'+p(r2,an-half)+' A'+r2+','+r2+' 0 0 1 '+p(r2,an+half)+' L'+p(r1,an+half)+' A'+r1+','+r1+' 0 0 0 '+p(r1,an-half)+' Z" fill="'+col+'"'+(i===23?' stroke="#4f8cff" stroke-width="3"':'')+' style="transition-delay:'+(i*.03).toFixed(2)+'s"/>'});
+ const nan=(NOWMIN/1440)*2*Math.PI-Math.PI/2;
+ g+='<line x1="'+(CX+262*Math.cos(nan)).toFixed(1)+'" y1="'+(CY+262*Math.sin(nan)).toFixed(1)+'" x2="'+(CX+282*Math.cos(nan)).toFixed(1)+'" y2="'+(CY+282*Math.sin(nan)).toFixed(1)+'" stroke="#4f8cff" stroke-width="3" stroke-linecap="round"/>';
+ g+='<circle cx="'+(CX+282*Math.cos(nan)).toFixed(1)+'" cy="'+(CY+282*Math.sin(nan)).toFixed(1)+'" r="6" fill="#fff" stroke="#4f8cff" stroke-width="3"/>';
+ g+='<text x="'+(CX+282*Math.cos(nan)-14).toFixed(1)+'" y="'+(CY+282*Math.sin(nan)+24).toFixed(1)+'" text-anchor="end" fill="#4f8cff" font-size="13" font-weight="700" font-family="JetBrains Mono,monospace">NOW 2 PM</text>';
+ $('#dial').innerHTML=g;
+ $('#dV').className='vd '+vd.c;$('#dV').textContent=vd.l;$('#dT').textContent=vd.t;dPick(dHr,h)}
+function dPick(i,h){h=h||hourly(SER[dSel]);dHr=i;const x=h[i],e=(x.m+60)%1440;
+ $$('#dial .w').forEach(p=>p.classList.toggle('dim',+p.dataset.h!==i&&i!==23));
+ $('#dB').textContent=x.v.toFixed(2)+'%';$('#dS').innerHTML=(i===23?'The last hour, to now':fmtMin(x.m)+' to '+fmtMin(e))+'<br>'+USD(x.v)+' on $10,000';$('#dH').value=i}
+seg('#dSeg',0,i=>{dSel=i;dial()});dial();
+$('#dial').addEventListener('pointermove',e=>{const p=e.target.closest('.w');if(p)dPick(+p.dataset.h)});
+$('#dial').addEventListener('pointerleave',()=>dPick(23));
+$('#dH').addEventListener('input',e=>dPick(+e.target.value));
+seen($('#dial'),()=>$('#dial').classList.add('in'),.3);
+
+/* ---------- 7: calculator ---------- */
+function calc(){const gap=+$('#cg').value,size=1000,fee=1.70,tax=45.79,slip=.10,lag=.08,gross=size*gap/100,fees=size*fee/100,sl=size*slip/100,lg=size*lag/100,cost=fees+sl+lg,net=gross-cost,tx=net>0?net*tax/100:0,after=net-tx;
+ $('#cgO').textContent=gap.toFixed(2)+'%';
+ $('#cgV').innerHTML=after>0?'<b class="g m">'+money(after)+'</b>You keep this after all costs and tax.':'<b class="r m">'+money(after)+'</b>You lose this on the trade.';
+ const rows=[['Price gap',gross,'var(--ac)',1],['Taker fees',fees,'var(--dn)'],['Slippage',sl,'var(--dn)'],['Price move',lg,'var(--dn)'],['Tax',tx,'var(--dn)'],[after>=0?'You keep':'You lose',Math.abs(after),after>=0?'var(--up)':'var(--dn)',after>=0?1:0]],mx=Math.max(gross,cost+tx,Math.abs(after),.01);
+ $('#cgB').innerHTML=rows.map(r=>'<div class="br"><span>'+r[0]+'</span><div class="t"><span style="width:'+(r[1]/mx*100).toFixed(1)+'%;background:'+r[2]+'"></span></div><span class="v '+(r[3]?'g':'r')+'">'+(r[3]?'+':MINUS)+'$'+r[1].toFixed(2)+'</span></div>').join('')}
+$('#cg').addEventListener('input',calc);calc();
+seen($('#gates'),()=>$('#gates').classList.add('in'),.2);
+
+/* ---------- 8: luck grid ---------- */
+{const LK=[17,58,103,141,186];$('#g200').innerHTML=Array.from({length:200},()=>'<i></i>').join('');const sq=$$('#g200 i');
+ const done=()=>LK.forEach(k=>sq[k].classList.add('lk'));
+ if(calm){sq.forEach(s=>s.classList.add('sc'));done()}
+ else seen($('#luck'),()=>{let k=0;const st=()=>{for(let j=0;j<8&&k<200;j++,k++)sq[k].classList.add('sc');if(k<200)setTimeout(st,22);else setTimeout(done,250)};st()},.3)}
+
+/* ---------- 9: live site frames ---------- */
+const fit=()=>$$('.vp[data-w]').forEach(v=>{const f=v.querySelector('iframe'),w=+v.dataset.w,s=v.clientWidth/w;f.style.width=w+'px';f.style.height=(v.clientHeight/s)+'px';f.style.transform='scale('+s+')'});
+addEventListener('resize',fit);fit();
+$$('.vp iframe').forEach(f=>seen(f.parentNode,()=>{f.src=f.dataset.src;fit()},0.01));
+$('#frD').addEventListener('click',e=>{const f=$('.dk_ iframe'),b=e.currentTarget,d=b.textContent==='Open the demo';f.src=d?'site/index.html#demo':'site/index.html';b.textContent=d?'Back to the site':'Open the demo';$('#frU').textContent='edgeproof.apostrophie.org'+(d?'/#demo':'');fit()});
+
+/* ---------- film ---------- */
+{const v=$('#reel'),b=$('#reelb');let loaded=false;
+ const load=()=>{if(!loaded){v.src=v.dataset.src;loaded=true}};
+ const ico=p=>{b.innerHTML=p?'<svg viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M2 1h4v16H2zM10 1h4v16h-4z"/></svg>':'<svg viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M3 1l13 8-13 8z"/></svg>';b.setAttribute('aria-label',p?'Pause the film':'Play the film')};
+ let user=false;
+ b.addEventListener('click',()=>{user=true;load();if(v.paused){v.play().catch(()=>{});ico(1)}else{v.pause();ico(0)}});
+ if(!calm&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>{if(user)return;if(e.isIntersecting){load();v.play().then(()=>ico(1)).catch(()=>{})}else{v.pause();ico(0)}}),{threshold:.35}).observe(v)}}
+}
+</script>
+</body>
+</html>
