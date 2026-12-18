@@ -296,7 +296,7 @@ footer{background:var(--ink);color:#fff;padding:28px var(--pad);font:400 14px/1.
 <div class="top_"><h1>Every name had a <em>before.</em></h1>
 <p class="side">On The Way To Winning tells the stories of people, athletes, brands, businesses and organizations before the world knew their names. We built the strategy, the creative, the logo and the website. Drive the road from the first loss to the win. <a href="https://onthewaytowinning.com/" target="_blank" rel="noopener">Visit On The Way To Winning ↗</a></p></div>
 </div>
-<div class="stage" aria-hidden="true"></div><img class="poster" src="img/hero.jpg?v=1" width="1920" height="960" alt=""><canvas id="road" role="img" aria-label="A desert highway at night under the stars, lit by reflectors and headlights. As you drive it, the lines of the before pass one at a time. Dawn breaks in bronze and gold, the W rises like the sun and throws light across the sky, the morning floods white, and the horizon becomes the two rules of the On The Way To Winning logo."></canvas></div>
+<div class="stage" aria-hidden="true"></div><picture><source media="(max-width:980px)" srcset="img/hero-m.jpg?v=2" width="780" height="952"><img class="poster" src="img/hero.jpg?v=2" width="1920" height="955" alt=""></picture><canvas id="road" role="img" aria-label="A desert highway at night under the stars, lit by reflectors and headlights. As you drive it, the lines of the before pass one at a time. Dawn breaks in bronze and gold, the W rises like the sun and throws light across the sky, the morning floods white, and the horizon becomes the two rules of the On The Way To Winning logo."></canvas></div>
 <div class="drive"><span class="lab">Before</span><input type="range" id="drv" min="0" max="1000" step="1" value="0" aria-label="Drive the road, from before to winning" aria-valuetext="Before"><span class="lab">Winning</span><button class="play" type="button" id="pl" aria-label="Drive it for me"><svg viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M2 1l13 8-13 8z"/></svg></button></div>
 <p id="say" aria-live="polite">Drag the diamond, or press play. 6 moments stand between the start and the win.</p>
 </header>
@@ -850,9 +850,12 @@ $$(".up").forEach(e=>seen(e,t=>t.classList.add("in"),.12));
 const fontsReady=Promise.race([Promise.all([document.fonts.load("italic 400 40px 'Playfair Display'"),document.fonts.load("900 40px 'Playfair Display'")]),new Promise(r=>setTimeout(r,1800))]);
 
 /* hero: drive the road */
-{const cv=$("#road"),ctx=cv.getContext&&cv.getContext("2d"),hero=$("#top"),drv=$("#drv"),say=$("#say"),pl=$("#pl");
+{const cv=$("#road"),hero=$("#top"),drv=$("#drv"),say=$("#say"),pl=$("#pl");
+const PWd=$("#pw").getAttribute("d"),PTd=$("#pt").getAttribute("d");let R=null;try{R=makeRoadGL(PWd,PTd)}catch(e){R=null}
+/* no WebGL: keep the lit sunrise still and drop the controls */
+if(!R){cv.style.display="none";$(".drive").style.display="none";say.style.display="none";}
+const ctx=R&&cv.getContext&&cv.getContext("2d");
 if(ctx){
-const PWd=$("#pw").getAttribute("d"),PTd=$("#pt").getAttribute("d");let R=null;try{R=makeRoadGL(PWd,PTd)}catch(e){R=null}if(!R)R=makeRoad(PWd,PTd);
 let W=0,H=0,p=calm?0.75:0,auto=null,lastIdx=-2,ready=false,clock=0,vis=false,idleT=0;
 const size=()=>{const dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);opts();draw()};
 const lum=c=>(0.2126*c[0]+0.7152*c[1]+0.0722*c[2])/255;
