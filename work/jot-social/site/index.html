@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JOT Social | Outcome based social</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://jotsocialmedia.com/">
+<meta name="claude:search" content="JOT Social is the website of a growth studio for outcome based social, aimed at growth brands. It behaves like the social feed it sells: a goal ring that fills as you scroll, a phone lock screen of notifications, an outcome receipt, a how it works story, a fill in the blanks Attention Math calculator, a trending list, an AI answer, a live creator card, locked settings for its standards, a DM thread of answers and a brief written as a chat. Cobalt, bubblegum pink, ink and paper, like an interactive creator agency site.">
+<meta name="description" content="Outcome based social for growth brands. You know what social costs. See what it gets you: a forecast before you spend, a floor if we miss, and a share only when we beat it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22#2747FF%22/%3E%3Cg transform=%22translate(-10.8 -6.9) scale(0.3294)%22%3E%3Cdefs%3E%3Cmask id=%22f%22 maskUnits=%22userSpaceOnUse%22 x=%22-11%22 y=%2211%22 width=%22282%22 height=%22165%22%3E%3Crect x=%22-11%22 y=%2211%22 width=%22282%22 height=%22165%22 fill=%22#fff%22/%3E%3Ccircle cx=%22148.78%22 cy=%2281.68%22 r=%2226.5%22 fill=%22#000%22/%3E%3C/mask%3E%3C/defs%3E%3Cg mask=%22url(#f)%22 fill=%22none%22 stroke-width=%2238%22%3E%3Ccircle cx=%22130%22 cy=%22117%22 r=%2240%22 stroke=%22#FAF7F2%22 stroke-opacity=%220.28%22/%3E%3Cpath stroke=%22#FF9BD2%22 d=%22M130.00 157.00A40 40 0 1 1 148.78 81.68%22/%3E%3C/g%3E%3Ccircle cx=%22148.78%22 cy=%2281.68%22 r=%2217.5%22 fill=%22#FF9BD2%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#0B0B12;--paper:#FAF7F2;--blue:#2747FF;--deep:#1B33C7;--sky:#A9B8FF;--pink:#FF9BD2;--mute:#585866;--line:rgba(11,11,18,.14);--d:'Unbounded','Archivo Black',system-ui,sans-serif;--t:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--bg:var(--paper);--fg:var(--ink);--sub:#4A4A57;--acc:var(--blue);--track:#DCE1F7;--surf:#fff}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--t);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.s-blue :focus-visible,.s-pink :focus-visible{outline-color:var(--ink)}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* scenes: flat colour fields, edge to edge */
+.scene{background:var(--bg);color:var(--fg);padding-block:clamp(72px,10vw,136px);position:relative}
+.s-blue{--bg:var(--blue);--fg:var(--paper);--sub:#DCE2FF;--acc:var(--pink);--track:rgba(250,247,242,.24);--surf:var(--paper);--line:rgba(250,247,242,.22)}
+.s-ink{--bg:var(--ink);--fg:var(--paper);--sub:#B9BACB;--acc:var(--pink);--track:rgba(250,247,242,.2);--surf:#1A1A26;--line:rgba(250,247,242,.14)}
+.s-paper{--bg:var(--paper);--fg:var(--ink);--sub:#4A4A57;--acc:var(--blue);--track:#DCE1F7;--surf:#fff}
+.s-pink{--bg:var(--pink);--fg:var(--ink);--sub:#3A2A35;--acc:var(--blue);--track:rgba(11,11,18,.14);--surf:var(--paper);--line:rgba(11,11,18,.16)}
+.s-sky{--bg:var(--sky);--fg:var(--ink);--sub:#2A2D4A;--acc:var(--blue);--track:rgba(11,11,18,.12);--surf:var(--paper);--line:rgba(11,11,18,.16)}
+
+/* type */
+h1,.h1{font:800 clamp(40px,6.4vw,84px)/.98 var(--d);letter-spacing:-.035em}
+h2{font:800 clamp(32px,4.6vw,56px)/1.02 var(--d);letter-spacing:-.03em}
+h3{font:700 20px/1.2 var(--d);letter-spacing:-.01em}
+.lede{font-size:clamp(17px,1.5vw,19px);line-height:1.55;color:var(--sub);max-width:60ch}
+.lede b{color:var(--fg)}
+.small{font-size:13px;color:var(--sub)}
+.src{font-size:13px;color:var(--sub)}
+.src a{color:inherit}
+
+/* the post header that opens every chapter */
+.ph{display:flex;align-items:center;gap:10px;margin-bottom:22px;font-size:14px}
+.ph .av{width:34px;height:34px;flex:none;border-radius:50%;background:var(--surf);display:grid;place-items:center;box-shadow:0 0 0 2px var(--acc)}
+.ph .av svg{width:22px;height:22px}
+.ph b{font-weight:700}
+.ph span{color:var(--sub)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:2px solid transparent;font:700 16px/1 var(--t);text-decoration:none;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.b-pink{background:var(--pink);color:var(--ink)}
+.b-ink{background:var(--ink);color:var(--paper)}
+.b-blue{background:var(--blue);color:var(--paper)}
+.b-ghost{border-color:currentColor;background:transparent}
+.btn svg{width:18px;height:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);font-size:14px;font-weight:600}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:60;background:rgba(250,247,242,.9);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(11,11,18,.1)}
+.nav .wrap{display:flex;align-items:center;gap:22px;min-height:68px}
+.logo{display:flex;align-items:flex-end;gap:8px;text-decoration:none;color:var(--ink);flex:none}
+.logo svg{height:38px;width:auto;aspect-ratio:282/165;overflow:visible}
+.logo b{font:600 19px/1 var(--t);letter-spacing:-.01em;margin-bottom:-3px}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{display:block;padding:10px 12px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none}
+.nav ul a:hover{background:rgba(11,11,18,.06)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media(max-width:1060px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+
+/* the goal dock: scrolling fills the ring, the end pings */
+.dock{outline:1px solid rgba(250,247,242,.16);position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:70;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 18px;border:0;border-radius:999px;background:var(--ink);color:var(--paper);box-shadow:0 18px 40px -16px rgba(11,11,18,.55);cursor:pointer;text-align:left}
+.dock .dl{display:grid;line-height:1.2}
+.dock .dl b{font-size:14px}
+.dock .dl span{font-size:12.5px;color:#B9BACB}
+.dock svg{width:52px;height:52px;flex:none}
+.dock .tr{stroke:rgba(250,247,242,.2)}
+.dock .ar{stroke:var(--pink);transition:stroke-dashoffset .2s linear}
+.dock .bd{fill:var(--pink);transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.dock.won .bd{transform:scale(1)}
+.dock .kn{transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.dock.won .kn{transform:scale(1)}
+@media(max-width:640px){.dock{padding:6px}.dock .dl{display:none}.dock svg{width:46px;height:46px}}
+
+/* hero */
+.hero{padding-block:clamp(40px,6vw,88px) clamp(64px,8vw,112px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kick{display:inline-flex;align-items:center;gap:10px;min-height:36px;padding:0 16px 0 8px;border-radius:999px;background:rgba(250,247,242,.14);font-size:14px;font-weight:600;margin-bottom:26px}
+.kick i{width:20px;height:20px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 4px rgba(255,155,210,.3)}
+.hero h1{max-width:11.5ch}
+.hero .lede{margin-top:26px;color:#E4E8FF}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .chips{margin-top:24px}
+.hero .chip{border-color:rgba(250,247,242,.32)}
+.stage{position:relative;aspect-ratio:1/1.12;width:100%;max-width:600px;justify-self:center}
+.bigring{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.bigring .tr{stroke:rgba(250,247,242,.18)}
+.bigring .ar{stroke:var(--pink)}
+.bigring .bd{fill:var(--pink)}
+.hr-fill{stroke-dasharray:100 102;animation:hrfill 1.8s cubic-bezier(.65,0,.25,1) .35s both}
+@keyframes hrfill{from{stroke-dashoffset:101}to{stroke-dashoffset:0}}
+.hr-ping{transform-box:fill-box;transform-origin:center;animation:ping .55s cubic-bezier(.3,1.6,.5,1) 2.1s both}
+@keyframes ping{from{transform:scale(0)}to{transform:scale(1)}}
+
+/* phone */
+.phone{position:relative;border-radius:46px;background:#14141E;padding:11px;box-shadow:0 0 0 2px #2B2B3A inset,0 40px 80px -30px rgba(5,8,50,.7)}
+.phone .scr{position:relative;border-radius:36px;overflow:hidden;height:100%}
+.phone .isl{position:absolute;top:10px;left:50%;width:31%;height:24px;margin-left:-15.5%;border-radius:20px;background:#000;z-index:3}
+.lock{position:absolute;left:50%;top:50%;width:min(53%,300px);aspect-ratio:9/19;transform:translate(-50%,-50%) rotate(-4deg)}
+.lock .scr{background:linear-gradient(170deg,#2C3FD8,#120F3A 70%);color:var(--paper);padding:56px 12px 14px;display:flex;flex-direction:column}
+.lock .time{text-align:center;font:600 clamp(38px,4.2vw,54px)/1 var(--t);letter-spacing:-.02em}
+.lock .date{text-align:center;font-size:13px;font-weight:600;opacity:.85;margin-top:6px}
+.notes{margin-top:auto;display:grid;gap:7px}
+.nt{background:rgba(250,247,242,.86);color:var(--ink);border-radius:18px;padding:9px 11px;display:grid;grid-template-columns:28px minmax(0,1fr);gap:2px 9px;font-size:12px;line-height:1.3;animation:drop .5s cubic-bezier(.2,1.2,.4,1) both;backdrop-filter:blur(8px)}
+.nt .ic{grid-row:span 2;width:28px;height:28px;border-radius:8px;background:var(--blue);display:grid;place-items:center}
+.nt .ic svg{width:20px;height:20px}
+.nt .hd{display:flex;justify-content:space-between;gap:6px}
+.nt .hd b{font-size:12px}
+.nt .hd span{color:#62626F;font-size:11px}
+.nt p{color:#30303C}
+.nt:nth-child(1){animation-delay:.7s}.nt:nth-child(2){animation-delay:1.15s}.nt:nth-child(3){animation-delay:1.6s}.nt:nth-child(4){animation-delay:2.05s}
+@keyframes drop{from{opacity:0;transform:translateY(-14px) scale(.96)}to{opacity:1;transform:none}}
+.stk{position:absolute;z-index:4;font:700 13px/1 var(--d);padding:12px 16px;border-radius:999px;white-space:nowrap}
+.stk1{background:var(--pink);color:var(--ink);left:0;top:3%;transform:rotate(-8deg)}
+.stk2{background:var(--paper);color:var(--blue);right:0;bottom:12%;transform:rotate(6deg)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero h1{max-width:14ch}.stage{max-width:460px;margin-top:8px}}
+@media(max-width:600px){.stage{aspect-ratio:1/1.5}.lock{width:72%}.stk{font-size:11.5px;padding:10px 13px}}
+.concept{position:absolute;left:0;right:0;bottom:-34px;text-align:center;font-size:12.5px;color:#D3DAFF}
+
+/* outcomes: price tag versus receipt */
+.oc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.oc .lede{margin-top:22px}
+.tag{margin-top:40px;position:relative;display:inline-grid;gap:6px;padding:26px 30px 26px 54px;background:var(--ink);color:var(--paper);border-radius:14px 26px 26px 14px;clip-path:polygon(26px 0,100% 0,100% 100%,26px 100%,0 50%);transform:rotate(-3deg)}
+.tag::before{content:"";position:absolute;left:22px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--paper)}
+.tag small{font-size:13px;color:#B9BACB}
+.tag strong{font:800 clamp(30px,3.4vw,42px)/1 var(--d);letter-spacing:-.02em}
+.tag s{font-size:15px;color:#B9BACB}
+.q{margin-top:22px;font:700 clamp(19px,1.8vw,23px)/1.3 var(--d);letter-spacing:-.01em;max-width:22ch}
+.rc{background:#fff;color:var(--ink);padding:34px clamp(22px,3vw,38px) 40px;position:relative;filter:drop-shadow(0 28px 40px rgba(11,11,18,.16))}
+.rc::before,.rc::after{content:"";position:absolute;left:0;right:0;height:12px;background:radial-gradient(circle at 10px 12px,transparent 8px,#fff 8.5px) 0 0/20px 12px repeat-x}
+.rc::before{top:-11px}
+.rc::after{bottom:-11px;transform:scaleY(-1)}
+.rc .rh{display:flex;justify-content:space-between;align-items:end;gap:12px;padding-bottom:16px;border-bottom:2px dashed rgba(11,11,18,.2)}
+.rc .rh b{font:800 18px/1.1 var(--d)}
+.rc .rh span{font-size:13px;color:#5A5A68}
+.rl{padding:20px 0;border-bottom:2px dashed rgba(11,11,18,.2);display:grid;gap:8px}
+.rl .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.rl h3{font-size:24px}
+.rl .when{font-size:13px;font-weight:700;color:var(--blue)}
+.rl p{color:#3F3F4C;font-size:15.5px}
+.fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px}
+.fx div{border-radius:10px;padding:8px 10px;font-size:12.5px;font-weight:600;background:#EEF1FF}
+.fx div b{display:block;font:800 18px/1.1 var(--d);color:var(--ink)}
+.fx div:nth-child(2){background:var(--blue);color:#DCE2FF}
+.fx div:nth-child(2) b{color:var(--paper)}
+.rt{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:18px}
+.rt b{font:800 18px/1.2 var(--d)}
+.rt span{font-size:14px;color:#3F3F4C;text-align:right}
+.fine{margin-top:34px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;padding:22px 24px;border-radius:22px;background:var(--ink);color:var(--paper)}
+.fine b{font:800 15px/1.3 var(--d);color:var(--pink)}
+.fine p{font-size:15.5px;color:#E3E3EE}
+@media(max-width:900px){.oc{grid-template-columns:minmax(0,1fr)}.fine{grid-template-columns:minmax(0,1fr)}}
+
+/* how it works: steps beside a story */
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:clamp(32px,5vw,80px);align-items:center}
+.steps{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:4px}
+.steps button{width:100%;display:grid;grid-template-columns:88px minmax(0,1fr);gap:4px 16px;align-items:baseline;text-align:left;padding:14px 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;min-height:44px}
+.steps button:hover{background:rgba(250,247,242,.06)}
+.steps button[aria-current=true]{background:rgba(250,247,242,.1)}
+.steps .d{font-size:13px;font-weight:700;color:var(--pink);grid-row:span 2}
+.steps h3{font-size:18px}
+.steps p{font-size:15px;color:var(--sub)}
+.story{position:relative;aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:var(--blue);color:var(--paper);box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.story .bars{position:absolute;top:12px;left:12px;right:12px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;z-index:3}
+.story .bars i{height:3px;border-radius:3px;background:rgba(250,247,242,.3);overflow:hidden}
+.story .bars i b{display:block;height:100%;width:0;background:var(--paper)}
+.story .bars i.seen b{width:100%}
+.story .bars i.now b{animation:bar var(--dur,5s) linear forwards}
+.story.paused .bars i.now b{animation-play-state:paused}
+@keyframes bar{from{width:0}to{width:100%}}
+.story .sh{position:absolute;top:26px;left:14px;right:14px;display:flex;align-items:center;gap:8px;font-size:13px;z-index:3}
+.story .sh .av{width:30px;height:30px;border-radius:50%;background:var(--paper);display:grid;place-items:center}
+.story .sh .av svg{width:20px;height:20px}
+.story .sh span{opacity:.8}
+.slide{position:absolute;inset:0;padding:92px 26px 30px;display:flex;flex-direction:column;opacity:0;transition:opacity .35s ease}
+.slide.on{opacity:1}
+.slide .art{flex:1;display:grid;place-items:center}
+.slide .art svg{width:62%;height:auto}
+.slide .day{font-size:14px;font-weight:700;color:var(--pink)}
+.slide h3{font:800 clamp(30px,3vw,38px)/1 var(--d);margin:8px 0 10px;letter-spacing:-.02em}
+.slide p{font-size:15.5px;color:#E4E8FF}
+.slide:nth-child(even){background:var(--ink)}
+.tap{position:absolute;top:0;bottom:0;width:40%;border:0;background:transparent;cursor:pointer;z-index:4}
+.tap.l{left:0}.tap.r{right:0}
+.machines{margin-top:30px;font:700 clamp(18px,1.7vw,22px)/1.35 var(--d);letter-spacing:-.01em;max-width:30ch}
+.machines span{display:block;font:400 15px/1.5 var(--t);color:var(--sub);margin-top:8px;letter-spacing:0}
+@media(max-width:860px){.how{grid-template-columns:minmax(0,1fr)}.story{max-width:360px;width:100%;justify-self:center}}
+
+/* attention math: a sentence you fill in */
+.mh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:24px 56px;align-items:end}
+.mx{margin-top:44px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:20px;align-items:stretch}
+.pad{background:var(--paper);border-radius:32px;padding:clamp(24px,3.2vw,44px)}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.presets button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;font-weight:600;cursor:pointer}
+.presets button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.sent{font:600 clamp(21px,2.3vw,30px)/1.75 var(--d);letter-spacing:-.015em}
+.fld{display:inline-flex;align-items:baseline;gap:2px;padding:0 10px;margin:0 2px;border-radius:14px;background:#EEF1FF;color:var(--blue);white-space:nowrap}
+.fld input{width:var(--w,4.2ch);border:0;background:transparent;font:800 1em/1.4 var(--d);color:var(--blue);padding:2px 0;text-align:center;border-bottom:3px solid var(--blue)}
+.fld input:focus{outline:none;border-bottom-color:var(--pink)}
+.fld:focus-within{box-shadow:0 0 0 3px var(--pink)}
+.mx .small{margin-top:22px}
+.res{background:var(--ink);color:var(--paper);border-radius:32px;padding:clamp(24px,3.2vw,44px);display:flex;flex-direction:column;gap:18px}
+.res h3{font-size:17px;color:#B9BACB;font-family:var(--t);font-weight:600}
+.fun{display:grid;gap:8px}
+.fun .row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px}
+.fun .bar{height:50px;border-radius:14px;background:var(--blue);display:flex;align-items:center;padding:0 14px;font-size:14px;font-weight:600;transition:width .4s ease;min-width:120px;max-width:100%}
+.fun .row:nth-child(2) .bar{background:var(--sky);color:var(--ink)}
+.fun .row:nth-child(3) .bar{background:var(--pink);color:var(--ink)}
+.fun output{font:800 clamp(22px,2.4vw,30px)/1 var(--d);text-align:right}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.trio div{border:1.5px solid rgba(250,247,242,.18);border-radius:18px;padding:12px 14px;font-size:13px;color:#B9BACB}
+.trio output{display:block;font:800 26px/1.1 var(--d);color:var(--paper);margin-bottom:2px}
+.spd{display:flex;align-items:center;gap:14px;padding-top:6px;border-top:1.5px solid rgba(250,247,242,.16)}
+.spd svg{width:56px;height:56px;flex:none}
+.spd small{display:block;font-size:13px;color:#B9BACB}
+.spd b{font:800 19px/1.2 var(--d)}
+#o-why{font-size:14.5px;color:#D9D9E6}
+.res .btn{align-self:flex-start;margin-top:auto}
+@media(max-width:960px){.mh,.mx{grid-template-columns:minmax(0,1fr)}}
+
+/* the outcomes engine: six highlights, three speeds */
+.eh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;align-items:end}
+.seg{display:inline-flex;padding:5px;border-radius:999px;background:rgba(11,11,18,.24);gap:4px}
+.seg button{min-height:44px;padding:0 20px;border:0;border-radius:999px;background:transparent;font-weight:700;cursor:pointer;color:var(--paper)}
+.seg button[aria-pressed=true]{background:var(--paper);color:var(--blue)}
+.seg-l{font-size:13px;color:var(--sub);margin-bottom:8px;text-align:right}
+.parts{list-style:none;padding:0;margin:48px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 36px}
+.part{display:grid;grid-template-columns:88px minmax(0,1fr);gap:18px;align-items:start;transition:opacity .3s ease}
+.hl{position:relative;width:88px;height:88px}
+.hl svg.r{position:absolute;inset:0;width:100%;height:100%;transform:rotate(90deg)}
+.hl .tr{stroke:rgba(250,247,242,.22)}
+.hl .ar{stroke:var(--pink);stroke-dasharray:100 102;stroke-dashoffset:0;transition:stroke-dashoffset .6s cubic-bezier(.65,0,.25,1)}
+.hl .ic{position:absolute;inset:14px;border-radius:50%;background:var(--paper);display:grid;place-items:center}
+.hl .ic svg{width:34px;height:34px}
+.part h3{font-size:21px;margin-top:4px}
+.part p{margin-top:8px;font-size:15.5px;color:var(--sub)}
+.part em{display:block;margin-top:8px;font-style:normal;font-weight:700;font-size:15px}
+.part.off{opacity:.42}
+.part.off .ar{stroke-dashoffset:101}
+.part .in{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(250,247,242,.14)}
+.where{margin-top:56px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.where b{margin-right:8px;font-size:15px}
+.where .chip{border-color:rgba(250,247,242,.3)}
+@media(max-width:1000px){.parts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.eh{grid-template-columns:minmax(0,1fr)}.seg-l{text-align:left}.parts{grid-template-columns:minmax(0,1fr)}}
+
+/* why now: trending, with added context */
+.wn{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);align-items:start}
+.trend{background:var(--surf);border-radius:28px;padding:10px clamp(18px,2.4vw,28px)}
+.trend .th{display:flex;justify-content:space-between;align-items:center;padding:16px 0 10px;font-weight:700}
+.trend .th span{font-size:13px;color:var(--sub);font-weight:500}
+.tr-row{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:4px 22px;align-items:baseline;padding:20px 0;border-top:1px solid var(--line)}
+.tr-row strong{font:800 clamp(34px,4vw,52px)/1 var(--d);color:var(--pink);letter-spacing:-.03em;grid-row:span 2}
+.tr-row p{font-size:16px}
+.tr-row .src{font-size:13px}
+.ctx{margin-top:26px;border-radius:22px;border:1.5px solid var(--line);padding:20px 22px}
+.ctx .cl{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin-bottom:8px;color:var(--pink)}
+.ctx .cl i{width:18px;height:18px;border-radius:50%;border:2px solid var(--pink);display:grid;place-items:center;font-style:normal;font-size:11px}
+.ctx p{font-size:15.5px;color:var(--sub)}
+@media(max-width:900px){.wn{grid-template-columns:minmax(0,1fr)}}
+
+/* search: be the answer */
+.sa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.sa .lede+.lede{margin-top:14px}
+.tactics{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.tactics li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:12px;align-items:baseline;font-weight:600}
+.tactics li::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--blue);transform:translateY(1px)}
+.ai{background:#fff;border-radius:30px;box-shadow:0 30px 60px -30px rgba(11,11,18,.35);overflow:hidden}
+.ai .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 20px;border-bottom:1px solid rgba(11,11,18,.08);font-size:14px;font-weight:700}
+.ai .bar span{font-weight:500;color:#5A5A68;font-size:13px}
+.ai .body{padding:22px 20px;display:grid;gap:14px}
+.ask{justify-self:end;max-width:86%;background:var(--ink);color:var(--paper);padding:12px 16px;border-radius:20px 20px 6px 20px;font-size:15.5px}
+.ans{max-width:94%;display:grid;gap:10px}
+.ans .who{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:#5A5A68}
+.ans .who i{width:22px;height:22px;border-radius:50%;background:conic-gradient(var(--blue),var(--sky),var(--pink),var(--blue))}
+.ans p{font-size:15.5px;min-height:5.2em}
+.ans p mark{background:#E4E9FF;color:var(--ink);border-radius:6px;padding:0 3px}
+.cites{display:flex;flex-wrap:wrap;gap:6px}
+.cites span{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px;background:#F1F1F5}
+.cites span.me{background:var(--blue);color:var(--paper)}
+.tracker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(11,11,18,.08);border-top:1px solid rgba(11,11,18,.08)}
+.tracker div{background:#fff;padding:14px 16px;font-size:12.5px;color:#5A5A68}
+.tracker b{display:block;font:800 24px/1.1 var(--d);color:var(--ink)}
+.ai .foot2{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 20px;border-top:1px solid rgba(11,11,18,.08)}
+.ai .foot2 button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(11,11,18,.18);background:transparent;font-weight:600;font-size:14px;cursor:pointer}
+@media(max-width:900px){.sa{grid-template-columns:minmax(0,1fr)}}
+
+/* creators: the Bench */
+.bh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:end}
+.race{display:grid;gap:14px;background:var(--paper);border-radius:28px;padding:24px clamp(18px,2.6vw,30px)}
+.race h3{font:600 14px/1.3 var(--t);color:#4A4A57}
+.lane{display:grid;gap:6px}
+.lane .lb{display:flex;justify-content:space-between;gap:10px;font-size:14px;font-weight:600}
+.lane .tk{height:16px;border-radius:999px;background:rgba(11,11,18,.08);overflow:hidden}
+.lane .tk i{display:block;height:100%;border-radius:999px}
+.lane.slow i{width:100%;background:repeating-linear-gradient(90deg,#B9B4C4 0 10px,#CDC8D6 10px 20px)}
+.lane.fast i{width:7.8%;background:var(--blue)}
+.perks{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px}
+.perks li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.perks .bd{width:44px;height:44px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.perks .bd svg{width:22px;height:22px}
+.perks b{display:block;font:700 17px/1.25 var(--d)}
+.perks span{font-size:15px;color:var(--sub)}
+.rates{margin-top:48px;overflow-x:auto;border-radius:24px;background:var(--paper)}
+.rates table{width:100%;border-collapse:collapse;font-size:15px}
+.rates th,.rates td{text-align:left;padding:14px 20px;border-bottom:1px solid rgba(11,11,18,.1)}
+.rates th{font-size:13px;color:#4A4A57;font-weight:600}
+.rates td:first-child{font:800 16px/1.2 var(--d)}
+.rates tr:last-child td{border-bottom:0}
+.bench .src{margin-top:12px}
+.apply{margin-top:64px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px;align-items:start}
+.form{background:var(--paper);border-radius:32px;padding:clamp(22px,3vw,40px)}
+.form h3{font-size:24px}
+.form > p{margin-top:6px;color:#4A4A57}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.f{display:grid;gap:6px}
+.f.w{grid-column:1/-1}
+.f label{font-size:14px;font-weight:600}
+.f input,.f select,.f textarea{width:100%;min-height:50px;padding:12px 16px;border-radius:14px;border:1.5px solid rgba(11,11,18,.2);background:#fff;font-size:16px}
+.f textarea{min-height:96px;resize:vertical}
+.f select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230B0B12' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 16px center/12px 8px;padding-right:40px}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(39,71,255,.25)}
+.ck{display:flex;gap:12px;align-items:center;font-size:15px;font-weight:600;min-height:44px;cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:var(--blue);flex:none}
+.err{min-height:1.4em;margin-top:10px;font-weight:700;color:#B0124F}
+.done{display:none;margin-top:14px;padding:18px;border-radius:18px;background:#EEF1FF;color:var(--ink)}
+.done.on{display:block}
+.done pre{white-space:pre-wrap;font:13px/1.5 var(--t);background:#fff;border-radius:12px;padding:12px;margin:10px 0 0;max-height:220px;overflow:auto}
+.card{position:sticky;top:96px;background:var(--ink);color:var(--paper);border-radius:32px;padding:26px;display:grid;gap:18px}
+.card .top{display:flex;align-items:center;gap:16px}
+.card .pic{position:relative;width:84px;height:84px;flex:none}
+.card .pic svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(90deg)}
+.card .pic .tr{stroke:rgba(250,247,242,.2)}
+.card .pic .ar{stroke:var(--pink);stroke-dasharray:100 102;transition:stroke-dashoffset .5s ease}
+.card .pic span{position:absolute;inset:13px;border-radius:50%;background:var(--pink);color:var(--ink);display:grid;place-items:center;font:800 26px/1 var(--d)}
+.card .nm{font:800 21px/1.15 var(--d);overflow-wrap:anywhere}
+.card .hd{color:#B9BACB;font-size:14px;overflow-wrap:anywhere}
+.card .st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.card .st div{border-radius:16px;background:rgba(250,247,242,.07);padding:10px 12px;font-size:12px;color:#B9BACB}
+.card .st b{display:block;font:700 15px/1.25 var(--d);color:var(--paper)}
+.card .mk{font-size:14.5px;color:#D9D9E6;min-height:1.5em}
+.card .bdg{display:flex;flex-wrap:wrap;gap:6px}
+.card .bdg span{font-size:12.5px;font-weight:700;padding:6px 11px;border-radius:999px;background:rgba(250,247,242,.1);color:#B9BACB}
+.card .bdg span.on{background:var(--pink);color:var(--ink)}
+.card .paid{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;border-radius:18px;background:var(--blue);font-weight:700}
+.card .paid span{font-size:13px;font-weight:500;color:#DCE2FF}
+@media(max-width:960px){.bh,.apply{grid-template-columns:minmax(0,1fr)}.card{position:static}.perks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.perks,.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* pricing */
+.plans{margin-top:52px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
+.plan{border-radius:30px;padding:26px 24px;background:#fff;display:flex;flex-direction:column;gap:12px}
+.plan .pr{width:58px;height:58px}
+.plan .pr .tr{stroke:#DCE1F7}
+.plan .pr .ar{stroke:var(--blue)}
+.plan .pr .bd{fill:var(--blue)}
+.plan .for{font-size:13.5px;font-weight:600;color:#4A4A57}
+.plan h3{font-size:24px}
+.plan .price{font:800 32px/1 var(--d);letter-spacing:-.02em}
+.plan .price small{display:block;font:500 13.5px/1.4 var(--t);color:#4A4A57;margin-top:6px;letter-spacing:0}
+.plan ul{list-style:none;padding:14px 0 0;margin:4px 0 0;display:grid;gap:9px;border-top:1px solid rgba(11,11,18,.1);font-size:14.5px}
+.plan li{display:grid;grid-template-columns:10px minmax(0,1fr);gap:10px;align-items:baseline}
+.plan li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue)}
+.plan .btn{margin-top:auto}
+.plan.hot{background:var(--blue);color:var(--paper)}
+.plan.hot .for,.plan.hot .price small{color:#DCE2FF}
+.plan.hot ul{border-color:rgba(250,247,242,.22)}
+.plan.hot li::before{background:var(--pink)}
+.plan.hot .pr .tr{stroke:rgba(250,247,242,.24)}
+.plan.hot .pr .ar{stroke:var(--pink)}
+.plan.hot .pr .bd{fill:var(--pink)}
+.plan.dark{background:var(--ink);color:var(--paper)}
+.plan.dark .for,.plan.dark .price small{color:#B9BACB}
+.plan.dark ul{border-color:rgba(250,247,242,.16)}
+.plan.dark li::before{background:var(--pink)}
+.plan.dark .pr .tr{stroke:rgba(250,247,242,.2)}
+.plan.dark .pr .ar{stroke:var(--pink)}
+.plan.dark .pr .bd{fill:var(--pink)}
+.terms{margin-top:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.term{border-radius:24px;padding:20px 22px;border:1.5px solid rgba(11,11,18,.14)}
+.term h3{font-size:17px}
+.term p{margin-top:8px;font-size:14.5px;color:#4A4A57}
+.min{margin-top:24px;font-size:15px;color:#4A4A57;max-width:80ch}
+@media(max-width:1100px){.plans,.terms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.plans,.terms{grid-template-columns:minmax(0,1fr)}}
+
+/* the chain: a three way collab */
+.chain{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.collab{background:var(--surf);border-radius:30px;padding:24px}
+.collab .ch{display:flex;align-items:center;gap:14px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.avs{display:flex}
+.avs i{width:44px;height:44px;border-radius:50%;border:3px solid var(--surf);display:grid;place-items:center;font:800 15px/1 var(--d);font-style:normal;margin-left:-12px}
+.avs i:first-child{margin-left:0;background:var(--paper);color:var(--ink)}
+.avs i:nth-child(2){background:var(--pink);color:var(--ink)}
+.avs i:nth-child(3){background:var(--blue);color:var(--paper)}
+.collab .ch b{font-size:15px}
+.collab .ch span{display:block;font-size:13px;color:var(--sub)}
+.links{list-style:none;padding:0;margin:0;display:grid}
+.links li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid var(--line);position:relative}
+.links li:last-child{border-bottom:0;padding-bottom:4px}
+.links .n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:800 15px/1 var(--d)}
+.links li:nth-child(1) .n{background:var(--paper);color:var(--ink)}
+.links li:nth-child(2) .n{background:var(--pink);color:var(--ink)}
+.links li:nth-child(3) .n{background:var(--blue);color:var(--paper)}
+.links li:not(:last-child)::after{content:"";position:absolute;left:21px;top:68px;bottom:-16px;width:2px;background:var(--line)}
+.links small{font-size:13px;font-weight:700;color:var(--pink)}
+.links h3{font-size:20px;margin:2px 0 4px}
+.links p{font-size:15px;color:var(--sub)}
+.links a{font-size:14px;font-weight:600}
+.here{display:inline-flex;align-items:center;gap:8px;margin-top:8px;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--blue);color:var(--paper)}
+.here i{width:10px;height:10px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 0 rgba(255,155,210,.7);animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(255,155,210,0)}100%{box-shadow:0 0 0 0 rgba(255,155,210,0)}}
+.chain .q{color:var(--fg)}
+@media(max-width:900px){.chain{grid-template-columns:minmax(0,1fr)}}
+
+/* why jot */
+.wj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,80px);align-items:center}
+.mark{color:var(--paper);--mark:var(--pink);--track:rgba(250,247,242,.24)}
+.mark svg{width:100%;height:auto;aspect-ratio:282/165;display:block;overflow:visible}
+.mark .parts3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px;text-align:center}
+.mark .parts3 div{border-top:2px solid rgba(250,247,242,.5);padding-top:12px;font-size:14.5px;color:#E4E8FF}
+.mark .parts3 b{display:block;font:700 16px/1.25 var(--d);color:var(--pink);margin-bottom:4px}
+.mark .replay{margin-top:20px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(250,247,242,.4);background:transparent;color:var(--paper);font-weight:600;cursor:pointer}
+.wj .lede{margin-top:20px}
+.defs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+.defs div{background:var(--paper);color:var(--ink);border-radius:22px;padding:18px 20px}
+.defs b{font:800 26px/1 var(--d)}
+.defs i{font-size:13px;color:#5A5A68;margin-left:6px}
+.defs p{margin-top:8px;font-size:15px}
+.wj .src{margin-top:12px;color:#DCE2FF}
+.wj .q{margin-top:26px;max-width:26ch}
+.wf .wf-fill{stroke-dasharray:100 102;animation:hrfill 1.4s cubic-bezier(.65,0,.25,1) .2s both}
+.wf .wf-ping{transform-box:fill-box;transform-origin:center;animation:ping .5s cubic-bezier(.3,1.6,.5,1) 1.55s both}
+@media(max-width:900px){.wj{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.defs{grid-template-columns:minmax(0,1fr)}}
+
+/* rules: settings that are locked on */
+.rr{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);align-items:start}
+.rr .lede{margin-top:20px}
+.set{background:#fff;border-radius:30px;overflow:hidden;box-shadow:0 30px 60px -36px rgba(11,11,18,.35)}
+.set .sh2{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 22px;font-weight:700;border-bottom:1px solid rgba(11,11,18,.08)}
+.set .sh2 span{font-size:13px;font-weight:500;color:#5A5A68}
+.set ul{list-style:none;padding:0;margin:0}
+.set li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px 22px;border-bottom:1px solid rgba(11,11,18,.08);font-weight:600}
+.set li:last-child{border-bottom:0}
+.sw{position:relative;width:56px;height:34px;border-radius:999px;border:0;background:var(--blue);cursor:pointer;flex:none}
+.sw::after{content:"";position:absolute;top:4px;right:4px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.sw.nope{animation:nope .4s ease}
+@keyframes nope{20%,60%{transform:translateX(-4px)}40%,80%{transform:translateX(4px)}}
+.set .note{padding:12px 22px;font-size:14px;font-weight:600;color:var(--blue);min-height:46px;border-top:1px solid rgba(11,11,18,.08)}
+@media(max-width:900px){.rr{grid-template-columns:minmax(0,1fr)}}
+
+/* questions: a DM thread */
+.qa{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,80px);align-items:start}
+.qa > div:first-child,.rr > div:first-child,.st2 > div:first-child{position:sticky;top:110px}
+.qa .lede{margin-top:20px}
+.dm{background:var(--surf);border-radius:30px;overflow:hidden}
+.dm .dh{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.dm .dh .av{width:40px;height:40px;border-radius:50%;background:var(--paper);display:grid;place-items:center}
+.dm .dh .av svg{width:26px;height:26px}
+.dm .dh b{display:block;font-size:15px}
+.dm .dh span{font-size:13px;color:var(--sub)}
+.thread{padding:20px;display:grid;gap:8px}
+.msg{max-width:84%;padding:11px 15px;font-size:15px;line-height:1.45}
+.msg.q2{justify-self:end;background:var(--blue);color:var(--paper);border-radius:20px 20px 6px 20px;font-weight:600;margin-top:10px}
+.msg.a2{justify-self:start;background:#2A2A38;color:#EDEDF5;border-radius:20px 20px 20px 6px}
+.thread .seen{justify-self:end;font-size:12px;color:var(--sub)}
+@media(max-width:900px){.qa{grid-template-columns:minmax(0,1fr)}.qa > div:first-child,.rr > div:first-child{position:static}}
+
+/* start: the brief as a conversation */
+.st2{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:start}
+.st2 .lede{margin-top:20px;color:#E4E8FF}
+.st2 .mail{margin-top:22px;font-weight:600}
+.mymath{display:none;margin-top:24px;padding:18px 20px;border-radius:22px;background:var(--paper);color:var(--ink)}
+.mymath.on{display:block}
+.mymath b{font:700 15px/1.3 var(--d)}
+.mymath p{margin-top:6px;font-size:14.5px}
+.convo{background:var(--paper);color:var(--ink);border-radius:32px;padding:clamp(18px,2.6vw,32px);display:grid;gap:16px}
+.cv{display:grid;gap:8px}
+.cv .say{justify-self:start;max-width:88%;display:flex;gap:10px;align-items:flex-end}
+.cv .say i{width:30px;height:30px;flex:none;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.cv .say i svg{width:20px;height:20px}
+.cv .say p{background:#ECECF3;border-radius:20px 20px 20px 6px;padding:11px 15px;font-size:15.5px;font-weight:600}
+.cv .rep{justify-self:end;width:min(100%,560px);background:var(--blue);border-radius:22px 22px 6px 22px;padding:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.cv .rep .f.w{grid-column:1/-1}
+.cv .rep label{color:#DCE2FF;font-size:13px}
+.cv .rep input,.cv .rep select,.cv .rep textarea{border-color:transparent}
+.send{display:flex;justify-content:flex-end;align-items:center;gap:14px;flex-wrap:wrap}
+.convo .err{margin:0}
+@media(max-width:960px){.st2{grid-template-columns:minmax(0,1fr)}.st2 > div:first-child{position:static}}
+@media(max-width:560px){.cv .rep{grid-template-columns:minmax(0,1fr)}}
+
+/* footer */
+.foot{background:var(--ink);color:var(--paper);padding:88px 0 110px;--mark:var(--pink);--track:rgba(250,247,242,.28)}
+.foot .big{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px;padding-bottom:44px;border-bottom:1px solid rgba(250,247,242,.14)}
+.foot .fm{display:flex;align-items:flex-end;gap:12px}
+.foot .fm svg{width:clamp(180px,26vw,330px);height:auto;aspect-ratio:282/165}
+.foot .fm span{font:600 clamp(22px,3vw,36px)/1 var(--t);margin-bottom:-.12em}
+.foot .so{font:800 clamp(36px,5.4vw,72px)/1 var(--d);letter-spacing:-.03em;color:var(--paper);margin:0}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:28px}
+.foot nav a{font-size:15px;font-weight:600;text-decoration:none;padding:8px 0}
+.foot p{margin-top:18px;font-size:14px;color:#B9BACB;max-width:90ch}
+.foot p a{color:inherit}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.jn-fill{animation:jn-fill 1.3s cubic-bezier(.65,0,.25,1) .5s both;stroke-dasharray:100 102}@keyframes jn-fill{from{stroke-dashoffset:101}to{stroke-dashoffset:0}}.jn-ping{transform-box:fill-box;transform-origin:center;animation:jn-ping .5s cubic-bezier(.3,1.6,.5,1) 1.75s both}@keyframes jn-ping{from{transform:scale(0)}to{transform:scale(1)}}@media (prefers-reduced-motion:reduce){.jn-fill,.jn-ping{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<mask id="jotKnockS" maskUnits="userSpaceOnUse" x="-11" y="11" width="282" height="165"><rect x="-11" y="11" width="282" height="165" fill="#fff"/><circle cx="148.78" cy="81.68" r="26.5" fill="#000"/></mask>
+<symbol id="jot" viewBox="-11 11 282 165"><g fill="none" stroke="currentColor" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"><path d="M38 80V128Q38 156 8 156"/><path d="M222 42V128Q222 156 252 156"/><path d="M200 80H250"/></g><circle cx="38" cy="30" r="19" fill="currentColor"/><g mask="url(#jotKnockS)" fill="none" stroke-width="38"><circle cx="130" cy="117" r="40" style="stroke:var(--track,#DCE1F7)"/><path style="stroke:var(--mark,#2747FF)" d="M130.00 157.00A40 40 0 1 1 148.78 81.68"/></g><circle cx="148.78" cy="81.68" r="17.5" style="fill:var(--mark,#2747FF)"/></symbol>
+<symbol id="mark" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" style="fill:var(--mark,#2747FF)"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<a class="vh" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+<a class="logo" href="#top" aria-label="JOT Social home"><svg viewBox="-11 11 282 165" aria-hidden="true"><defs><mask id="jotKnockN" maskUnits="userSpaceOnUse" x="-11" y="11" width="282" height="165"><rect x="-11" y="11" width="282" height="165" fill="#fff"/><circle class="jn-ping" cx="148.78" cy="81.68" r="26.5" fill="#000"/></mask></defs><g fill="none" stroke="currentColor" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"><path d="M38 80V128Q38 156 8 156"/><path d="M222 42V128Q222 156 252 156"/><path d="M200 80H250"/></g><circle cx="38" cy="30" r="19" fill="currentColor"/><g mask="url(#jotKnockN)" fill="none" stroke-width="38"><circle cx="130" cy="117" r="40" style="stroke:var(--track,#DCE1F7)"/><path style="stroke:var(--mark,#2747FF)" d="M130.00 157.00A40 40 0 1 1 148.78 81.68" pathLength="100" class="jn-fill"/></g><circle class="jn-ping" cx="148.78" cy="81.68" r="17.5" style="fill:var(--mark,#2747FF)"/></svg><b>social</b></a>
+<ul>
+<li><a href="#outcomes">Outcomes</a></li>
+<li><a href="#how">How it works</a></li>
+<li><a href="#math">The math</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#creators">Creators</a></li>
+<li><a href="#questions">Questions</a></li>
+</ul>
+<a class="btn b-ink" href="#start">Start with a goal</a>
+</div></header>
+<button class="dock" id="dock" type="button" aria-label="Your scroll goal ring. Jump to the brief">
+<span class="dl"><b id="dock-ch">Outcomes</b><span id="dock-p">0% to the goal</span></span>
+<svg viewBox="0 0 160 160" aria-hidden="true"><defs><mask id="dkKnock" maskUnits="userSpaceOnUse" x="0" y="0" width="160" height="160"><rect width="160" height="160" fill="#fff"/><circle class="kn" cx="98.78" cy="44.68" r="26.5" fill="#000"/></mask></defs><g mask="url(#dkKnock)" fill="none" stroke-width="38"><circle class="tr" cx="80" cy="80" r="40"/><path class="ar " pathLength="100" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle class="bd " cx="98.78" cy="44.68" r="17.5"/></svg>
+</button>
+<main id="main">
+<section class="scene s-blue hero" id="top" data-ch="Start here">
+<div class="wrap">
+<div>
+<p class="kick"><i></i>Outcome based social for growth brands</p>
+<h1>You know what social costs. See what it gets you.</h1>
+<p class="lede"><b>You set the goal. We build the attention.</b> JOT Social is the growth studio for outcome based social: a forecast before you spend, real creators and shoppable content every day, and part of our fee on the result.</p>
+<div class="cta"><a class="btn b-pink" href="#math">See what it gets me <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn b-ghost" href="#creators">Join the Bench</a></div>
+<div class="chips"><span class="chip">Forecast before you spend</span><span class="chip">Floor if we miss</span><span class="chip">Share when we beat it</span></div>
+</div>
+<div class="stage" aria-label="A phone lock screen with notifications from JOT Social: goal set, forecast ready, creator paid, and a week 6 scoreboard">
+<svg class="bigring" viewBox="24 24 112 112" aria-hidden="true"><defs><mask id="hrKnock" maskUnits="userSpaceOnUse" x="0" y="0" width="160" height="160"><rect width="160" height="160" fill="#fff"/><circle class="hr-ping" cx="98.78" cy="44.68" r="19" fill="#000"/></mask></defs><g mask="url(#hrKnock)" fill="none" stroke-width="18"><circle class="tr" cx="80" cy="80" r="40"/><path class="ar hr-fill" pathLength="100" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle class="bd hr-ping" cx="98.78" cy="44.68" r="13"/></svg>
+<div class="phone lock"><div class="scr"><span class="isl"></span>
+<div class="time">9:41</div><div class="date">Monday</div>
+<div class="notes"><div class="nt"><span class="ic"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="rgba(250,247,242,.3)"/><path stroke="#FF9BD2" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#FF9BD2" stroke="#2747FF" stroke-width="9"/></svg></span><div class="hd"><b>Goal set</b><span>now</span></div><p>More new customers a month. Forecast by Friday.</p></div><div class="nt"><span class="ic"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="rgba(250,247,242,.3)"/><path stroke="#FF9BD2" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#FF9BD2" stroke="#2747FF" stroke-width="9"/></svg></span><div class="hd"><b>Forecast ready</b><span>2d</span></div><p>Floor 300. Expected 375. Stretch 420.</p></div><div class="nt"><span class="ic"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="rgba(250,247,242,.3)"/><path stroke="#FF9BD2" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#FF9BD2" stroke="#2747FF" stroke-width="9"/></svg></span><div class="hd"><b>Creator paid</b><span>5d</span></div><p>@yourcreator, 6 days after approval.</p></div><div class="nt"><span class="ic"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="rgba(250,247,242,.3)"/><path stroke="#FF9BD2" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#FF9BD2" stroke="#2747FF" stroke-width="9"/></svg></span><div class="hd"><b>Week 6</b><span>6w</span></div><p>On pace for 386. Lift +18% vs holdout.</p></div></div>
+</div></div>
+<span class="stk stk1">Seen. Searched. Saved. Sold.</span>
+<span class="stk stk2">Paid in 7 days</span>
+<span class="concept">Concept screen with sample data</span>
+</div>
+</div>
+</section>
+<section class="scene s-paper" id="outcomes" data-ch="Outcomes">
+<div class="wrap">
+<div class="oc">
+<div>
+<div class="ph"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><b>jotsocial</b><span>Outcome based social</span></div>
+<h2>Social, sold on outcomes.</h2>
+<p class="lede">Ask what $8,000 a month in social gets you and most people answer with posts, reach and hope. Growth brands deserve a number. So every JOT plan comes with three terms, in writing.</p>
+<div class="tag" aria-label="A price tag: $8,000 a month buys posts, reach and hope"><small>What social usually sells you</small><strong>$8,000 a month</strong><s>Posts, reach and hope</s></div>
+<p class="q">Same budget. Here is what it should get you.</p>
+</div>
+<div class="rc" role="group" aria-label="The JOT Social outcome receipt">
+<div class="rh"><b>Outcome receipt</b><span>Goal: new customers a month</span></div>
+<div class="rl"><div class="top"><h3>Forecast</h3><span class="when">Before you spend</span></div>
+<p>Your Blueprint names a floor, an expected result and a stretch for your goal at your budget. You see what it gets you before you pay for it.</p>
+<div class="fx"><div><b>300</b>Floor</div><div><b>375</b>Expected</div><div><b>420</b>Stretch</div></div></div>
+<div class="rl"><div class="top"><h3>Floor</h3><span class="when">If we miss</span></div>
+<p>Land under the floor 2 months in a row and you can leave with no minimum, or stay at half the Engine fee until we clear it.</p></div>
+<div class="rl"><div class="top"><h3>Share</h3><span class="when">When we beat it</span></div>
+<p>From month 4, cut our fee 20% and pay us 10% of the lift a holdout test proves. We only earn more when you do.</p></div>
+<div class="rt"><b>Total</b><span>A number, in writing, before you spend</span></div>
+</div>
+</div>
+<div class="fine"><b>The fine print, in big print</b><p>We forecast. We never promise guaranteed revenue, and you should be careful with anyone who does. Your product, price and store move results too, so the Floor applies when you keep your side: stock on hand, store working, approvals within 2 business days and Fuel funded as planned. The forecast numbers above are a sample.</p></div>
+</div>
+</section>
+<section class="scene s-ink" id="how" data-ch="How it works">
+<div class="wrap how">
+<div>
+<div class="ph"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><b>jotsocial</b><span>How it works</span></div>
+<h2>Goal in. Forecast in 7 days. Engine every day. Proof every week.</h2>
+<ol class="steps" id="steps"><li><button type="button" data-i="0" aria-current="true"><span class="d">Day 0</span><h3>Brief</h3><p>One form: your goal, budget, product and numbers. No pitch calls.</p></button></li><li><button type="button" data-i="1" aria-current="false"><span class="d">Day 1</span><h3>Math</h3><p>We work backward from your goal to the views, posts and creators it takes.</p></button></li><li><button type="button" data-i="2" aria-current="false"><span class="d">Day 7</span><h3>Blueprint</h3><p>Your 90 day plan and Outcome Forecast: floor, expected and stretch, plus the creators, series and tests to hit it.</p></button></li><li><button type="button" data-i="3" aria-current="false"><span class="d">Week 2</span><h3>Cast</h3><p>Agents score creators for fit, real engagement and safety. A person approves every one.</p></button></li><li><button type="button" data-i="4" aria-current="false"><span class="d">Every day</span><h3>Engine</h3><p>Creators post, the studio cuts, search gets fed and the shop sells.</p></button></li><li><button type="button" data-i="5" aria-current="false"><span class="d">Every Monday</span><h3>Proof</h3><p>One scoreboard against your forecast, plus a holdout test every month.</p></button></li></ol>
+<p class="machines">Machines for the volume. People for the trust.<span>Agents do the research, drafts and reports. Creators and editors bring the taste.</span></p>
+</div>
+<div class="story" id="story" role="region" aria-label="How it works, as a story. Use the steps list or the left and right sides to move.">
+<div class="bars"><i class="now"><b></b></i><i class=""><b></b></i><i class=""><b></b></i><i class=""><b></b></i><i class=""><b></b></i><i class=""><b></b></i></div>
+<div class="sh"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><b>jotsocial</b><span id="story-d">Day 0</span></div>
+<div class="slide on" aria-hidden="false"><div class="art"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#FAF7F2"/><circle cx="60" cy="60" r="50" fill="none" stroke="rgba(11,11,18,.1)" stroke-width="8"/><circle cx="60" cy="60" r="50" fill="none" stroke="#FF9BD2" stroke-width="8" pathLength="100" stroke-dasharray="16.7 101" transform="rotate(90 60 60)"/><g transform="translate(33 33) scale(1.6)"><rect x="7" y="4" width="20" height="26" rx="5" fill="#2747FF"/><path d="M12 12h10M12 17h10M12 22h6" stroke="#FAF7F2" stroke-width="2.6" stroke-linecap="round"/><circle cx="27" cy="26" r="5" fill="#FF9BD2"/></g></svg></div><span class="day">Day 0</span><h3>Brief</h3><p>One form: your goal, budget, product and numbers. No pitch calls.</p></div><div class="slide" aria-hidden="true"><div class="art"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#FAF7F2"/><circle cx="60" cy="60" r="50" fill="none" stroke="rgba(11,11,18,.1)" stroke-width="8"/><circle cx="60" cy="60" r="50" fill="none" stroke="#FF9BD2" stroke-width="8" pathLength="100" stroke-dasharray="33.3 101" transform="rotate(90 60 60)"/><g transform="translate(33 33) scale(1.6)"><rect x="4" y="4" width="26" height="26" rx="8" fill="#2747FF"/><path d="M10 12h6M13 9v6M19 12h6M10 21h6M19 19.5h6M19 23h6" stroke="#FAF7F2" stroke-width="2.4" stroke-linecap="round"/></g></svg></div><span class="day">Day 1</span><h3>Math</h3><p>We work backward from your goal to the views, posts and creators it takes.</p></div><div class="slide" aria-hidden="true"><div class="art"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#FAF7F2"/><circle cx="60" cy="60" r="50" fill="none" stroke="rgba(11,11,18,.1)" stroke-width="8"/><circle cx="60" cy="60" r="50" fill="none" stroke="#FF9BD2" stroke-width="8" pathLength="100" stroke-dasharray="50.0 101" transform="rotate(90 60 60)"/><g transform="translate(33 33) scale(1.6)"><circle cx="17" cy="17" r="11" fill="none" stroke="#2747FF" stroke-width="4" stroke-dasharray="0.1 5.2" stroke-linecap="round"/><circle cx="17" cy="17" r="4" fill="#0B0B12"/><circle cx="25" cy="8" r="4.5" fill="#FF9BD2"/></g></svg></div><span class="day">Day 7</span><h3>Blueprint</h3><p>Your 90 day plan and Outcome Forecast: floor, expected and stretch, plus the creators, series and tests to hit it.</p></div><div class="slide" aria-hidden="true"><div class="art"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#FAF7F2"/><circle cx="60" cy="60" r="50" fill="none" stroke="rgba(11,11,18,.1)" stroke-width="8"/><circle cx="60" cy="60" r="50" fill="none" stroke="#FF9BD2" stroke-width="8" pathLength="100" stroke-dasharray="66.7 101" transform="rotate(90 60 60)"/><g transform="translate(33 33) scale(1.6)"><circle cx="11" cy="11" r="5" fill="#2747FF"/><circle cx="23" cy="11" r="5" fill="#FF9BD2"/><path d="M3 27c1.5-5 5-8 8-8s6.5 3 8 8M15 27c1.5-5 5-8 8-8s6.5 3 8 8" fill="none" stroke="#0B0B12" stroke-width="2.6" stroke-linecap="round"/></g></svg></div><span class="day">Week 2</span><h3>Cast</h3><p>Agents score creators for fit, real engagement and safety. A person approves every one.</p></div><div class="slide" aria-hidden="true"><div class="art"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#FAF7F2"/><circle cx="60" cy="60" r="50" fill="none" stroke="rgba(11,11,18,.1)" stroke-width="8"/><circle cx="60" cy="60" r="50" fill="none" stroke="#FF9BD2" stroke-width="8" pathLength="100" stroke-dasharray="83.3 101" transform="rotate(90 60 60)"/><g transform="translate(33 33) scale(1.6)"><rect x="4" y="6" width="26" height="22" rx="6" fill="#2747FF"/><path d="M14 12v10l8-5z" fill="#FAF7F2"/><circle cx="27" cy="7" r="4" fill="#FF9BD2"/></g></svg></div><span class="day">Every day</span><h3>Engine</h3><p>Creators post, the studio cuts, search gets fed and the shop sells.</p></div><div class="slide" aria-hidden="true"><div class="art"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#FAF7F2"/><circle cx="60" cy="60" r="50" fill="none" stroke="rgba(11,11,18,.1)" stroke-width="8"/><circle cx="60" cy="60" r="50" fill="none" stroke="#FF9BD2" stroke-width="8" pathLength="100" stroke-dasharray="100.0 101" transform="rotate(90 60 60)"/><g transform="translate(33 33) scale(1.6)"><rect x="5" y="18" width="6" height="10" rx="2" fill="#FF9BD2"/><rect x="14" y="12" width="6" height="16" rx="2" fill="#2747FF"/><rect x="23" y="6" width="6" height="22" rx="2" fill="#0B0B12"/></g></svg></div><span class="day">Every Monday</span><h3>Proof</h3><p>One scoreboard against your forecast, plus a holdout test every month.</p></div>
+<button class="tap l" type="button" aria-label="Previous step"></button><button class="tap r" type="button" aria-label="Next step"></button>
+</div>
+</div>
+</section>
+<section class="scene s-sky" id="math" data-ch="The math">
+<div class="wrap">
+<div class="mh">
+<div><div class="ph"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><b>jotsocial</b><span>Attention Math</span></div><h2>Do the math before you spend a dollar.</h2></div>
+<p class="lede">Every JOT plan starts here. Change the numbers in the sentence and see what your goal really takes in views, posts and creators. Your Blueprint turns it into an Outcome Forecast with a floor.</p>
+</div>
+<div class="mx">
+<div class="pad">
+<div class="presets" role="group" aria-label="Sample brands">
+<button type="button" data-p="launch" aria-pressed="false">Product launch</button>
+<button type="button" data-p="grow" aria-pressed="true">Growing brand</button>
+<button type="button" data-p="push" aria-pressed="false">Bigger push</button>
+</div>
+<p class="sent">I want <span class="fld" style="--w:6.2ch">$<label class="vh" for="goal">Monthly sales goal in dollars</label><input id="goal" inputmode="decimal" autocomplete="off"></span> a month in sales. My average order is <span class="fld" style="--w:3ch">$<label class="vh" for="aov">Average order in dollars</label><input id="aov" inputmode="decimal" autocomplete="off"></span>, <span class="fld" style="--w:3ch"><label class="vh" for="cvr">Store conversion rate, percent of visitors who buy</label><input id="cvr" inputmode="decimal" autocomplete="off">%</span> of store visitors buy, and <span class="fld" style="--w:3ch"><label class="vh" for="ctr">Click rate from content, percent of viewers who tap through</label><input id="ctr" inputmode="decimal" autocomplete="off">%</span> of viewers tap through. A post gets about <span class="fld" style="--w:6.2ch"><label class="vh" for="vpp">Average views per post</label><input id="vpp" inputmode="decimal" autocomplete="off"></span> views, and I can boost with <span class="fld" style="--w:5.2ch">$<label class="vh" for="boost">Monthly boost budget in dollars</label><input id="boost" inputmode="decimal" autocomplete="off"></span> a month.</p>
+<p class="small">Planning estimates with sample defaults. Boosts are figured at about $12 per 1,000 views. Your Blueprint replaces every number with your real ones.</p>
+</div>
+<div class="res" aria-live="polite">
+<h3>To hit your goal each month, you need</h3>
+<div class="fun">
+<div class="row"><div class="bar" id="bar-v">Views</div><output id="o-views">0</output></div>
+<div class="row"><div class="bar" id="bar-c">Clicks to your store</div><output id="o-clicks">0</output></div>
+<div class="row"><div class="bar" id="bar-o">Orders</div><output id="o-orders">0</output></div>
+</div>
+<div class="trio"><div><output id="o-posts">0</output>Posts</div><div><output id="o-creators">0</output>Creators</div><div><output id="o-ideas">0</output>Distinct ideas</div></div>
+<div class="spd"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="30"><circle cx="80" cy="80" r="40" stroke="rgba(250,247,242,.18)"/><path id="spd-arc" stroke="#FF9BD2" pathLength="100" stroke-dasharray="100 102" stroke-dashoffset="32" d="M80 120A40 40 0 1 1 98.78 44.68"/></g></svg><div><small>Your likely Outcomes Engine speed</small><b id="o-tier">Surge speed</b></div></div>
+<p id="o-why"></p>
+<button class="btn b-pink" type="button" id="sendmath">Send this to JOT <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
+</div>
+</div>
+</section>
+<section class="scene s-blue" id="engine" data-ch="The engine">
+<div class="wrap">
+<div class="eh">
+<div><div class="ph"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><b>jotsocial</b><span>The Outcomes Engine</span></div><h2>One engine. Six parts.</h2><p class="lede" style="margin-top:20px">Every speed runs the Bench, the Studio, Search and Proof. Surge and Scale add Shop and Boost. Your Blueprint sets the speed your goal needs.</p></div>
+<div><p class="seg-l">See what runs at each speed</p><div class="seg" role="group" aria-label="Outcomes Engine speed"><button type="button" data-s="spark" aria-pressed="false">Spark</button><button type="button" data-s="surge" aria-pressed="true">Surge</button><button type="button" data-s="scale" aria-pressed="false">Scale</button></div></div>
+</div>
+<ul class="parts" id="parts"><li class="part" data-who="all"><div class="hl"><svg class="r" viewBox="0 0 100 100" aria-hidden="true"><circle class="tr" cx="50" cy="50" r="46" fill="none" stroke-width="6"/><circle class="ar" cx="50" cy="50" r="46" fill="none" stroke-width="6" pathLength="100"/></svg><span class="ic"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="11" cy="11" r="5" fill="#2747FF"/><circle cx="23" cy="11" r="5" fill="#FF9BD2"/><path d="M3 27c1.5-5 5-8 8-8s6.5 3 8 8M15 27c1.5-5 5-8 8-8s6.5 3 8 8" fill="none" stroke="#0B0B12" stroke-width="2.6" stroke-linecap="round"/></svg></span></div><div><h3>The Bench</h3><p>Vetted creators, 18 and older, matched by agents and paid in 7 days.</p><em>The best creators pick the partner who pays fast.</em><span class="in">Every speed</span></div></li><li class="part" data-who="all"><div class="hl"><svg class="r" viewBox="0 0 100 100" aria-hidden="true"><circle class="tr" cx="50" cy="50" r="46" fill="none" stroke-width="6"/><circle class="ar" cx="50" cy="50" r="46" fill="none" stroke-width="6" pathLength="100"/></svg><span class="ic"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="4" y="6" width="26" height="22" rx="6" fill="#2747FF"/><path d="M14 12v10l8-5z" fill="#FAF7F2"/><circle cx="27" cy="7" r="4" fill="#FF9BD2"/></svg></span></div><div><h3>The Studio</h3><p>20 or more distinct ideas a month, cut into many posts. AI drafts. People choose.</p><em>Feeds reward ideas that are truly different.</em><span class="in">Every speed</span></div></li><li class="part" data-who="all"><div class="hl"><svg class="r" viewBox="0 0 100 100" aria-hidden="true"><circle class="tr" cx="50" cy="50" r="46" fill="none" stroke-width="6"/><circle class="ar" cx="50" cy="50" r="46" fill="none" stroke-width="6" pathLength="100"/></svg><span class="ic"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="8" fill="none" stroke="#2747FF" stroke-width="3.2"/><path d="M20 20l8 8" stroke="#0B0B12" stroke-width="3.2" stroke-linecap="round"/><circle cx="14" cy="14" r="3" fill="#FF9BD2"/></svg></span></div><div><h3>Search</h3><p>Keywords in captions and on screen, answer videos, Reddit and YouTube presence, AI answer tracking.</p><em>Buyers search in feeds and ask AI first.</em><span class="in">Every speed</span></div></li><li class="part" data-who="up"><div class="hl"><svg class="r" viewBox="0 0 100 100" aria-hidden="true"><circle class="tr" cx="50" cy="50" r="46" fill="none" stroke-width="6"/><circle class="ar" cx="50" cy="50" r="46" fill="none" stroke-width="6" pathLength="100"/></svg><span class="ic"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M7 12h20l-2 16H9z" fill="#2747FF"/><path d="M12 12V9a5 5 0 0 1 10 0v3" fill="none" stroke="#0B0B12" stroke-width="2.6" stroke-linecap="round"/><circle cx="17" cy="20" r="3" fill="#FF9BD2"/></svg></span></div><div><h3>Shop</h3><p>TikTok Shop, affiliate programs, shopping links and live selling.</p><em>Content should sell where it lives.</em><span class="in">Surge and Scale</span></div></li><li class="part" data-who="up"><div class="hl"><svg class="r" viewBox="0 0 100 100" aria-hidden="true"><circle class="tr" cx="50" cy="50" r="46" fill="none" stroke-width="6"/><circle class="ar" cx="50" cy="50" r="46" fill="none" stroke-width="6" pathLength="100"/></svg><span class="ic"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3l3.5 9.5L30 16l-9.5 3.5L17 29l-3.5-9.5L4 16l9.5-3.5z" fill="#2747FF"/><circle cx="17" cy="16" r="3" fill="#FF9BD2"/></svg></span></div><div><h3>Boost</h3><p>Paid boosts only on posts that already work, through creator ad formats.</p><em>Money follows proof, not hope.</em><span class="in">Surge and Scale</span></div></li><li class="part" data-who="all"><div class="hl"><svg class="r" viewBox="0 0 100 100" aria-hidden="true"><circle class="tr" cx="50" cy="50" r="46" fill="none" stroke-width="6"/><circle class="ar" cx="50" cy="50" r="46" fill="none" stroke-width="6" pathLength="100"/></svg><span class="ic"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="5" y="18" width="6" height="10" rx="2" fill="#FF9BD2"/><rect x="14" y="12" width="6" height="16" rx="2" fill="#2747FF"/><rect x="23" y="6" width="6" height="22" rx="2" fill="#0B0B12"/></svg></span></div><div><h3>Proof</h3><p>A Monday scoreboard against your forecast and a holdout test every month.</p><em>You pay for growth you can see.</em><span class="in">Every speed</span></div></li></ul>
+<div class="where"><b>Where the engine runs</b><span class="chip">TikTok</span><span class="chip">Instagram</span><span class="chip">YouTube</span><span class="chip">Reddit</span><span class="chip">Pinterest</span><span class="chip">LinkedIn</span><span class="chip">AI answers</span><span class="chip">TikTok Shop</span><span class="chip">Live selling</span><span class="chip">Affiliates</span></div>
+</div>
+</section>
+<section class="scene s-ink" id="now" data-ch="Why now">
+<div class="wrap wn">
+<div><div class="ph"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><b>jotsocial</b><span>Why now</span></div><h2>Attention moved. Most brands didn't.</h2><p class="lede" style="margin-top:20px">The feed is now the store, the search bar and the TV. Budgets followed. Most new brands are still posting and hoping.</p></div>
+<div>
+<div class="trend"><div class="th">Trending in marketing<span>United States</span></div><div class="tr-row"><strong>$37B</strong><p>US creator ad spend in 2025, on its way to $44B in 2026.</p><span class="src"><a href="https://www.iab.com/news/digital-ad-revenue-climbs-to-nearly-300b-as-iab-celebrates-30-year-anniversary/" target="_blank" rel="noopener">IAB, April 2026</a></span></div><div class="tr-row"><strong>49%</strong><p>of US consumers used TikTok as a search engine in 2026, up from 41% in 2024.</p><span class="src"><a href="https://www.adobe.com/express/learn/blog/using-tiktok-as-a-search-engine" target="_blank" rel="noopener">Adobe, 2026 survey</a></span></div><div class="tr-row"><strong>$100B+</strong><p>in US social commerce sales forecast for 2026, nearing $119B in 2027.</p><span class="src"><a href="https://www.emarketer.com/content/social-commerce-scaling-faster-than-systems-behind" target="_blank" rel="noopener">eMarketer, November 2026</a></span></div><div class="tr-row"><strong>15.8%</strong><p>of all US TV watch time went to YouTube in August 2026, a record.</p><span class="src"><a href="https://www.nielsen.com/news-center/2026/tv-viewing-cools-off-in-nielsens-august-gauge-reports-as-sports-take-a-breather-and-school-resumes/" target="_blank" rel="noopener">Nielsen, October 2026</a></span></div></div>
+<div class="ctx"><div class="cl"><i>i</i>Added context</div><p>Trust is getting scarce too. 35% of US consumers now rely less on influencers because of AI content, and 43% rely more on real people (<a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-22-gartner-marketing-survuey-finds-35-percent-of-consumers-rely-on-influencers-less-due-to-ai" target="_blank" rel="noopener">Gartner, 2026</a>). So JOT Social keeps real people at the center of everything.</p></div>
+</div>
+</div>
+</section>
+<section class="scene s-paper" id="search" data-ch="Search">
+<div class="wrap sa">
+<div>
+<div class="ph"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><b>jotsocial</b><span>Search everywhere</span></div>
+<h2>Be the answer.</h2>
+<p class="lede" style="margin-top:20px">Your next customer types a question into TikTok, or asks an AI. AI answers cite Reddit, YouTube and LinkedIn more than any other sites (<a href="https://docs.peec.ai/research/most-cited-domains-in-ai-search" target="_blank" rel="noopener">Peec AI, 30 million citations, 2026</a>).</p>
+<p class="lede">So JOT Social puts your brand where answers come from, then checks 25 real questions every month to see if you show up.</p>
+<ul class="tactics"><li>Keywords in captions, on screen and in what creators say out loud</li><li>Answer videos for the questions buyers actually ask</li><li>Honest presence on Reddit and YouTube, never fake posts</li><li>Clean product data so AI shopping tools can read you</li></ul>
+</div>
+<div class="ai" role="group" aria-label="A sample AI answer that names your brand">
+<div class="bar">AI answer<span>Concept screen with sample data</span></div>
+<div class="body">
+<p class="ask">What is the best everyday water bottle that actually keeps drinks cold all day?</p>
+<div class="ans"><span class="who"><i></i>Assistant</span>
+<p id="ai-text">Reviewers on Reddit and YouTube keep coming back to a few picks. <mark>Your brand</mark> comes up for its leak proof lid and 24 hour cold test, and creators show it surviving a full workday.</p>
+<div class="cites"><span>reddit.com</span><span>youtube.com</span><span class="me">yourbrand.com</span></div></div>
+</div>
+<div class="tracker"><div><b>25</b>questions tracked a month</div><div><b>9</b>answers that name you</div><div><b>+4</b>since last month</div></div>
+<div class="foot2"><span class="small">The monthly answer check</span><button type="button" id="ask">Ask again</button></div>
+</div>
+</div>
+</section>
+<section class="scene s-pink bench" id="creators" data-ch="Creators">
+<div class="wrap">
+<div class="bh">
+<div><div class="ph"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><b>jotsocial</b><span>For creators</span></div><h2>The Bench. Paid in 7 days.</h2><p class="lede" style="margin-top:20px">Most creators wait 30 to 90 days to get paid, sometimes longer. We think that is wrong. Brands prepay, so JOT pays you within 7 days of an approved post.</p></div>
+<div class="race" role="img" aria-label="Days from an approved post to payment: most creators wait 30 to 90 days, the Bench pays within 7">
+<h3>Days from an approved post to money in your account</h3>
+<div class="lane slow"><div class="lb"><span>Most creators</span><span>30 to 90 days</span></div><div class="tk"><i></i></div></div>
+<div class="lane fast"><div class="lb"><span>The Bench</span><span>Within 7 days</span></div><div class="tk"><i></i></div></div>
+</div>
+</div>
+<ul class="perks"><li><span class="bd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10" fill="none" stroke="#FF9BD2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Paid in 7 days</b><span>From approval to your account.</span></div></li><li><span class="bd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h12v14l-6-3-6 3z" fill="#FF9BD2"/></svg></span><div><b>Briefs worth posting</b><span>Clear guardrails, your own voice.</span></div></li><li><span class="bd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17V9M10 17V5M15 17v-6M20 17V8" stroke="#FF9BD2" stroke-width="3" stroke-linecap="round"/></svg></span><div><b>Steady work</b><span>Monthly series, not one off posts.</span></div></li><li><span class="bd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17l6-6 4 4 5-7" fill="none" stroke="#FF9BD2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Upside</b><span>Commission on the sales you drive.</span></div></li><li><span class="bd"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="3" fill="none" stroke="#FF9BD2" stroke-width="2.6"/><path d="M8 12h8" stroke="#FF9BD2" stroke-width="2.6" stroke-linecap="round"/></svg></span><div><b>One rate card</b><span>Same tiers and rates for every creator.</span></div></li><li><span class="bd"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7" fill="none" stroke="#FF9BD2" stroke-width="2.6"/><path d="M12 8v8M9.5 10.2c0-1 1-1.6 2.5-1.6s2.5.7 2.5 1.7c0 2.4-5 1.2-5 3.6 0 1 1 1.7 2.5 1.7s2.5-.6 2.5-1.6" fill="none" stroke="#FF9BD2" stroke-width="1.6"/></svg></span><div><b>Paid usage rights</b><span>Your post in an ad means you get paid for it.</span></div></li></ul>
+<div class="rates"><table><thead><tr><th>Tier</th><th>Followers</th><th>Market rate per post</th></tr></thead><tbody>
+<tr><td>Rising</td><td>1K to 10K</td><td>$100 to $500</td></tr>
+<tr><td>Core</td><td>10K to 100K</td><td>$500 to $2,500</td></tr>
+<tr><td>Anchor</td><td>100K to 1M</td><td>$2,500 to $10,000+</td></tr>
+</tbody></table></div>
+<p class="src">Market rates from <a href="https://later.com/blog/influencer-pricing-benchmarks-the-complete-2026-guide/" target="_blank" rel="noopener">Later, 2026</a>. Pay terms from <a href="https://digiday.com/marketing/in-a-booming-influencer-economy-creators-seek-standardization-for-payment-terms" target="_blank" rel="noopener">Digiday</a>. 18 and older only. Every paid post is disclosed.</p>
+<div class="apply">
+<form class="form" id="crForm" novalidate>
+<h3>Apply to the Bench</h3><p>Two minutes. We read every application. Your Bench card fills in as you type.</p>
+<div class="grid2">
+<div class="f "><label for="c-name">Name</label><input id="c-name" name="c-name" type="text" autocomplete="name"></div>
+<div class="f "><label for="c-email">Email</label><input id="c-email" name="c-email" type="email" autocomplete="email"></div>
+<div class="f "><label for="c-plat">Main platform</label><select id="c-plat" name="c-plat"><option>TikTok</option><option>Instagram</option><option>YouTube</option><option>Pinterest</option><option>LinkedIn</option><option>Twitch</option></select></div>
+<div class="f "><label for="c-handle">Handle</label><input id="c-handle" name="c-handle" type="text" placeholder="@yourhandle"></div>
+<div class="f "><label for="c-size">Followers</label><select id="c-size" name="c-size"><option>1K to 10K</option><option>10K to 100K</option><option>100K to 1M</option><option>Over 1M</option><option>Under 1K, but growing</option></select></div>
+<div class="f "><label for="c-niche">What you make</label><input id="c-niche" name="c-niche" type="text" placeholder="Recipes, gear reviews, home tours"></div>
+</div>
+<label class="ck"><input type="checkbox" id="c-age"> I am 18 or older.</label>
+<label class="ck"><input type="checkbox" id="c-disc"> I clearly disclose every paid post.</label>
+<p class="err" id="c-err" role="alert"></p>
+<button class="btn b-ink" type="submit">Apply to the Bench <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="done" id="c-done" aria-live="polite"></div>
+</form>
+<div class="card" aria-live="polite" aria-label="Your Bench card preview">
+<div class="top"><div class="pic"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="tr" cx="50" cy="50" r="46" fill="none" stroke-width="7"/><circle class="ar" id="pic-ar" cx="50" cy="50" r="46" fill="none" stroke-width="7" pathLength="100" stroke-dashoffset="80"/></svg><span id="pic-i">?</span></div>
+<div><div class="nm" id="card-n">Your name</div><div class="hd" id="card-h">@yourhandle on TikTok</div></div></div>
+<div class="st"><div><b id="card-t">Rising</b>Tier</div><div><b id="card-f">1K to 10K</b>Followers</div><div><b>7 days</b>Pay time</div></div>
+<p class="mk" id="card-m">What you make shows here.</p>
+<div class="bdg"><span id="bdg-age">18 or older</span><span id="bdg-disc">Discloses paid posts</span></div>
+<div class="paid"><b>Bench card</b><span>A preview, saved nowhere</span></div>
+</div>
+</div>
+</div>
+</section>
+<section class="scene s-paper" id="pricing" data-ch="Pricing">
+<div class="wrap">
+<div class="mh"><div><div class="ph"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><b>jotsocial</b><span>Pricing</span></div><h2>Every price on the page.</h2></div>
+<p class="lede">You pay for a forecast, a plan to a goal and the Outcomes Engine that runs it, on terms that move with your results. Never for hours. Creator fees and media sit apart, at cost. The ring on each plan shows its speed.</p></div>
+<div class="plans"><article class="plan dark"><svg class="pr" viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="30"><circle class="tr" cx="80" cy="80" r="40"/><path class="ar" stroke-width="6" stroke-linecap="round" stroke-dasharray="0.1 9" d="M80 120A40 40 0 1 1 98.78 44.68"/></g></svg><p class="for">For any brand with a goal</p><h3>The Blueprint</h3><p class="price">$2,500<small>once, credited to month one</small></p><ul><li>Outcome Forecast: floor, expected, stretch</li><li>Goal math on your real numbers</li><li>Search and audience map</li><li>20 creator shortlist</li><li>5 content series and a 90 day calendar</li><li>Test plan and scoreboard</li><li>Recorded walkthrough</li></ul><a class="btn b-pink" href="#start" data-plan="The Blueprint">Get my Blueprint</a></article><article class="plan "><svg class="pr" viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="30"><circle class="tr" cx="80" cy="80" r="40"/><path class="ar" pathLength="100" stroke-dasharray="100 102" stroke-dashoffset="66" d="M80 120A40 40 0 1 1 98.78 44.68"/></g></svg><p class="for">For brands at launch</p><h3>Spark speed</h3><p class="price">$4,000<small>a month, Outcomes Engine</small></p><ul><li>2 platforms</li><li>Up to 8 creators a month</li><li>30 to 40 posts a month</li><li>Social search setup</li><li>Replies 5 days a week</li><li>Scoreboard against your forecast</li></ul><a class="btn b-ink" href="#start" data-plan="Spark speed">Start Spark</a></article><article class="plan hot"><svg class="pr" viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="30"><circle class="tr" cx="80" cy="80" r="40"/><path class="ar" pathLength="100" stroke-dasharray="100 102" stroke-dashoffset="32" d="M80 120A40 40 0 1 1 98.78 44.68"/></g></svg><p class="for">For brands with early proof</p><h3>Surge speed</h3><p class="price">$8,000<small>a month, Outcomes Engine</small></p><ul><li>Up to 4 platforms</li><li>Up to 20 creators a month</li><li>60 to 80 posts a month</li><li>Paid boosts on proven posts</li><li>TikTok Shop or affiliate program</li><li>Reddit and AI answer program</li><li>Monthly holdout test</li></ul><a class="btn b-pink" href="#start" data-plan="Surge speed">Start Surge</a></article><article class="plan "><svg class="pr" viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="30"><circle class="tr" cx="80" cy="80" r="40"/><path class="ar" pathLength="100" stroke-dasharray="100 102" stroke-dashoffset="0" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle class="bd" cx="98.78" cy="44.68" r="17"/></svg><p class="for">For brands ready to lead</p><h3>Scale speed</h3><p class="price">$15,000+<small>a month, Outcomes Engine</small></p><ul><li>Every platform that fits</li><li>YouTube long form</li><li>40 or more creators a month</li><li>Always on affiliates</li><li>Live selling</li><li>Weekly tests</li></ul><a class="btn b-ink" href="#start" data-plan="Scale speed">Talk Scale</a></article></div>
+<div class="terms"><div class="term"><h3>Fuel, at cost plus 10%</h3><p>Creator fees, usage rights, product seeding and boosts. Prepaid monthly, every line shown. Suggested: Spark $2,000 to $5,000, Surge $6,000 to $15,000, Scale $15,000 and up.</p></div><div class="term"><h3>The Floor</h3><p>Under the forecast floor 2 months in a row? Leave with no minimum, or pay half the Engine fee until we clear it.</p></div><div class="term"><h3>Outcome Share</h3><p>From month 4, cut the Engine fee 20% and pay us 10% of the lift a holdout test proves, capped at 2 months of fees.</p></div><div class="term"><h3>Founding Brands</h3><p>10 spots open March 2027. 20% off the Engine for 6 months, in return for a public case study.</p></div></div>
+<p class="min">Every speed of the Outcomes Engine has a 3 month minimum, then runs month to month. Spark and Surge start within 7 days of your Blueprint, Scale within 14.</p>
+</div>
+</section>
+<section class="scene s-blue" id="why" data-ch="Why jot">
+<div class="wrap wj">
+<div class="mark">
+<svg id="wf" viewBox="-11 11 282 165" role="img" aria-label="The JOT Social logo"><defs><mask id="jotKnockW" maskUnits="userSpaceOnUse" x="-11" y="11" width="282" height="165"><rect x="-11" y="11" width="282" height="165" fill="#fff"/><circle class="wf-ping" cx="148.78" cy="81.68" r="26.5" fill="#000"/></mask></defs><g fill="none" stroke="currentColor" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"><path d="M38 80V128Q38 156 8 156"/><path d="M222 42V128Q222 156 252 156"/><path d="M200 80H250"/></g><circle cx="38" cy="30" r="19" fill="currentColor"/><g mask="url(#jotKnockW)" fill="none" stroke-width="38"><circle cx="130" cy="117" r="40" style="stroke:var(--track,#DCE1F7)"/><path style="stroke:var(--mark,#2747FF)" d="M130.00 157.00A40 40 0 1 1 148.78 81.68" pathLength="100" class="wf-fill"/></g><circle class="wf-ping" cx="148.78" cy="81.68" r="17.5" style="fill:var(--mark,#2747FF)"/></svg>
+<div class="parts3"><div><b>The idea</b>The j, where every brand starts</div><div><b>The progress</b>The ring fills, then pings when the result lands</div><div><b>The goal</b>The t, the hook of the j turned to face forward</div></div>
+<button class="replay" type="button" id="replay">Play the mark again</button>
+</div>
+<div>
+<div class="ph"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><b>jotsocial</b><span>Why jot</span></div>
+<h2>Every brand starts as a jot.</h2>
+<p class="lede">Our mark tells the whole job in three letters: an idea, the progress, and the goal it becomes. The dot on the j is the tittle, the least bit of the name.</p>
+<div class="defs"><div><b>jot</b><i>noun</i><p>The least bit of anything.</p></div><div><b>tittle</b><i>noun</i><p>The dot on a lowercase i or j.</p></div></div>
+<p class="src">Definitions: <a href="https://www.merriam-webster.com/dictionary/jot" target="_blank" rel="noopener">Merriam-Webster</a>, <a href="https://www.dictionary.com/e/tittle/" target="_blank" rel="noopener">Dictionary.com</a></p>
+<p class="q">Every big brand was a jot once. We treat small starts like the main event.</p>
+</div>
+</div>
+</section>
+<section class="scene s-paper" id="rules" data-ch="Our standards">
+<div class="wrap rr">
+<div><div class="ph"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><b>jotsocial</b><span>Our standards</span></div><h2>The rules we keep.</h2><p class="lede">Attention is a trust business. These do not bend for any brand or any budget. We decline gambling, adult content, tobacco and vaping, and get rich quick offers.</p></div>
+<div class="set"><div class="sh2">Standards<span>Locked on for every brand</span></div><ul><li><span id="rl0">Every paid post is disclosed.</span><button class="sw" type="button" role="switch" aria-checked="true" aria-labelledby="rl0"></button></li><li><span id="rl1">No bots, no bought followers, no fake reviews.</span><button class="sw" type="button" role="switch" aria-checked="true" aria-labelledby="rl1"></button></li><li><span id="rl2">No rage bait, no shaming, no fear selling.</span><button class="sw" type="button" role="switch" aria-checked="true" aria-labelledby="rl2"></button></li><li><span id="rl3">Creators are 18 or older and paid in 7 days.</span><button class="sw" type="button" role="switch" aria-checked="true" aria-labelledby="rl3"></button></li><li><span id="rl4">Every price is on this page.</span><button class="sw" type="button" role="switch" aria-checked="true" aria-labelledby="rl4"></button></li><li><span id="rl5">We forecast outcomes. We never promise guaranteed revenue.</span><button class="sw" type="button" role="switch" aria-checked="true" aria-labelledby="rl5"></button></li><li><span id="rl6">Every number on your scoreboard shows its source.</span><button class="sw" type="button" role="switch" aria-checked="true" aria-labelledby="rl6"></button></li></ul><p class="note" id="rule-note" aria-live="polite">Try to turn one off.</p></div>
+</div>
+</section>
+<section class="scene s-ink" id="questions" data-ch="Questions">
+<div class="wrap qa">
+<div><div class="ph"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><b>jotsocial</b><span>Questions</span></div><h2>Straight answers.</h2><p class="lede">The questions growth brands ask us most, answered the way we answer them in email.</p></div>
+<div class="dm"><div class="dh"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><div><b>JOT Social</b><span>Questions from growth brands</span></div></div>
+<div class="thread"><p class="msg q2">Is JOT Social an agency?</p><p class="msg a2">It is a growth studio for outcome based social. You buy a forecast, a plan to a goal and an engine that runs it. You never buy hours.</p><p class="msg q2">Do you guarantee results?</p><p class="msg a2">No, and be careful with anyone who does. Your product, price and store move results too. We forecast the outcome, commit to the work and put part of our fee on it: the Floor protects you if we miss, and the Outcome Share pays us more only when a test proves we beat the plan.</p><p class="msg q2">Do we need calls?</p><p class="msg a2">No. Everything runs through the brief and email, and your Blueprint comes with a recorded walkthrough. If you want one live kickoff, we will make time.</p><p class="msg q2">What if we miss the forecast?</p><p class="msg a2">You see the scoreboard every Monday, so you know early. If results land under the forecast floor 2 months in a row, you can leave with no minimum, or stay at half the Engine fee until we clear it.</p><p class="msg q2">Who owns the content?</p><p class="msg a2">You own the posts our studio makes. Creators keep their own posts, and you get paid usage rights for the windows in your plan.</p><p class="msg q2">Which platforms do you cover?</p><p class="msg a2">TikTok, Instagram, YouTube, Reddit, Pinterest and LinkedIn where it fits, plus TikTok Shop, affiliate programs and AI answers. Your Blueprint picks the 2 to 4 that matter for your goal.</p><p class="msg q2">Is there a contract?</p><p class="msg a2">Every Engine has a 3 month minimum, then runs month to month. Fuel is prepaid monthly and every line is shown.</p><p class="msg q2">How do creators get paid so fast?</p><p class="msg a2">Brands prepay Fuel. When a post is approved, payment goes out within 7 days.</p><p class="msg q2">Can a small brand work with you?</p><p class="msg a2">Yes. If your total budget is under $6,000 a month, start with the Blueprint and run it yourself. Many brands do exactly that first.</p><span class="seen">Seen</span></div></div>
+</div>
+</section>
+<section class="scene s-blue" id="start" data-ch="The brief">
+<div class="wrap st2">
+<div><div class="ph"><span class="av"><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="#A9B8FF"/><path stroke="#2747FF" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#2747FF" stroke="#FAF7F2" stroke-width="9"/></svg></span><b>jotsocial</b><span>Start here</span></div><h2>Bring the goal.</h2>
+<p class="lede">Tell us what you want to happen. You get your Attention Math snapshot back by email, and a Blueprint offer with an Outcome Forecast if we are a fit. Founding Brand spots open March 2027.</p>
+<div class="mymath" id="mymath"><b>Your math, attached</b><p id="mymathTxt"></p></div>
+</div>
+<form class="convo" id="brForm" novalidate aria-label="Your goal, in two minutes">
+<div class="cv"><div class="say"><i><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="rgba(250,247,242,.3)"/><path stroke="#FF9BD2" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#FF9BD2" stroke="#0B0B12" stroke-width="9"/></svg></i><p>Hi. Who are we talking to?</p></div><div class="rep"><div class="f "><label for="b-name">Your name</label><input id="b-name" name="b-name" type="text" autocomplete="name"></div><div class="f "><label for="b-email">Email</label><input id="b-email" name="b-email" type="email" autocomplete="email"></div></div></div>
+<div class="cv"><div class="say"><i><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="rgba(250,247,242,.3)"/><path stroke="#FF9BD2" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#FF9BD2" stroke="#0B0B12" stroke-width="9"/></svg></i><p>What is the brand, and where can we see it?</p></div><div class="rep"><div class="f "><label for="b-brand">Brand</label><input id="b-brand" name="b-brand" type="text" autocomplete="organization"></div><div class="f "><label for="b-site">Website or shop link</label><input id="b-site" name="b-site" type="url"></div></div></div>
+<div class="cv"><div class="say"><i><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="rgba(250,247,242,.3)"/><path stroke="#FF9BD2" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#FF9BD2" stroke="#0B0B12" stroke-width="9"/></svg></i><p>What do you want social to get you?</p></div><div class="rep"><div class="f "><label for="b-goal">The goal</label><select id="b-goal" name="b-goal"><option>Grow monthly sales</option><option>Launch a product</option><option>Get found in search and AI</option><option>Build a creator program</option><option>Something else</option></select></div><div class="f "><label for="b-target">Target in 90 days</label><input id="b-target" name="b-target" type="text" placeholder="$40,000 a month in sales"></div></div></div>
+<div class="cv"><div class="say"><i><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="rgba(250,247,242,.3)"/><path stroke="#FF9BD2" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#FF9BD2" stroke="#0B0B12" stroke-width="9"/></svg></i><p>What are you looking at, and what is the monthly budget?</p></div><div class="rep"><div class="f "><label for="b-plan">Interested in</label><select id="b-plan" name="b-plan"><option>Not sure yet</option><option>The Blueprint</option><option>Spark speed</option><option>Surge speed</option><option>Scale speed</option></select></div><div class="f "><label for="b-budget">Total monthly budget</label><select id="b-budget" name="b-budget"><option>Under $6,000</option><option>$6,000 to $15,000</option><option>$15,000 to $30,000</option><option>$30,000 or more</option></select></div></div></div>
+<div class="cv"><div class="say"><i><svg viewBox="12 12 136 136" aria-hidden="true"><g fill="none" stroke-width="38"><circle cx="80" cy="80" r="40" stroke="rgba(250,247,242,.3)"/><path stroke="#FF9BD2" d="M80 120A40 40 0 1 1 98.78 44.68"/></g><circle cx="98.78" cy="44.68" r="22" fill="#FF9BD2" stroke="#0B0B12" stroke-width="9"/></svg></i><p>When do you want to start, and is there anything we should know?</p></div><div class="rep"><div class="f w"><label for="b-when">Start</label><select id="b-when" name="b-when"><option>As soon as possible</option><option>Within 30 days</option><option>Within 90 days</option></select></div><div class="f w"><label for="b-note">Anything we should know</label><textarea id="b-note" name="b-note"></textarea></div></div></div>
+<p class="small" style="color:#4A4A57">No calls needed. Everything runs through the brief and email.</p>
+<div class="send"><p class="err" id="b-err" role="alert"></p><button class="btn b-blue" type="submit">Send my goal <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+<div class="done" id="b-done" aria-live="polite"></div>
+</form>
+</div>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="big"><div class="fm"><svg role="img" aria-label="JOT Social"><use href="#jot"/></svg><span>social</span></div><p class="so">Make it known.</p></div>
+<nav aria-label="Footer"><a href="#outcomes">Outcomes</a><a href="#how">How it works</a><a href="#math">The math</a><a href="#pricing">Pricing</a><a href="#creators">Creators</a><a href="#start">Start</a></nav>
+<p>JOT Social is the growth studio for outcome based social. &copy; <span id="yr">2026</span> JOT Social</p>
+<p>Figures on this page come from <a href="https://www.iab.com/news/digital-ad-revenue-climbs-to-nearly-300b-as-iab-celebrates-30-year-anniversary/" target="_blank" rel="noopener">IAB</a>, <a href="https://www.adobe.com/express/learn/blog/using-tiktok-as-a-search-engine" target="_blank" rel="noopener">Adobe</a>, <a href="https://www.emarketer.com/content/social-commerce-scaling-faster-than-systems-behind" target="_blank" rel="noopener">eMarketer</a>, <a href="https://www.nielsen.com/news-center/2026/tv-viewing-cools-off-in-nielsens-august-gauge-reports-as-sports-take-a-breather-and-school-resumes/" target="_blank" rel="noopener">Nielsen</a>, <a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-22-gartner-marketing-survuey-finds-35-percent-of-consumers-rely-on-influencers-less-due-to-ai" target="_blank" rel="noopener">Gartner</a>, <a href="https://docs.peec.ai/research/most-cited-domains-in-ai-search" target="_blank" rel="noopener">Peec AI</a> and <a href="https://later.com/blog/influencer-pricing-benchmarks-the-complete-2026-guide/" target="_blank" rel="noopener">Later</a>, 2025 to 2026.</p>
+</div></footer>
+<script>
+{
+const CONTACT = 'jason@apostrophie.org';
+const $ = id => document.getElementById(id);
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* the goal dock: scrolling fills the ring, the bottom of the page pings */
+const dock = $('dock');
+const dockArc = dock.querySelector('.ar');
+dockArc.style.strokeDasharray = '100 102';
+const chapters = [...document.querySelectorAll('[data-ch]')];
+let ticking = false;
+function onScroll() {
+  ticking = false;
+  const max = document.documentElement.scrollHeight - innerHeight;
+  const p = max > 0 ? Math.min(Math.max(scrollY / max, 0), 1) : 0;
+  dockArc.style.strokeDashoffset = String(101 - p * 101);
+  const done = p > 0.985;
+  dock.classList.toggle('won', done);
+  let cur = chapters[0];
+  for (const c of chapters) if (c.getBoundingClientRect().top < innerHeight * 0.4) cur = c;
+  $('dock-ch').textContent = done ? 'Goal reached' : cur.dataset.ch;
+  $('dock-p').textContent = done ? 'Start with a goal' : Math.round(p * 100) + '% to the goal';
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, {passive: true});
+addEventListener('resize', onScroll);
+onScroll();
+dock.addEventListener('click', () => $('start').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}));
+
+/* how it works, as a story */
+const story = $('story');
+const slides = [...story.querySelectorAll('.slide')];
+const bars = [...story.querySelectorAll('.bars i')];
+const stepBtns = [...document.querySelectorAll('#steps button')];
+const DUR = 5200;
+let si = 0, timer = null, inView = false, held = false;
+function show(i) {
+  si = (i + slides.length) % slides.length;
+  slides.forEach((s, k) => { s.classList.toggle('on', k === si); s.setAttribute('aria-hidden', k === si ? 'false' : 'true'); });
+  bars.forEach((b, k) => {
+    b.className = k < si ? 'seen' : '';
+    if (k === si) { void b.offsetWidth; b.className = reduce ? 'seen' : 'now'; }
+  });
+  stepBtns.forEach((b, k) => b.setAttribute('aria-current', k === si ? 'true' : 'false'));
+  $('story-d').textContent = slides[si].querySelector('.day').textContent;
+  plan();
+}
+function plan() {
+  clearTimeout(timer);
+  story.classList.toggle('paused', !inView || held);
+  if (reduce || !inView || held) return;
+  timer = setTimeout(() => show(si + 1), DUR);
+}
+story.style.setProperty('--dur', DUR + 'ms');
+story.querySelector('.tap.l').addEventListener('click', () => show(si - 1));
+story.querySelector('.tap.r').addEventListener('click', () => show(si + 1));
+stepBtns.forEach((b, k) => b.addEventListener('click', () => show(k)));
+['pointerenter', 'focusin'].forEach(e => story.addEventListener(e, () => { held = true; plan(); }));
+['pointerleave', 'focusout'].forEach(e => story.addEventListener(e, () => { held = false; show(si); }));
+const storyObs = new IntersectionObserver(es => { inView = es[0].isIntersecting; if (inView) show(si); else plan(); }, {threshold: 0.45});
+storyObs.observe(story);
+
+/* attention math */
+const presets = {
+  launch: {goal: 10000, aov: 45, cvr: 3.5, ctr: 1.5, vpp: 10000, boost: 1500},
+  grow: {goal: 15000, aov: 40, cvr: 3, ctr: 1.2, vpp: 15000, boost: 1500},
+  push: {goal: 60000, aov: 55, cvr: 3.2, ctr: 1.4, vpp: 25000, boost: 6000}
+};
+const keys = ['goal', 'aov', 'cvr', 'ctr', 'vpp', 'boost'];
+const CPM = 12, PER_CREATOR = 4, POSTS_PER_IDEA = 3, MIN_POSTS = 12;
+const num = v => { const n = parseFloat(String(v).replace(/[^0-9.]/g, '')); return isFinite(n) ? n : 0; };
+const fmt = n => n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 1 : 2).replace(/\.?0+$/, '') + 'M' : Math.round(n).toLocaleString('en-US');
+const money = n => '$' + Math.round(n).toLocaleString('en-US');
+const tiers = [['Spark speed', '$4,000 a month'], ['Surge speed', '$8,000 a month'], ['Scale speed', 'from $15,000 a month']];
+let last = null;
+function calc() {
+  const v = {};
+  keys.forEach(k => v[k] = num($(k).value));
+  const orders = v.aov > 0 ? v.goal / v.aov : 0;
+  const clicks = v.cvr > 0 ? orders / (v.cvr / 100) : 0;
+  const views = v.ctr > 0 ? clicks / (v.ctr / 100) : 0;
+  const paid = v.boost / CPM * 1000;
+  const organic = Math.max(views - paid, 0);
+  const ok = v.goal > 0 && v.aov > 0 && v.cvr > 0 && v.ctr > 0 && v.vpp > 0;
+  const posts = ok ? Math.max(Math.ceil(organic / v.vpp), MIN_POSTS) : 0;
+  const creators = Math.ceil(posts / PER_CREATOR);
+  const ideas = Math.max(Math.ceil(posts / POSTS_PER_IDEA), posts ? 8 : 0);
+  const tierN = Math.max(posts <= 40 ? 0 : posts <= 80 ? 1 : 2, creators <= 8 ? 0 : creators <= 20 ? 1 : 2);
+  $('o-orders').textContent = fmt(orders);
+  $('o-clicks').textContent = fmt(clicks);
+  $('o-views').textContent = fmt(views);
+  $('o-posts').textContent = fmt(posts);
+  $('o-creators').textContent = fmt(creators);
+  $('o-ideas').textContent = fmt(ideas);
+  /* funnel widths on a log scale, so orders stay visible beside millions of views */
+  const lg = n => n > 1 ? Math.log10(n) : 0;
+  const top = lg(views) || 1;
+  [['bar-v', views], ['bar-c', clicks], ['bar-o', orders]].forEach(([id, n]) => { $(id).style.width = Math.max(lg(n) / top * 100, 30) + '%'; });
+  $('o-tier').textContent = posts ? `${tiers[tierN][0]}, ${tiers[tierN][1]}` : 'Add your numbers';
+  $('spd-arc').style.strokeDashoffset = posts ? String([66, 32, 0][tierN]) : '101';
+  $('o-why').textContent = !posts ? 'Fill in each number to see your plan.' : organic > 0 ? `Your boost budget buys about ${fmt(Math.min(paid, views))} of those views. The other ${fmt(organic)} come from about ${fmt(posts)} posts by ${fmt(creators)} creators and the studio. The Blueprint sets your Fuel.` : `Your boost budget can buy these views. You still need about ${fmt(posts)} strong posts a month worth boosting. The Blueprint sets your Fuel.`;
+  last = {v, orders, clicks, views, posts, creators, ideas, tier: tiers[tierN][0]};
+  try { localStorage.setItem('jot-math', JSON.stringify(v)); } catch (e) {}
+}
+const pbtns = [...document.querySelectorAll('.presets button')];
+function fill(p) {
+  keys.forEach(k => $(k).value = (k === 'goal' || k === 'vpp' || k === 'boost') ? Math.round(p[k]).toLocaleString('en-US') : p[k]);
+  calc();
+}
+pbtns.forEach(b => b.addEventListener('click', () => { pbtns.forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false')); fill(presets[b.dataset.p]); }));
+keys.forEach(k => $(k).addEventListener('input', () => { pbtns.forEach(x => x.setAttribute('aria-pressed', 'false')); calc(); }));
+try { const s = JSON.parse(localStorage.getItem('jot-math') || 'null'); if (s && s.goal) { pbtns.forEach(x => x.setAttribute('aria-pressed', 'false')); fill(s); } else fill(presets.grow); } catch (e) { fill(presets.grow); }
+function mathText() {
+  if (!last) return '';
+  const v = last.v;
+  return `Goal ${money(v.goal)} a month at a ${money(v.aov)} average order, ${v.cvr}% store conversion and ${v.ctr}% click rate. Needs about ${fmt(last.orders)} orders, ${fmt(last.clicks)} clicks, ${fmt(last.views)} views, ${fmt(last.posts)} posts and ${fmt(last.creators)} creators a month. Likely Outcomes Engine speed: ${last.tier}.`;
+}
+$('sendmath').addEventListener('click', () => {
+  $('mymathTxt').textContent = mathText();
+  $('mymath').classList.add('on');
+  if (last) {
+    $('b-target').value = `${money(last.v.goal)} a month in sales`;
+    const opt = [...$('b-plan').options].find(o => o.text === last.tier);
+    if (opt) $('b-plan').value = opt.text;
+  }
+  $('start').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'});
+});
+
+/* the engine: pick a speed, see which parts run */
+const segs = [...document.querySelectorAll('.seg button')];
+const parts = [...document.querySelectorAll('.part')];
+segs.forEach(b => b.addEventListener('click', () => {
+  segs.forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  parts.forEach(p => p.classList.toggle('off', b.dataset.s === 'spark' && p.dataset.who === 'up'));
+}));
+
+/* be the answer: ask again replays the answer */
+const aiText = $('ai-text');
+const aiHTML = aiText.innerHTML;
+let aiTimer = null;
+$('ask').addEventListener('click', () => {
+  clearInterval(aiTimer);
+  if (reduce) { aiText.innerHTML = aiHTML; return; }
+  const plain = aiText.textContent;
+  let n = 0;
+  aiText.textContent = '';
+  aiTimer = setInterval(() => {
+    n += 3;
+    if (n >= plain.length) { clearInterval(aiTimer); aiText.innerHTML = aiHTML; return; }
+    aiText.textContent = plain.slice(0, n);
+  }, 24);
+});
+
+/* the Bench card fills in as you type */
+const tierOf = s => s.startsWith('1K') || s.startsWith('Under') ? ['Rising', 20] : s.startsWith('10K') ? ['Core', 50] : ['Anchor', s.startsWith('100K') ? 80 : 100];
+function card() {
+  const name = $('c-name').value.trim();
+  let h = $('c-handle').value.trim();
+  if (h && !h.startsWith('@')) h = '@' + h;
+  $('card-n').textContent = name || 'Your name';
+  $('card-h').textContent = `${h || '@yourhandle'} on ${$('c-plat').value}`;
+  $('pic-i').textContent = name ? name[0].toUpperCase() : '?';
+  const [t, fillPct] = tierOf($('c-size').value);
+  $('card-t').textContent = t;
+  $('card-f').textContent = $('c-size').value;
+  $('pic-ar').style.strokeDashoffset = String(101 - fillPct);
+  $('card-m').textContent = $('c-niche').value.trim() || 'What you make shows here.';
+  $('bdg-age').classList.toggle('on', $('c-age').checked);
+  $('bdg-disc').classList.toggle('on', $('c-disc').checked);
+}
+['c-name', 'c-handle', 'c-plat', 'c-size', 'c-niche', 'c-age', 'c-disc'].forEach(id => { $(id).addEventListener('input', card); $(id).addEventListener('change', card); });
+card();
+
+/* standards that stay on */
+document.querySelectorAll('.sw').forEach(sw => sw.addEventListener('click', () => {
+  sw.classList.remove('nope'); void sw.offsetWidth; sw.classList.add('nope');
+  $('rule-note').textContent = 'Locked on. This one does not bend for any brand or any budget.';
+}));
+
+/* the mark plays once when it comes into view, and again on request */
+const wfObs = new IntersectionObserver(es => { if (es[0].isIntersecting && !reduce) { $('wf').classList.add('wf'); wfObs.disconnect(); } }, {threshold: 0.6});
+wfObs.observe($('wf'));
+/* play the mark again */
+$('replay').addEventListener('click', () => {
+  const wf = $('wf');
+  wf.classList.remove('wf'); void wf.getBoundingClientRect(); wf.classList.add('wf');
+});
+
+/* plan buttons fill the brief */
+document.querySelectorAll('[data-plan]').forEach(a => a.addEventListener('click', () => { $('b-plan').value = a.dataset.plan; }));
+
+/* forms compose an email; nothing sends until the visitor presses send */
+const okEmail = e => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
+function finish(box, subject, body) {
+  const href = `mailto:${CONTACT}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  box.innerHTML = '';
+  const p = document.createElement('p');
+  p.textContent = `Your email app should open with this ready to send. Nothing is sent until you press send there. If it did not open, copy it and email ${CONTACT}.`;
+  const pre = document.createElement('pre');
+  pre.textContent = body;
+  const btns = document.createElement('div');
+  btns.style.cssText = 'display:flex;flex-wrap:wrap;gap:10px;margin-top:10px';
+  const open = document.createElement('a');
+  open.className = 'btn b-pink'; open.href = href; open.textContent = 'Open email';
+  const copy = document.createElement('button');
+  copy.type = 'button'; copy.className = 'btn b-ink'; copy.textContent = 'Copy text';
+  copy.addEventListener('click', () => {
+    navigator.clipboard.writeText(`To: ${CONTACT}\nSubject: ${subject}\n\n${body}`).then(() => { copy.textContent = 'Copied'; }, () => { copy.textContent = 'Select the text above to copy'; });
+  });
+  btns.append(open, copy);
+  box.append(p, pre, btns);
+  box.classList.add('on');
+  try { window.location.href = href; } catch (e) {}
+}
+$('crForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const name = $('c-name').value.trim(), email = $('c-email').value.trim(), handle = $('c-handle').value.trim();
+  let msg = '';
+  if (!name || !handle) msg = 'Add your name and handle.';
+  else if (!okEmail(email)) msg = 'Add an email we can reach you at.';
+  else if (!$('c-age').checked) msg = 'The Bench is for creators 18 and older.';
+  else if (!$('c-disc').checked) msg = 'Every paid post on the Bench is disclosed. Please confirm.';
+  $('c-err').textContent = msg;
+  if (msg) return;
+  const body = `Bench application\n\nName: ${name}\nEmail: ${email}\nPlatform: ${$('c-plat').value}\nHandle: ${handle}\nFollowers: ${$('c-size').value}\nMakes: ${$('c-niche').value.trim() || 'Not given'}\n18 or older: yes\nDiscloses paid posts: yes`;
+  finish($('c-done'), `Bench application: ${handle}`, body);
+});
+$('brForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const name = $('b-name').value.trim(), email = $('b-email').value.trim(), brand = $('b-brand').value.trim();
+  let msg = '';
+  if (!name || !brand) msg = 'Add your name and your brand.';
+  else if (!okEmail(email)) msg = 'Add an email we can reply to.';
+  $('b-err').textContent = msg;
+  if (msg) return;
+  const m = $('mymath').classList.contains('on') ? `\n\nAttention Math\n${mathText()}` : '';
+  const body = `Brand brief\n\nName: ${name}\nEmail: ${email}\nBrand: ${brand}\nLink: ${$('b-site').value.trim() || 'Not given'}\nGoal: ${$('b-goal').value}\nInterested in: ${$('b-plan').value}\nTarget in 90 days: ${$('b-target').value.trim() || 'Not given'}\nMonthly budget: ${$('b-budget').value}\nStart: ${$('b-when').value}\n\nNotes\n${$('b-note').value.trim() || 'None'}${m}`;
+  finish($('b-done'), `Brief: ${brand}`, body);
+});
+
+$('yr').textContent = String(Math.max(new Date().getFullYear(), 2026));
+}
+
+</script>
+</body>
+</html>

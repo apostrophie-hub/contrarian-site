@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JOT Social, brand and website | Contrarian Design</title>
+<meta name="claude:search" content="Contrarian Design case study for JOT Social, a growth studio for outcome based social. A goal ring that fills to a forecast, the $8,000 question, the strategy of Forecast, Floor and Share, the jot logo with its goal ring and ping, a film, a site that behaves like the feed it sells shown as a swipeable tray, a working Attention Math calculator, the Outcomes Engine with three speeds, the 7 day creator payout and locked standards, a working copy of the site, a launch campaign and the handover.">
+<meta name="description" content="How Contrarian built JOT Social, the growth studio for outcome based social: the strategy, the logo, the voice and a website that behaves like the feed it sells.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="JOT Social. Social, sold on outcomes.">
+<meta property="og:description" content="A growth studio that puts a number on social before a brand spends a dollar.">
+<meta property="og:image" content="https://contrarian.apostrophie.org/work/jot-social/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2747FF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ff4a1c'/%3E%3Cpath fill='%230f0e0d' d='M12 12h7l12 40h-7zM24 12h7l12 40h-7zM36 12h7l12 40h-7z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#0B0B12;--paper:#FAF7F2;--blue:#2747FF;--deep:#1B33C7;--sky:#A9B8FF;--pink:#FF9BD2;--mute:#585866;--sub:#4A4A57;--track:#DCE1F7;--line:rgba(11,11,18,.14);--red:#ff4a1c;--pad:max(5vw,20px);--nav:66px;--d:'Unbounded','Archivo Black',system-ui,sans-serif;--t:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--t);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video,svg{display:block;max-width:100%}img{height:auto}[hidden]{display:none!important}p{margin:0}a{color:inherit}ul,ol,dl,figure,dd{margin:0;padding:0;list-style:none}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.wrap{max-width:1320px;margin:0 auto}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform 1s cubic-bezier(.16,1,.3,1)}.js .rv.in{opacity:1;transform:none}
+.dot{width:20px;height:20px;flex:none}
+.num{font-variant-numeric:tabular-nums}
+
+/* Contrarian bar */
+nav.cn{position:sticky;top:0;z-index:40;background:#0b0b12;color:#fff;font-family:"Inter Tight",sans-serif;border-bottom:1px solid #1d1d28}
+nav.cn .wrap{max-width:none;display:flex;align-items:center;justify-content:space-between;gap:12px 24px;padding:10px var(--pad);height:var(--nav)}
+.gr{display:inline-block;height:14px;width:auto;aspect-ratio:144/28;vertical-align:-2px;flex:none}
+.mk{font:400 27px/1 "Anton",sans-serif;text-decoration:none;letter-spacing:.02em;display:inline-flex;align-items:center;gap:12px;white-space:nowrap}.mk b{font-weight:400;color:var(--red)}.mk b i{display:inline-block;transform:scaleX(-1);font-style:normal}
+nav.cn ul{display:flex;gap:4px;font-weight:600;font-size:15px}nav.cn ul a{text-decoration:none;display:inline-block;padding:10px 12px;white-space:nowrap;transition:background .15s,color .15s}nav.cn ul a:hover{background:var(--pink);color:var(--ink)}
+.go{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 16px 0 4px;background:var(--pink);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap;transition:transform .2s,box-shadow .2s}.go i{display:grid;place-items:center;width:38px;height:38px;background:var(--ink);color:#fff;font-style:normal}.go:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #fff}
+@media(max-width:900px){nav.cn ul{display:none}}@media(max-width:520px){.mk .gr{display:none}.go{font-size:14px}}@media(max-width:350px){.mk{font-size:22px}.go{padding-right:10px;gap:7px}}
+
+/* shared */
+.band{padding:clamp(84px,10vw,160px) var(--pad);position:relative}
+.bl{background:var(--blue);color:var(--paper)}.ik{background:var(--ink);color:var(--paper)}.sk{background:var(--sky);color:var(--ink)}.pk{background:var(--pink);color:var(--ink)}.pp{background:var(--paper);color:var(--ink)}
+.sl{display:flex;justify-content:space-between;gap:8px 24px;border-top:1px solid currentColor;padding-top:14px;margin-bottom:clamp(40px,5.6vw,84px);font:500 13.5px/1.4 var(--t)}
+.sl span:first-child{display:inline-flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:12.5px}.sl span:last-child{opacity:.72;text-align:right}
+.bl .sl,.ik .sl{border-color:rgba(250,247,242,.3)}.pp .sl,.sk .sl,.pk .sl{border-color:rgba(11,11,18,.2)}
+@media(max-width:560px){.sl{flex-direction:column}.sl span:last-child{text-align:left}}
+h1,h2,h3{font-family:var(--d);font-weight:800;letter-spacing:-.035em;line-height:.98;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,5.8vw,92px)}
+.lede{font-size:clamp(18px,1.45vw,21px);line-height:1.6;max-width:34em}.lede+.lede{margin-top:1em}
+.ik .lede,.bl .lede{color:rgba(250,247,242,.86)}.pp .lede{color:var(--sub)}.lede b{font-weight:700}
+.two{display:grid;grid-template-columns:1.1fr 1fr;gap:32px clamp(32px,6vw,104px);align-items:end}@media(max-width:900px){.two{grid-template-columns:1fr}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:2px solid transparent;background:var(--pink);color:var(--ink);font:700 16px/1 var(--t);text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.k{background:var(--ink);color:var(--paper)}.btn.o{background:transparent;border-color:currentColor;color:inherit}
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;border-radius:999px;padding:4px;background:rgba(11,11,18,.08)}
+.bl .seg,.ik .seg{background:rgba(250,247,242,.14)}
+.seg button{border:0;background:none;border-radius:999px;padding:0 18px;min-height:42px;font:700 14px/1 var(--t);white-space:nowrap;cursor:pointer;color:inherit;opacity:.8}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper);opacity:1}.bl .seg button[aria-pressed=true],.ik .seg button[aria-pressed=true]{background:var(--paper);color:var(--ink)}
+.fine{font-size:13.5px;margin-top:16px;max-width:60em;opacity:.75}
+.lnk{font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="grain" viewBox="0 0 144 28">
+<path fill="currentColor" d="M8 0h6L6 28H0zM22 0h6l-8 28h-6zM36 0h6l-8 28h-6zM50 0h6l-8 28h-6z"/>
+<path style="fill:var(--gb,#ff4a1c)" d="M58 0h6l8 28h-6zM72 0h6l8 28h-6zM86 0h6l8 28h-6z"/>
+<path fill="currentColor" d="M110 0h6l-8 28h-6zM124 0h6l-8 28h-6zM138 0h6l-8 28h-6z"/>
+</symbol>
+<mask id="jotKnockS" maskUnits="userSpaceOnUse" x="-11" y="11" width="282" height="165"><rect x="-11" y="11" width="282" height="165" fill="#fff"/><circle cx="148.78" cy="81.68" r="26.5" fill="#000"/></mask>
+<symbol id="jot" viewBox="-11 11 282 165"><g fill="none" stroke="currentColor" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"><path d="M38 80V128Q38 156 8 156"/><path d="M222 42V128Q222 156 252 156"/><path d="M200 80H250"/></g><circle cx="38" cy="30" r="19" fill="currentColor"/><g mask="url(#jotKnockS)" fill="none" stroke-width="38"><circle cx="130" cy="117" r="40" style="stroke:var(--track,#DCE1F7)"/><path style="stroke:var(--mark,#2747FF)" d="M130.00 157.00A40 40 0 1 1 148.78 81.68"/></g><circle cx="148.78" cy="81.68" r="17.5" style="fill:var(--mark,#2747FF)"/></symbol>
+<symbol id="ring" viewBox="71 58 118 118"><g mask="url(#jotKnockS)" fill="none" stroke-width="38"><circle cx="130" cy="117" r="40" style="stroke:var(--track,#DCE1F7)"/><path style="stroke:var(--mark,#2747FF)" d="M130.00 157.00A40 40 0 1 1 148.78 81.68"/></g><circle cx="148.78" cy="81.68" r="17.5" style="fill:var(--mark,#2747FF)"/></symbol>
+</defs></svg>
+
+<nav class="cn" aria-label="Main"><div class="wrap">
+<a class="mk" href="https://contrarian.apostrophie.org/" aria-label="Contrarian home"><svg viewBox="0 0 144 28" class="gr" aria-hidden="true" style="height:15px"><use href="#grain"/></svg><span>CONT<b>RA<i>R</i></b>IAN</span></a>
+<ul><li><a href="https://contrarian.apostrophie.org/#work">All work</a></li><li><a href="#mark">The mark</a></li><li><a href="#feed">The feed</a></li><li><a href="#site">The site</a></li></ul>
+<a class="go" href="https://contrarian.apostrophie.org/#brief"><i>→</i>Start your brief</a>
+</div></nav>
+
+<style>
+.hero{background:var(--blue);color:var(--paper);overflow:hidden;padding:clamp(28px,4vw,56px) var(--pad) clamp(64px,7vw,110px);position:relative}
+.hero::before{content:"";position:absolute;right:-12vw;top:10%;width:min(62vw,900px);aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(255,155,210,.28),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative}
+.kick{display:inline-flex;align-items:center;gap:10px;min-height:36px;padding:0 16px 0 8px;border-radius:999px;background:rgba(250,247,242,.14);font-size:14px;font-weight:600}@media(max-width:520px){.kick{font-size:13px;gap:8px;padding-right:14px}.kick .ks{display:none}}
+.kick svg{width:22px;height:22px;--track:rgba(250,247,242,.3);--mark:var(--pink)}
+.hero .top_{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between;align-items:flex-end;margin-top:24px}
+.hero h1{font-size:clamp(36px,11vw,64px);max-width:11em}@media(min-width:700px){.hero h1{font-size:clamp(60px,6.4vw,100px)}}@media(min-width:1100px){.hero .top_{flex-wrap:nowrap}.hero h1{flex:1 1 auto}.hero .side{flex:0 1 26em}}
+.hero .side{max-width:26em;color:rgba(250,247,242,.88);font-size:clamp(17px,1.3vw,19px);line-height:1.55}.hero .side a{color:#fff;font-weight:700}
+.goal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:28px clamp(28px,5vw,80px);align-items:center;margin-top:clamp(36px,5vw,72px)}
+@media(max-width:900px){.goal{grid-template-columns:1fr}}
+.gauge{position:relative;max-width:620px;width:100%;margin:0 auto;container-type:inline-size}
+#gauge{width:100%;height:auto;overflow:visible}
+.gc{position:absolute;left:41.77%;top:50%;transform:translate(-50%,-46%);text-align:center;width:42%}
+.glg{display:none}
+@media(max-width:600px){#gauge text{display:none}.gc{left:50%}.glg{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 14px;position:absolute;left:0;right:0;bottom:-34px;font:700 13px/1.2 var(--t);margin:0}.glg span{white-space:nowrap}.gauge{margin-bottom:40px}}
+.gc small{display:block;font:700 12.5px/1.3 var(--t);letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.gc b{display:block;font:800 clamp(40px,14cqw,96px)/.95 var(--d);letter-spacing:-.05em;margin:8px 0 6px}
+.gc span{display:block;font-size:clamp(13px,1.1vw,15px);opacity:.88}
+.feedn{display:grid;gap:12px}
+.nt{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:4px 14px;align-items:start;background:rgba(250,247,242,.96);color:var(--ink);border-radius:22px;padding:14px 16px;box-shadow:0 24px 50px -24px rgba(5,8,50,.7);transform-origin:50% 0}
+.js .nt{opacity:0;transform:translateY(18px) scale(.97);transition:opacity .5s,transform .6s cubic-bezier(.2,.9,.3,1.2)}.nt.on{opacity:1!important;transform:none!important}
+.nt i{grid-row:span 2;width:44px;height:44px;border-radius:12px;background:var(--blue);display:grid;place-items:center}.nt i svg{width:28px;height:28px;--track:rgba(250,247,242,.35);--mark:var(--pink)}
+.nt b{font:700 16px/1.25 var(--t)}.nt em{font-style:normal;font-size:13px;color:var(--mute);white-space:nowrap}.nt span{grid-column:2/4;font-size:15px;line-height:1.4;color:#2a2a35}
+.terms{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.terms span{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;background:rgba(250,247,242,.14);font-size:14px;font-weight:600}
+.hctl{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:18px}
+.hctl .btn{min-height:44px;padding:0 18px;font-size:14.5px}
+.hero .fine{color:rgba(250,247,242,.8);opacity:1}
+</style>
+<header class="hero" id="top"><div class="wrap">
+<p class="kick"><svg aria-hidden="true"><use href="#ring"/></svg>JOT Social <span class="ks">&nbsp;·&nbsp; Growth studio</span> &nbsp;·&nbsp; Edition No. 009</p>
+<div class="top_"><h1>Social, sold on outcomes.</h1>
+<p class="side">JOT Social puts a number on social before a brand spends a dollar, then puts part of its own fee on the result. We built the strategy, the logo, the voice and a website that behaves like the feed it sells. <a href="https://jotsocialmedia.com/" target="_blank" rel="noopener">Visit JOT Social ↗</a></p></div>
+<div class="goal" id="goal">
+<div class="gauge"><svg id="gauge" viewBox="0 0 790 600" role="img" aria-label="A goal ring for new customers a month. Floor 300, expected 375, stretch 420. It fills to 386, the pace in week 6."></svg>
+<p class="glg" aria-hidden="true"><span>Floor 300</span><span>Expected 375</span><span>Stretch 420</span></p><div class="gc" aria-live="polite"><small id="gL">New customers a month</small><b class="num" id="gN">0</b><span id="gS">Goal set. Forecast by Friday.</span></div></div>
+<div><div class="feedn" id="feedn">
+<div class="nt"><i><svg aria-hidden="true"><use href="#ring"/></svg></i><b>Goal set</b><em>now</em><span>More new customers a month. Forecast by Friday.</span></div>
+<div class="nt"><i><svg aria-hidden="true"><use href="#ring"/></svg></i><b>Forecast ready</b><em>2d</em><span>Floor 300. Expected 375. Stretch 420.</span></div>
+<div class="nt"><i><svg aria-hidden="true"><use href="#ring"/></svg></i><b>Creator paid</b><em>5d</em><span>@yourcreator, 6 days after approval.</span></div>
+<div class="nt"><i><svg aria-hidden="true"><use href="#ring"/></svg></i><b>Week 6</b><em>6w</em><span>On pace for 386. Lift +18% vs holdout.</span></div>
+</div>
+<div class="terms"><span>Forecast before you spend</span><span>Floor if we miss</span><span>Share when we beat it</span></div>
+<div class="hctl"><button type="button" class="btn" id="gPlay">Play the 6 weeks again</button></div>
+<p class="fine">Sample numbers from the JOT Social site, for a brand spending $8,000 a month. Not a client result.</p></div>
+</div>
+</div></header>
+
+<style>
+.facts{background:var(--paper);border-bottom:1px solid var(--line)}
+.facts .in_{display:grid;grid-template-columns:1.1fr 1fr 1.4fr 1.2fr;gap:28px clamp(24px,4vw,64px);padding:clamp(30px,3.6vw,54px) var(--pad);max-width:calc(1320px + 2*var(--pad));margin:0 auto;align-items:start}
+.facts .lg{display:flex;align-items:flex-end;gap:10px;background:#fff;border-radius:24px;padding:22px 24px;color:var(--ink);font:600 24px/1 var(--t)}
+.facts .lg svg{height:44px;width:auto;aspect-ratio:282/165;overflow:visible}
+.facts dt{font:700 17px/1.2 var(--d);letter-spacing:-.01em;margin-bottom:6px}
+.facts dd{color:var(--sub)}
+@media(max-width:1100px){.facts .in_{grid-template-columns:1fr 1fr}}@media(max-width:560px){.facts .in_{grid-template-columns:1fr}}
+</style>
+<div class="facts"><div class="in_"><div class="lg"><svg aria-hidden="true"><use href="#jot"/></svg><b style="font-weight:600;margin-bottom:-2px">social</b></div>
+<dl style="display:contents"><div><dt>The job</dt><dd>Name a new category for social and build the studio that sells it</dd></div>
+<div><dt>What we made</dt><dd>The strategy, the terms, the logo, the voice, the website and its working calculator</dd></div>
+<div><dt>Where it stands</dt><dd>Live at jotsocialmedia.com since December 14, 2026. Founding Brand spots open March 2027</dd></div></dl></div></div>
+
+<style>
+.q2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:44px clamp(32px,6vw,110px);align-items:center;margin-top:clamp(44px,5vw,80px)}
+@media(max-width:1100px){.q2{grid-template-columns:1fr}.q2 .rc{max-width:560px}}
+.tag{position:relative;display:inline-block;background:var(--ink);color:var(--paper);border-radius:28px;padding:clamp(22px,3vw,38px) clamp(24px,3.4vw,44px);transform:rotate(-3deg);box-shadow:0 40px 70px -30px rgba(11,11,18,.6)}
+.tag small{display:block;font-size:14px;opacity:.75}
+.tag b{display:block;font:800 clamp(46px,7vw,104px)/.95 var(--d);letter-spacing:-.05em;margin:6px 0 10px}
+@media(max-width:1100px){.tag b{font-size:clamp(46px,9.4vw,104px)}}
+.tag b span{white-space:nowrap}
+.tag b sub{display:inline-block;font-size:max(.3em,18px);letter-spacing:-.01em;vertical-align:baseline;margin-left:.1em}
+.tag ul{display:flex;flex-wrap:wrap;gap:6px 18px;font:700 clamp(20px,2vw,28px)/1.2 var(--d);letter-spacing:-.02em}
+.tag li{position:relative}.tag li::after{content:"";position:absolute;left:-4%;right:-4%;top:50%;height:.16em;border-radius:9px;background:var(--pink);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.tag.in li::after{transform:scaleX(1)}.tag.in li:nth-child(2)::after{transition-delay:.25s}.tag.in li:nth-child(3)::after{transition-delay:.5s}
+.after{font:700 clamp(22px,2.4vw,34px)/1.2 var(--d);letter-spacing:-.02em;margin-top:34px;max-width:16em}
+.rc{background:#fff;border-radius:30px;padding:clamp(22px,2.8vw,34px);box-shadow:0 40px 80px -40px rgba(11,11,18,.4)}
+.rc .h{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font:700 18px/1.2 var(--d)}.rc .h small{font:500 13px/1.2 var(--t);color:var(--mute)}
+.rc .row_{border-top:1px dashed rgba(11,11,18,.25);padding:18px 0}
+.rc h3{font-size:22px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}.rc h3 small{font:700 13px/1 var(--t);color:var(--blue);letter-spacing:0}
+.rc p{font-size:15px;color:var(--sub);margin-top:6px}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.tri div{background:#EEF1FF;border-radius:14px;padding:10px 12px}.tri div.x{background:var(--blue);color:#fff}
+.tri b{display:block;font:800 clamp(19px,2.2vw,30px)/1 var(--d);letter-spacing:-.03em}
+@media(max-width:400px){.tri div{padding:10px 8px}}.tri small{font-size:12.5px}
+.rc .tot{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-top:2px solid var(--ink);padding-top:16px;font:700 18px/1.2 var(--d)}.rc .tot small{font:500 13.5px/1.3 var(--t);color:var(--mute);text-align:right}
+</style>
+<section class="band pp" id="question"><div class="wrap"><div class="sl"><span><svg class="dot" aria-hidden="true" style="--track:#DCE1F7"><use href="#ring"/></svg>1 / The question</span><span>Start with the receipt.</span></div>
+<div class="two"><h2>What does $8,000 a month get you?</h2><p class="lede">Ask that about social, and most people answer with posts, reach and hope. JOT Social answers with a number, in writing, before the brand spends a dollar.</p></div>
+<div class="q2"><div><div class="tag rv" id="tag"><small>What social usually sells you</small><b class="num"><span>$8,000</span><sub>/month</sub></b><ul><li>Posts</li><li>Reach</li><li>Hope</li></ul></div>
+<p class="after rv">Same budget. Here is what it should get you.</p></div>
+<div class="rc rv" aria-label="An outcome receipt. Goal: new customers a month. Forecast before you spend: floor 300, expected 375, stretch 420. Floor if we miss. Share when we beat it. Total: a number, in writing, before you spend.">
+<div class="h">Outcome receipt <small>Goal: new customers a month</small></div>
+<div class="row_"><h3>Forecast <small>Before you spend</small></h3><p>A floor, an expected result and a stretch, at your budget.</p><div class="tri"><div><b class="num">300</b><small>Floor</small></div><div class="x"><b class="num">375</b><small>Expected</small></div><div><b class="num">420</b><small>Stretch</small></div></div></div>
+<div class="row_"><h3>Floor <small>If we miss</small></h3><p>Under the floor 2 months in a row, and you can leave with no minimum, or stay at half the fee until it clears.</p></div>
+<div class="row_"><h3>Share <small>When we beat it</small></h3><p>From month 4, the fee drops 20% and JOT earns 10% of the lift a holdout test proves.</p></div>
+<div class="tot">Total <small>A number, in writing,<br>before you spend</small></div></div></div>
+</div></section>
+
+<style>
+.brief{border-top:1px solid rgba(250,247,242,.25);margin-top:clamp(44px,5vw,80px)}
+.brief>div{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:8px 32px;padding:22px 0;border-bottom:1px solid rgba(250,247,242,.25)}
+.brief dt{font:700 12.5px/1.6 var(--t);letter-spacing:.1em;text-transform:uppercase;color:var(--pink)}
+.brief dd{font:600 clamp(18px,1.7vw,24px)/1.4 var(--t);letter-spacing:-.01em}
+@media(max-width:640px){.brief>div{grid-template-columns:1fr}}
+.ffs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(56px,6vw,96px)}
+.ffs>div{border-radius:30px;padding:clamp(24px,2.8vw,36px);min-height:300px;display:flex;flex-direction:column}
+.ffs h3{font-size:clamp(34px,3.6vw,54px)}.ffs small{font:700 13px/1 var(--t);letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px;opacity:.8}
+.ffs p{margin-top:auto;padding-top:28px;font-size:16.5px;line-height:1.5}
+@media(max-width:860px){.ffs{grid-template-columns:1fr}.ffs>div{min-height:0}}
+.lad{margin-top:clamp(56px,6vw,96px)}
+.lad h3{font-size:clamp(22px,2.2vw,30px);margin-bottom:22px}
+.lad ol{display:grid;gap:8px}
+.lad li{display:grid;grid-template-columns:minmax(120px,.5fr) minmax(0,2fr);gap:6px 24px;align-items:baseline;background:rgba(250,247,242,.06);border-radius:16px;padding:14px 20px;margin-left:calc(var(--i)*2.2%)}
+.lad li small{font:700 12.5px/1.4 var(--t);letter-spacing:.08em;text-transform:uppercase;color:var(--sky)}
+.lad li b{font:700 clamp(17px,1.5vw,21px)/1.3 var(--d);letter-spacing:-.015em}
+@media(max-width:640px){.lad li{grid-template-columns:1fr;margin-left:0}}
+</style>
+<section class="band ik" id="idea"><div class="wrap"><div class="sl"><span><svg class="dot" aria-hidden="true" style="--track:rgba(250,247,242,.3);--mark:var(--pink)"><use href="#ring"/></svg>2 / The idea</span><span>Sell the result, not the hours.</span></div>
+<div class="two"><h2>Name a new category.</h2><div><p class="lede">Social is sold by the post and by the hour. Brands pay for activity and hope it turns into sales. We gave JOT a different thing to sell: the outcome, with a number on it before anyone spends.</p><p class="lede">That took a name for the category, three terms that make the promise real, and a voice that says exactly what it will and will not do.</p></div></div>
+<dl class="brief">
+<div><dt>The client</dt><dd>A new growth studio for social, built to run on agents and real creators.</dd></div>
+<div><dt>The problem</dt><dd>Brands buy posts, reach and hope. Nobody puts a number on it, and nobody shares the risk.</dd></div>
+<div><dt>The insight</dt><dd>Growth brands do not want more posts. They want a number they can plan around.</dd></div>
+<div><dt>The category</dt><dd>Outcome based social: social, sold on outcomes.</dd></div>
+<div><dt>The promise</dt><dd>You set the goal. We build the attention.</dd></div>
+<div><dt>The voice</dt><dd>Plain, warm and direct. Every price on the page. “We forecast. We never promise guaranteed revenue.”</dd></div>
+</dl>
+<div class="ffs rv">
+<div style="background:var(--blue)"><small>Before you spend</small><h3>Forecast.</h3><p>Every plan names a floor, an expected result and a stretch for the goal, at the budget.</p></div>
+<div style="background:var(--pink);color:var(--ink)"><small>If we miss</small><h3>Floor.</h3><p>Two months under the floor, and the brand can leave with no minimum, or pay half until results clear it.</p></div>
+<div style="background:var(--sky);color:var(--ink)"><small>When we beat it</small><h3>Share.</h3><p>From month 4, the fee drops 20% and JOT earns 10% of the lift that a holdout test proves.</p></div>
+</div>
+<div class="lad rv"><h3>One story, top to bottom.</h3><ol>
+<li style="--i:0"><small>Category</small><b>Outcome based social</b></li>
+<li style="--i:1"><small>Point of view</small><b>You know what social costs. See what it gets you.</b></li>
+<li style="--i:2"><small>Company</small><b>The growth studio for outcome based social</b></li>
+<li style="--i:3"><small>Promise</small><b>You set the goal. We build the attention.</b></li>
+<li style="--i:4"><small>Terms</small><b>Forecast. Floor. Share.</b></li>
+<li style="--i:5"><small>System</small><b>The Outcomes Engine: 6 parts, 3 speeds</b></li>
+<li style="--i:6"><small>Method</small><b>Attention Math and the Outcome Forecast</b></li>
+<li style="--i:7"><small>Sign off</small><b>Make it known.</b></li></ol></div>
+</div></section>
+
+<style>
+.mk2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px clamp(32px,6vw,104px);align-items:center;margin-top:clamp(44px,5vw,80px)}
+@media(max-width:900px){.mk2{grid-template-columns:1fr}}
+.big{background:#fff;border-radius:36px;padding:clamp(28px,5vw,72px) clamp(24px,4vw,56px) clamp(22px,3vw,40px)}
+.big svg{width:100%;height:auto;overflow:visible}
+#bjF{transition:stroke-dashoffset 1.4s cubic-bezier(.6,0,.2,1)}
+.big .ping{transform-box:fill-box;transform-origin:50% 50%;transition:transform .45s cubic-bezier(.3,1.8,.5,1)}
+.big.off #bjF{stroke-dashoffset:100}.big.off .ping{transform:scale(0)}
+.parts3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:24px;border-top:1px solid var(--line);padding-top:18px}
+.parts3 b{display:block;font:700 18px/1.2 var(--d);color:var(--blue)}.parts3 span{font-size:14px;color:var(--sub)}
+@media(max-width:520px){.parts3{grid-template-columns:1fr}}
+.defs{display:grid;gap:12px;margin-top:22px}
+.defs div{background:#fff;border-radius:20px;padding:18px 20px}
+.defs b{font:700 22px/1 var(--d)}.defs i{font-size:14px;color:var(--mute);margin-left:8px}.defs p{margin-top:6px;color:var(--sub)}
+.say_{font:700 clamp(22px,2.2vw,30px)/1.2 var(--d);letter-spacing:-.02em;margin-top:26px}
+.kit2{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:14px;margin-top:clamp(40px,5vw,72px)}
+.kit2>div{border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:18px;justify-content:space-between;min-height:220px}
+.kit2 small{font-size:14px;opacity:.8}
+.app{width:110px;height:110px;border-radius:26px;background:var(--blue);display:grid;place-items:center;box-shadow:0 24px 50px -20px rgba(39,71,255,.7)}.app svg{width:70px;height:70px;--track:rgba(250,247,242,.32);--mark:var(--pink)}
+.fav{display:flex;gap:16px;align-items:flex-end}.fav span{display:grid;place-items:center;border-radius:28%;background:var(--ink)}.fav svg{--track:rgba(250,247,242,.3);--mark:var(--pink)}
+.rev{background:var(--ink);color:var(--paper)}.rev .lk{display:flex;align-items:flex-end;gap:10px;font:600 28px/1 var(--t)}.rev .lk svg{height:56px;width:auto;aspect-ratio:282/165;overflow:visible;--track:rgba(250,247,242,.28);--mark:var(--pink)}
+@media(max-width:900px){.kit2{grid-template-columns:1fr 1fr}.kit2 .rev{grid-column:1/-1}}@media(max-width:520px){.kit2{grid-template-columns:1fr}}
+.pal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px}
+.pal div{border-radius:22px;padding:16px 16px 18px;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end;font:700 16px/1.2 var(--d)}
+.pal small{display:block;font:500 13px/1.4 var(--t);margin-top:6px;opacity:.85}
+@media(max-width:860px){.pal{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:520px){.pal{grid-template-columns:1fr 1fr}.pal div{min-height:110px}.pal div:last-child{grid-column:span 2}}
+.ty{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.ty>div{background:#fff;border-radius:24px;padding:22px}
+.ty b{display:block;font-size:clamp(32px,3.2vw,46px);line-height:1;margin-bottom:12px;letter-spacing:-.03em}
+.ty span{font-size:15px;color:var(--sub)}
+@media(max-width:700px){.ty{grid-template-columns:1fr}}
+</style>
+<section class="band pp" id="mark"><div class="wrap"><div class="sl"><span><svg class="dot" aria-hidden="true"><use href="#ring"/></svg>3 / The mark</span><span>Tell the job in three letters.</span></div>
+<div class="two"><h2>Why is the o a ring?</h2><p class="lede">A jot is the least bit of anything, and every brand starts as one. The mark tells JOT's whole job: the j is the idea, the o is a goal ring that fills and pings when the result lands, and the t is the goal, the hook of the j turned to face forward.</p></div>
+<div class="mk2"><div class="big rv" id="bigj">
+<svg viewBox="-11 11 282 165" role="img" aria-label="The jot logo: a lowercase j, an o drawn as a goal ring that fills from the j side and ends in a notification badge, and a t."><defs><mask id="bjK" maskUnits="userSpaceOnUse" x="-11" y="11" width="282" height="165"><rect x="-11" y="11" width="282" height="165" fill="#fff"/><circle class="ping" cx="148.78" cy="81.68" r="26.5" fill="#000"/></mask></defs><g fill="none" stroke="#0B0B12" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"><path d="M38 80V128Q38 156 8 156"/><path d="M222 42V128Q222 156 252 156"/><path d="M200 80H250"/></g><circle cx="38" cy="30" r="19" fill="#0B0B12"/><g mask="url(#bjK)" fill="none" stroke-width="38"><circle cx="130" cy="117" r="40" stroke="#DCE1F7"/><path id="bjF" stroke="#2747FF" d="M130.00 157.00A40 40 0 1 1 148.78 81.68" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0"/></g><circle class="ping" cx="148.78" cy="81.68" r="17.5" fill="#2747FF"/></svg>
+<div class="parts3"><div><b>The idea</b><span>The j, where every brand starts.</span></div><div><b>The progress</b><span>The ring fills, then pings when the result lands.</span></div><div><b>The goal</b><span>The t, the j's hook turned forward.</span></div></div></div>
+<div><button type="button" class="btn k" id="playJ">Play the mark</button>
+<div class="defs"><div><b>jot</b><i>noun</i><p>The least bit of anything.</p></div><div><b>tittle</b><i>noun</i><p>The dot on a lowercase i or j. The dot on our j is that tittle.</p></div></div>
+<p class="say_">Every big brand was a jot once. JOT treats small starts like the main event.</p>
+<p class="fine">Definitions: Merriam-Webster and Dictionary.com.</p></div></div>
+<div class="kit2 rv">
+<div style="background:#fff"><div class="app"><svg aria-hidden="true"><use href="#ring"/></svg></div><small>The ring and badge alone: the app icon and profile picture.</small></div>
+<div style="background:#fff"><div class="fav"><span style="width:22px;height:22px"><svg width="16" height="16" aria-hidden="true"><use href="#ring"/></svg></span><span style="width:34px;height:34px"><svg width="24" height="24" aria-hidden="true"><use href="#ring"/></svg></span><span style="width:56px;height:56px"><svg width="40" height="40" aria-hidden="true"><use href="#ring"/></svg></span></div><small>Small sizes. The badge still reads as a ping.</small></div>
+<div class="rev"><div class="lk"><svg aria-hidden="true"><use href="#jot"/></svg><b style="font-weight:600;margin-bottom:-3px">social</b></div><small>Reversed, for dark scenes, with a Bubblegum ring.</small></div>
+</div>
+<div class="pal rv">
+<div style="background:#2747FF;color:#FAF7F2">Jot Blue<small>#2747FF · the main scene</small></div>
+<div style="background:#FF9BD2;color:#0B0B12">Bubblegum<small>#FF9BD2 · the ping</small></div>
+<div style="background:#A9B8FF;color:#0B0B12">Sky<small>#A9B8FF · the calm</small></div>
+<div style="background:#0B0B12;color:#FAF7F2">Ink<small>#0B0B12 · the night feed</small></div>
+<div style="background:#fff;color:#0B0B12">Paper<small>#FAF7F2 · the page</small></div>
+</div>
+<div class="ty rv"><div><b style="font-family:var(--d);font-weight:800">Unbounded</b><span>Headlines and every big number. Round on purpose: Contrarian is the square one.</span></div><div><b style="font-family:var(--t);font-weight:600">Inter</b><span>Everything you read twice: terms, steps, the fine print in big print.</span></div></div>
+</div></section>
+
+<style>
+.reel{background:var(--ink);padding:0 var(--pad) clamp(84px,10vw,160px)}
+.reel .fr_{position:relative;max-width:1320px;margin:0 auto;border-radius:30px;overflow:hidden;box-shadow:0 60px 140px -60px rgba(39,71,255,.7)}
+.reel video{width:100%;height:auto;aspect-ratio:1920/1200;background:var(--blue)}
+.tg{position:absolute;right:16px;bottom:16px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(11,11,18,.55);backdrop-filter:blur(8px);display:grid;place-items:center;cursor:pointer;color:#fff}.tg svg{width:16px;height:18px}
+</style>
+<section class="band ik" id="film" style="padding-bottom:clamp(40px,5vw,80px)"><div class="wrap"><div class="sl"><span><svg class="dot" aria-hidden="true" style="--track:rgba(250,247,242,.3);--mark:var(--pink)"><use href="#ring"/></svg>4 / The film</span><span>Say it in 24 seconds.</span></div>
+<div class="two"><h2>From hope to a number.</h2><p class="lede">It opens on the mark. Then $8,000 a month buys posts, reach and hope, and each one gets struck out. The same budget buys a forecast instead, the math behind it, and six weeks of notifications. The ring fills, pings, and becomes the logo again.</p></div></div></section>
+<div class="reel"><div class="fr_"><video id="reel" muted loop playsinline preload="none" poster="img/film.jpg?v=1" data-src="film.mp4?v=1" width="1920" height="1200" aria-label="A film. It opens on the jot logo. Then a price, $8,000 a month, buys posts, reach and hope, and each word is struck through in pink. The same budget buys a forecast: floor 300, expected 375, stretch 420 new customers a month. The math follows: 1.04 million views, 12,500 clicks and 375 orders for $15,000 a month in sales. Four notifications arrive over six weeks, ending on pace for 386. The ring fills, pings and becomes the logo, with the line: Make it known."></video><button type="button" class="tg" id="reelb" aria-label="Play the film"><svg viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M3 1l13 8-13 8z"/></svg></button></div></div>
+
+<style>
+.tray{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,320px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 24px;margin-top:clamp(40px,5vw,72px);scrollbar-width:thin;overscroll-behavior-x:contain}
+.tray>li{scroll-snap-align:start;display:flex;flex-direction:column;gap:14px}
+.tray .pic{border-radius:28px;aspect-ratio:9/14;display:grid;place-items:center;padding:16px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(11,11,18,.5)}
+.tray .pic img{max-height:100%;width:auto;max-width:100%;border-radius:16px;object-fit:contain}
+.tray b{font:700 18px/1.2 var(--d);letter-spacing:-.015em}.tray span{display:block;font-size:15px;color:#232333;margin-top:4px}
+.tray small{font:700 12px/1 var(--t);letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.trc{display:flex;gap:10px;align-items:center;margin-top:6px}
+.trc button{width:48px;height:48px;border-radius:50%;border:0;background:var(--ink);color:var(--paper);cursor:pointer;display:grid;place-items:center}.trc button svg{width:20px;height:20px}
+.trc button:disabled{opacity:.3;cursor:default}
+.trc p{font-size:14px;margin-left:8px}
+</style>
+<section class="band sk" id="feed"><div class="wrap"><div class="sl"><span><svg class="dot" aria-hidden="true"><use href="#ring"/></svg>5 / The feed</span><span>Sell the feed with the feed.</span></div>
+<div class="two"><h2>A site that behaves like the feed it sells.</h2><p class="lede">Most agency sites scroll like a brochure. JOT's site scrolls like a phone. Every chapter borrows one pattern people already use every day, so the visitor learns the offer the way they read their feed. Swipe the tray.</p></div>
+<ul class="tray" id="tray" tabindex="0" aria-label="Twelve feed patterns from the JOT Social site"></ul>
+<div class="trc"><button type="button" id="trP" aria-label="Previous pattern"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" id="trN" aria-label="Next pattern"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><p id="trC">1 of 12</p></div>
+</div></section>
+
+<style>
+.mx{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px;margin-top:clamp(44px,5vw,80px);align-items:stretch}
+@media(max-width:960px){.mx{grid-template-columns:1fr}}
+.sentp{background:#fff;border-radius:32px;padding:clamp(22px,3vw,38px)}
+.sentp .sn{font:700 clamp(20px,2.1vw,29px)/1.7 var(--d);letter-spacing:-.015em;margin-top:22px}
+.sentp .sn b{display:inline-block;color:var(--blue);border-bottom:3px solid var(--blue);line-height:1.15;padding:0 .12em;white-space:nowrap}
+.gs{margin-top:24px}.gs label{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;font-weight:700}.gs output{font:800 22px/1 var(--d);color:var(--blue)}
+.gs input{display:block;width:100%;margin:8px 0 0;accent-color:var(--blue);height:40px}
+.res{background:var(--ink);color:var(--paper);border-radius:32px;padding:clamp(22px,3vw,38px);display:flex;flex-direction:column;gap:16px}
+.res>small{font-size:14px;opacity:.8}
+.fn{display:grid;gap:10px}
+.fn div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
+.fn i{display:flex;align-items:center;height:50px;border-radius:14px;padding:0 16px;font:700 15px/1 var(--t);font-style:normal;color:var(--ink);transition:width .6s cubic-bezier(.2,.8,.2,1);white-space:nowrap;overflow:hidden}
+.fn b{font:800 clamp(28px,3.4vw,48px)/1 var(--d);letter-spacing:-.04em;white-space:nowrap}
+.f3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.f3 div{border:1px solid rgba(250,247,242,.2);border-radius:18px;padding:14px}
+.f3 b{display:block;font:800 clamp(26px,2.6vw,36px)/1 var(--d);letter-spacing:-.03em}.f3 small{font-size:13px;opacity:.8}
+.spd{display:flex;align-items:center;gap:14px;border-top:1px solid rgba(250,247,242,.2);padding-top:16px}
+.spd svg{width:44px;height:44px;flex:none}.spd small{display:block;font-size:13px;opacity:.8}.spd b{font:700 18px/1.25 var(--d)}
+</style>
+<section class="band pp" id="math"><div class="wrap"><div class="sl"><span><svg class="dot" aria-hidden="true"><use href="#ring"/></svg>6 / The math</span><span>Work backward from the goal.</span></div>
+<div class="two"><h2>Do the math before you spend a dollar.</h2><p class="lede">Attention Math turns a sales goal into the views, clicks, posts and creators it takes. On the site it is a sentence you fill in. Here it is the same math, on the same sample numbers. Drag the goal.</p></div>
+<div class="mx"><div class="sentp rv"><div class="seg" role="group" aria-label="Sample brands" id="mxS"></div>
+<p class="sn" id="mxT"></p>
+<div class="gs"><label for="mxG">Monthly sales goal <output id="mxO"></output></label><input type="range" id="mxG" min="5000" max="120000" step="5000"></div>
+<p class="fine">Planning estimates with the site's sample defaults. Boosts are figured at about $12 per 1,000 views.</p></div>
+<div class="res rv" aria-live="polite"><small>To hit the goal each month, you need</small>
+<div class="fn"><div><i id="bV" style="background:var(--blue);color:#fff">Views</i><b id="oV">0</b></div><div><i id="bC" style="background:var(--sky)">Store clicks</i><b id="oC">0</b></div><div><i id="bO" style="background:var(--pink)">Orders</i><b id="oO">0</b></div></div>
+<div class="f3"><div><b id="oP">0</b><small>Posts</small></div><div><b id="oR">0</b><small>Creators</small></div><div><b id="oI">0</b><small>Distinct ideas</small></div></div>
+<div class="spd"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="16" fill="none" stroke="rgba(250,247,242,.2)" stroke-width="8"/><circle id="spA" cx="22" cy="22" r="16" fill="none" stroke="#FF9BD2" stroke-width="8" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="66" transform="rotate(-90 22 22)" style="transition:stroke-dashoffset .6s"/></svg><div><small>Likely Outcomes Engine speed</small><b id="oS">Surge speed, $8,000 a month</b></div></div>
+</div></div>
+</div></section>
+
+<style>
+.eng{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,6vw,104px);align-items:center;margin-top:clamp(44px,5vw,80px)}
+@media(max-width:900px){.eng{grid-template-columns:1fr}}
+.wheel{position:relative;max-width:540px;width:100%;margin:0 auto;container-type:inline-size}
+#wheel{width:100%;height:auto;overflow:visible}
+#wheel .sg{transition:opacity .4s,fill .4s}
+.wc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;width:44%}
+.wc small{display:block;font:700 12.5px/1.3 var(--t);letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.wc b{display:block;font:800 clamp(20px,7cqw,40px)/1 var(--d);white-space:nowrap;letter-spacing:-.04em;margin:8px 0 4px}.wc span{font-size:14px;opacity:.85}
+.spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.spec div{background:rgba(250,247,242,.12);border-radius:18px;padding:14px 16px}
+.spec b{display:block;font:800 clamp(22px,2.2vw,30px)/1.1 var(--d);letter-spacing:-.02em}.spec small{font-size:13px;opacity:.85}
+.pl{display:grid;gap:8px;margin-top:22px}
+.pl li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start;transition:opacity .3s}
+.pl li i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--pink);color:var(--ink);font:800 13px/1 var(--d);font-style:normal}
+.pl li.off{opacity:.38}.pl li.off i{background:rgba(250,247,242,.2);color:var(--paper)}
+.pl b{font:700 17px/1.3 var(--d)}.pl span{display:block;font-size:14.5px;opacity:.85}
+@media(max-width:520px){.spec{grid-template-columns:1fr;gap:6px}.spec div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 14px}.spec small{text-align:right}}
+</style>
+<section class="band bl" id="engine"><div class="wrap"><div class="sl"><span><svg class="dot" aria-hidden="true" style="--track:rgba(250,247,242,.3);--mark:var(--pink)"><use href="#ring"/></svg>7 / The engine</span><span>One engine, three speeds.</span></div>
+<div class="two"><h2>Six parts. Every price on the page.</h2><p class="lede">JOT does not sell hours or a menu of services. It sells one Outcomes Engine at three speeds, and the Blueprint sets the speed the goal needs. Every price sits on the site, in public. Switch the speed.</p></div>
+<div class="eng"><div class="wheel rv"><svg id="wheel" viewBox="0 0 600 600" role="img" aria-label="The Outcomes Engine as a ring of six parts: the Bench, the Studio, Search, Shop, Boost and Proof. The parts that run at the chosen speed are lit."></svg>
+<div class="wc" aria-live="polite"><small id="wS">Surge speed</small><b class="num" id="wP">$8,000</b><span id="wN">a month</span></div></div>
+<div><div class="seg" role="group" aria-label="Speed" id="spS"></div>
+<div class="spec" id="spec"></div>
+<ul class="pl" id="parts"></ul>
+<p class="fine" style="color:rgba(250,247,242,.85);opacity:1">Creator fees and media sit apart, at cost plus 10%, prepaid. Every speed has a 3 month minimum.</p></div></div>
+</div></section>
+
+<style>
+.tr2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:clamp(44px,5vw,80px);align-items:start}
+@media(max-width:960px){.tr2{grid-template-columns:1fr}}
+.pan{background:var(--paper);border-radius:32px;padding:clamp(22px,3vw,36px)}
+.pan h3{font-size:clamp(24px,2.4vw,34px)}.pan>p{color:var(--sub);margin-top:8px}
+.rc2{display:grid;gap:18px;margin-top:24px}
+.rc2 .r_{display:flex;justify-content:space-between;gap:12px;font-weight:700;font-size:15px;margin-bottom:8px}
+.rc2 .tk{height:22px;border-radius:999px;background:#EEF1FF;overflow:hidden}
+.rc2 .tk span{display:block;height:100%;border-radius:999px;width:0;transition:width 1.6s cubic-bezier(.3,.7,.2,1)}
+.rc2 .slow .tk span{background:repeating-linear-gradient(90deg,#B8B8C6 0 10px,#D3D3DE 10px 18px)}.rc2 .fast .tk span{background:var(--blue)}
+.big7{display:flex;align-items:baseline;gap:14px;margin-top:22px;flex-wrap:wrap}.big7 b{font:800 clamp(64px,8vw,120px)/.9 var(--d);letter-spacing:-.05em;color:var(--blue)}.big7 span{font:700 18px/1.3 var(--d);max-width:12em}
+.tgl{display:grid;margin-top:18px}
+.tgl label{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px;font-weight:600;cursor:pointer}
+.tgl input{appearance:none;-webkit-appearance:none;flex:none;width:52px;height:30px;border-radius:999px;background:var(--blue);position:relative;cursor:pointer;margin:0;transition:background .2s}
+.tgl input::after{content:"";position:absolute;top:4px;left:26px;width:22px;height:22px;border-radius:50%;background:#fff;transition:left .2s}
+.tgl input:not(:checked){background:#C9C9D6}.tgl input:not(:checked)::after{left:4px}
+.tgl .no{animation:nope .45s}
+@keyframes nope{20%{transform:translateX(-5px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(3px)}}
+.lockmsg{min-height:1.6em;font-size:14px;font-weight:700;color:var(--blue);margin-top:12px}
+</style>
+<section class="band pk" id="trust"><div class="wrap"><div class="sl"><span><svg class="dot" aria-hidden="true" style="--track:rgba(11,11,18,.2);--mark:var(--ink)"><use href="#ring"/></svg>8 / The trust</span><span>Earn it on both sides.</span></div>
+<div class="two"><h2>Paid in 7 days. Rules locked on.</h2><p class="lede">Attention is a trust business. Creators get paid in 7 days, because brands prepay. Brands get standards that do not bend for any budget, shown as settings that cannot be turned off.</p></div>
+<div class="tr2"><div class="pan rv" id="race"><h3>The Bench pays fast.</h3><p>Days from an approved post to money in the creator's account.</p>
+<div class="rc2"><div class="slow"><div class="r_"><span>Most creators</span><span>30 to 90 days</span></div><div class="tk"><span data-w="100"></span></div></div>
+<div class="fast"><div class="r_"><span>The Bench</span><span>Within 7 days</span></div><div class="tk"><span data-w="7.8"></span></div></div></div>
+<div class="big7"><b>7</b><span>days, from approval to payment, on one rate card.</span></div>
+<p class="fine">Pay terms for most creators: Digiday. Creators on the Bench are 18 or older.</p></div>
+<div class="pan rv"><h3>The rules we keep.</h3><p>Locked on for every brand. Try to turn one off.</p>
+<div class="tgl" id="tgl"></div><p class="lockmsg" id="lockM" aria-live="polite"></p></div></div>
+</div></section>
+
+<style>
+.frs{position:relative;padding-bottom:60px;margin-top:clamp(44px,5vw,80px)}
+.fr{position:relative;background:#14141E;border-radius:22px;padding:12px;box-shadow:14px 14px 0 var(--pink)}
+.fr.dk_{width:min(100%,1120px)}
+.fr .bar_{display:flex;align-items:center;gap:7px;padding:2px 4px 12px}.fr .bar_ i{flex:none;width:11px;height:11px;border-radius:50%;background:#2A2D3A}.fr .bar_ i:first-child{background:var(--pink)}
+.fr .bar_ em{flex:1;margin-left:12px;font:500 12.5px/1.2 var(--t);font-style:normal;color:#A9A9B8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vp{position:relative;overflow:hidden;border-radius:12px;background:var(--paper)}.vp iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:var(--paper)}
+.dk_ .vp{aspect-ratio:1280/800}.ph_ .vp{aspect-ratio:390/780;border-radius:26px}
+.fr.ph_{position:absolute;right:0;bottom:0;width:clamp(200px,24vw,320px);padding:9px;border-radius:36px;box-shadow:10px 10px 0 var(--blue)}
+@media(max-width:760px){.fr.ph_{position:relative;margin:-60px 0 0 auto;width:62vw}.frs{padding-bottom:0}}
+.feats{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(40px,5vw,72px)}
+.feats li{display:inline-flex;align-items:center;gap:10px;background:rgba(250,247,242,.08);border:1px solid rgba(250,247,242,.18);border-radius:999px;padding:9px 16px;font-weight:600;font-size:15px}
+.feats li{white-space:nowrap}@media(max-width:560px){.feats{gap:8px}.feats li{font-size:13.5px;padding:7px 12px}}
+.feats li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--pink)}
+</style>
+<section class="band ik" id="site"><div class="wrap"><div class="sl"><span><svg class="dot" aria-hidden="true" style="--track:rgba(250,247,242,.3);--mark:var(--pink)"><use href="#ring"/></svg>9 / The site</span><span>Let them scroll it.</span></div>
+<div class="two"><h2>Watch the ring fill.</h2><p class="lede">This is the real site, running here. Scroll it and the goal ring in the corner fills, names the chapter you are in, and pings at the end. Every chapter is a different feed pattern, and the brief at the bottom is a chat.</p></div>
+<div class="frs"><div class="fr dk_"><div class="bar_"><i></i><i></i><i></i><em>JOT Social · the live site</em></div><div class="vp" data-w="1280"><iframe data-src="site/index.html" title="A working copy of the JOT Social website on a desktop screen" loading="lazy" width="1280" height="800"></iframe></div></div>
+<div class="fr ph_"><div class="vp" data-w="390"><iframe data-src="site/index.html" title="A working copy of the JOT Social website on a phone" loading="lazy" width="390" height="780"></iframe></div></div></div>
+<ul class="feats rv"><li>A goal ring that fills as you scroll</li><li>Results as lock screen pings</li><li>An outcome receipt</li><li>How it works as stories</li><li>Math as a sentence</li><li>Three speeds, one switch</li><li>An AI answer check</li><li>A live creator card</li><li>Every price on the page</li><li>Standards you cannot turn off</li><li>Answers as a DM thread</li><li>The brief as a chat</li></ul>
+</div></section>
+
+<style>
+.kit{background:var(--paper);padding:0 var(--pad)}
+.kit img{width:100%;max-width:1320px;margin:0 auto;border-radius:30px}
+</style>
+<section class="band pp" id="kit" style="padding-bottom:clamp(40px,5vw,80px)"><div class="wrap"><div class="sl"><span><svg class="dot" aria-hidden="true"><use href="#ring"/></svg>10 / The campaign</span><span>Take it off the screen.</span></div>
+<div class="two"><h2>Make it known.</h2><p class="lede">A launch set for the street and the lock screen: one poster for brands, one for creators, one for the sign off. Every line comes from the site, and the notifications arrive the way the site does, as pings.</p></div></div></section>
+<div class="kit rv"><picture><source media="(max-width:760px)" srcset="img/kit-tall.jpg?v=1"><img src="img/kit.jpg?v=1" width="2400" height="1500" loading="lazy" alt="Three posters and a phone. A blue poster for brands strikes through Posts, Reach and Hope in pink, over the line: You know what social costs. See what it gets you. A pink poster for creators says Paid in 7 days, with two payout bars. A dark poster says Make it known, under a goal ring at 375. The phone shows JOT Social notifications on the lock screen."></picture></div>
+
+<style>
+.got li{display:grid;grid-template-columns:minmax(2em,auto) 1fr;gap:18px;align-items:center;border-top:1px solid var(--line);padding:16px 0;font:800 clamp(40px,4.6vw,66px)/1 var(--d);letter-spacing:-.05em;color:var(--blue)}
+.got li:last-child{border-bottom:1px solid var(--line)}
+.got span{font:700 20px/1.3 var(--d);letter-spacing:-.01em;color:var(--ink)}
+.got small{display:block;font:400 16px/1.45 var(--t);color:var(--sub);letter-spacing:0;margin-top:3px}
+.small{font-size:14.5px;line-height:1.6;color:var(--sub);max-width:64em;margin-top:clamp(44px,5vw,80px)}
+</style>
+<section class="band pp" id="handover"><div class="wrap"><div class="sl"><span><svg class="dot" aria-hidden="true"><use href="#ring"/></svg>11 / The handover</span><span>You keep all of it.</span></div>
+<div class="two" style="align-items:start"><h2>So what does JOT Social own?</h2>
+<ul class="got"><li>1<span>category<small>Outcome based social: social, sold on outcomes.</small></span></li><li>3<span>terms<small>Forecast, Floor and Share, in writing, before the spend.</small></span></li><li>1<span>mark<small>A goal ring that fills, then pings.</small></span></li><li>6<span>parts<small>One Outcomes Engine at three speeds.</small></span></li><li>12<span>feed patterns<small>One site that scrolls like a phone.</small></span></li><li>7<span>days<small>From an approved post to a paid creator.</small></span></li></ul></div>
+<p class="small">JOT Social and its logo belong to JOT Social. Every forecast, result, notification and order count on this page is a sample from the JOT Social site, not a client result. JOT Social forecasts outcomes and never promises guaranteed revenue. Prices are the ones on the live site in December 2026 and can change. The film, the posters and the phone notifications are new concept work for this page. The working copy in section 9 is the real site.</p></div></section>
+
+<style>
+.end{background:var(--pink)}
+.end h2{font-size:clamp(50px,10.5vw,180px);line-height:.9}
+.end .row{display:flex;flex-wrap:wrap;gap:28px 48px;align-items:end;justify-content:space-between;margin-top:clamp(36px,5vw,80px)}
+.end .lede{color:var(--ink)}
+.end .cta{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center}
+footer{background:#0b0b12;color:#fff;padding:28px var(--pad);font:400 14px/1.4 "Inter Tight",sans-serif}
+footer .wrap{max-width:none;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between;color:#A9A9B8}
+footer .mk{color:#fff}
+</style>
+<section class="band end" aria-label="Start a project"><div class="wrap">
+<h2>What's your number?</h2>
+<div class="row"><p class="lede" style="max-width:25em">Every brand has one result it wants more than any other. We design brands that say it out loud, then show the math. Bring us yours.</p>
+<div class="cta"><a class="btn k" href="https://contrarian.apostrophie.org/#brief">Start your brief →</a><a class="lnk" href="https://contrarian.apostrophie.org/work/edgeproof/">See the Edgeproof page</a></div></div></div></section>
+<footer><div class="wrap"><a class="mk" href="https://contrarian.apostrophie.org/" aria-label="Contrarian home"><svg viewBox="0 0 144 28" class="gr" aria-hidden="true" style="height:16px;color:#fff"><use href="#grain"/></svg><span>CONT<b>RA<i>R</i></b>IAN</span></a>
+<span>© 2026 Contrarian Design. An Apostrophie company.</span>
+<a href="mailto:jason@apostrophie.org">jason@apostrophie.org</a></div></footer>
+
+<script>
+document.documentElement.classList.add('js');
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion: reduce)').matches,NS='http://www.w3.org/2000/svg';
+const seen=(el,fn,th=.25)=>{if(!el)return;if(!('IntersectionObserver' in window)){fn();return}const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){fn();o.disconnect()}}),{threshold:th});o.observe(el)};
+const fmt=n=>n>=1e6?(n/1e6).toFixed(n>=1e7?1:2).replace(/\.?0+$/,'')+'M':Math.round(n).toLocaleString('en-US');
+$$('.rv').forEach(el=>seen(el,()=>el.classList.add('in'),.12));
+
+/* ---------- hero: the goal ring ---------- */
+const MAX=420,FLOOR=300,EXP=375,PACE=386,CX=330,CY=300,R=228,SW=62;
+const pt=(a,r)=>[CX+r*Math.cos(a),CY+r*Math.sin(a)];
+const ang=v=>Math.PI/2+v/MAX*Math.PI*2*.86;
+{let g='<circle cx="330" cy="300" r="'+R+'" fill="none" stroke="rgba(250,247,242,.18)" stroke-width="'+SW+'"/>';
+ g+='<path id="gA" fill="none" stroke="#FF9BD2" stroke-width="'+SW+'" stroke-linecap="round"/>';
+ [[FLOOR,'Floor 300'],[EXP,'Expected 375'],[MAX,'Stretch 420']].forEach(([v,l],k)=>{const a=ang(v),p1=pt(a,R-SW/2-6),p2=pt(a,R+SW/2+6),pl=pt(a,R+SW/2+30);
+  g+='<line x1="'+p1[0].toFixed(1)+'" y1="'+p1[1].toFixed(1)+'" x2="'+p2[0].toFixed(1)+'" y2="'+p2[1].toFixed(1)+'" stroke="#FAF7F2" stroke-width="3" stroke-linecap="round" opacity=".9"/>';
+  g+='<text x="'+pl[0].toFixed(1)+'" y="'+(pl[1]+5).toFixed(1)+'" text-anchor="'+(pl[0]<CX?'end':'start')+'" fill="#FAF7F2" font-family="Inter,sans-serif" font-size="17" font-weight="700">'+l+'</text>'});
+ g+='<circle id="gK" r="44" fill="#2747FF"/><circle id="gB" r="30" fill="#FF9BD2"/>';
+ $('#gauge').innerHTML=g}
+function setG(v){const a0=ang(0),a1=ang(Math.max(.01,v)),p0=pt(a0,R),p1=pt(a1,R),large=(a1-a0)>Math.PI?1:0;
+ $('#gA').setAttribute('d','M'+p0[0].toFixed(1)+' '+p0[1].toFixed(1)+' A'+R+' '+R+' 0 '+large+' 1 '+p1[0].toFixed(1)+' '+p1[1].toFixed(1));
+ $('#gA').style.opacity=v>.5?1:0;[$('#gK'),$('#gB')].forEach(c=>{c.setAttribute('cx',p1[0].toFixed(1));c.setAttribute('cy',p1[1].toFixed(1))});
+ $('#gB').style.opacity=v>.5?1:0;$('#gK').style.opacity=v>.5?1:0;$('#gN').textContent=Math.round(v)}
+const NT=$$('#feedn .nt'),ST=[['New customers a month','Goal set. Forecast by Friday.'],['Expected, new customers a month','Forecast ready: floor 300, stretch 420.'],['New customers a month','Creator paid, 6 days after approval.'],['On pace in week 6','Lift +18% vs holdout.']];
+let gv=0,gT=[],raf=0;
+function tween(to,ms){cancelAnimationFrame(raf);const a=gv,t0=performance.now();const st=t=>{const p=Math.min(1,(t-t0)/ms),e=1-Math.pow(1-p,3);gv=a+(to-a)*e;setG(gv);if(p<1)raf=requestAnimationFrame(st)};raf=requestAnimationFrame(st)}
+function step(k){NT[k].classList.add('on');$('#gL').textContent=ST[k][0];$('#gS').textContent=ST[k][1];tween([0,EXP,EXP*.45,PACE][k]||0,[400,1500,900,1400][k])}
+function play(){gT.forEach(clearTimeout);gT=[];NT.forEach(n=>n.classList.remove('on'));gv=0;setG(0);
+ if(calm){NT.forEach(n=>n.classList.add('on'));$('#gL').textContent=ST[3][0];$('#gS').textContent=ST[3][1];gv=PACE;setG(PACE);return}
+ [0,1,2,3].forEach(k=>gT.push(setTimeout(()=>step(k),300+k*1700)))}
+const gm=matchMedia('(max-width:600px)'),gv_=()=>$('#gauge').setAttribute('viewBox',gm.matches?'60 30 540 540':'0 0 790 600');gm.addEventListener('change',gv_);gv_();
+setG(0);
+if(calm)play();else seen($('#goal'),play,.3);
+$('#gPlay').addEventListener('click',play);
+
+/* ---------- 1: strike the words ---------- */
+seen($('#tag'),()=>$('#tag').classList.add('in'),.4);
+
+/* ---------- 3: play the mark ---------- */
+$('#playJ').addEventListener('click',()=>{const b=$('#bigj');b.classList.add('off');void b.offsetWidth;setTimeout(()=>b.classList.remove('off'),60)});
+seen($('#bigj'),()=>{if(calm)return;const b=$('#bigj');b.classList.add('off');void b.offsetWidth;setTimeout(()=>b.classList.remove('off'),250)},.4);
+
+/* ---------- 5: the feed tray ---------- */
+const PAT=[['notif','#2747ff','Lock screen','Results arrive as pings: goal set, forecast ready, creator paid, on pace.'],
+ ['receipt','#ffffff','Receipt','The offer is itemized: forecast, floor, share, total.'],
+ ['story','#0b0b12','Stories','How it works plays as six story cards, from Day 0 to every Monday.'],
+ ['blanks','#faf7f2','Fill in the blanks','The math is a sentence. Change a number and the plan changes.'],
+ ['trend','#0b0b12','Trending','Why now reads as a trending list, every figure with its source.'],
+ ['ai','#faf7f2','AI answer','Search shows the answer a buyer gets, with Ask again.'],
+ ['race','#ff9bd2','Payout race','Creators see 7 days beat 30 to 90.'],
+ ['bench','#ff9bd2','Live card','The creator card fills in as they type.'],
+ ['toggles','#faf7f2','Settings','The standards are switches locked on.'],
+ ['dm','#0b0b12','DM thread','Questions are answered the way JOT answers email.'],
+ ['chat','#2747ff','Chat','The brief is a conversation, not a form.'],
+ ['dock','#faf7f2','Goal ring','A ring fills as you scroll and pings at the end.']];
+$('#tray').innerHTML=PAT.map((p,i)=>'<li><div class="pic" style="background:'+p[1]+'"><img src="img/feed/'+p[0]+'.jpg?v=1" loading="lazy" alt="'+p[2]+' pattern from the JOT Social site"></div><div><small>'+(i+1)+' / 12</small><br><b>'+p[2]+'</b><span>'+p[3]+'</span></div></li>').join('');
+{const t=$('#tray'),it=()=>[...t.children],cur=()=>{const x=t.scrollLeft;let k=0;it().forEach((c,i)=>{if(c.offsetLeft-t.offsetLeft<=x+8)k=i});return k},
+ upd=()=>{const k=cur(),max=t.scrollWidth-t.clientWidth;$('#trC').textContent=(k+1)+' of 12';$('#trP').disabled=t.scrollLeft<4;$('#trN').disabled=t.scrollLeft>max-4},
+ go=d=>{const k=Math.max(0,Math.min(11,cur()+d));t.scrollTo({left:it()[k].offsetLeft-t.offsetLeft,behavior:calm?'auto':'smooth'})};
+ $('#trP').addEventListener('click',()=>go(-1));$('#trN').addEventListener('click',()=>go(1));
+ t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+ t.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});addEventListener('resize',upd);upd()}
+
+/* ---------- 6: attention math (same formula as the site) ---------- */
+const PRE={launch:['Product launch',{goal:10000,aov:45,cvr:3.5,ctr:1.5,vpp:10000,boost:1500}],grow:['Growing brand',{goal:15000,aov:40,cvr:3,ctr:1.2,vpp:15000,boost:1500}],push:['Bigger push',{goal:60000,aov:55,cvr:3.2,ctr:1.4,vpp:25000,boost:6000}]};
+const CPM=12,PER_CREATOR=4,POSTS_PER_IDEA=3,MIN_POSTS=12,TIERS=[['Spark speed','$4,000 a month'],['Surge speed','$8,000 a month'],['Scale speed','from $15,000 a month']];
+let pk='grow',v={...PRE.grow[1]};
+const money=n=>'$'+Math.round(n).toLocaleString('en-US');
+function calc(){const orders=v.goal/v.aov,clicks=orders/(v.cvr/100),views=clicks/(v.ctr/100),paid=v.boost/CPM*1000,organic=Math.max(views-paid,0);
+ const posts=Math.max(Math.ceil(organic/v.vpp),MIN_POSTS),creators=Math.ceil(posts/PER_CREATOR),ideas=Math.max(Math.ceil(posts/POSTS_PER_IDEA),8);
+ const tierN=Math.max(posts<=40?0:posts<=80?1:2,creators<=8?0:creators<=20?1:2);
+ $('#mxT').innerHTML='I want <b>'+money(v.goal)+'</b> a month in sales. My average order is <b>$'+v.aov+'</b>, <b>'+v.cvr+'%</b> of store visitors buy, and <b>'+v.ctr+'%</b> of viewers tap through. A post gets about <b>'+fmt(v.vpp)+'</b> views, and I can boost with <b>'+money(v.boost)+'</b> a month.';
+ $('#mxO').textContent=money(v.goal);$('#mxG').value=v.goal;
+ $('#oV').textContent=fmt(views);$('#oC').textContent=fmt(clicks);$('#oO').textContent=fmt(orders);$('#oP').textContent=fmt(posts);$('#oR').textContent=fmt(creators);$('#oI').textContent=fmt(ideas);
+ const lg=n=>n>1?Math.log10(n):0,top=lg(views)||1;[['#bV',views],['#bC',clicks],['#bO',orders]].forEach(([id,n])=>$(id).style.width=Math.max(lg(n)/top*100,34)+'%');
+ $('#oS').textContent=TIERS[tierN][0]+', '+TIERS[tierN][1];$('#spA').style.strokeDashoffset=[66,32,0][tierN]}
+$('#mxS').innerHTML=Object.keys(PRE).map(k=>'<button type="button" data-k="'+k+'" aria-pressed="'+(k===pk)+'">'+PRE[k][0]+'</button>').join('');
+$('#mxS').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pk=b.dataset.k;v={...PRE[pk][1]};$$('#mxS button').forEach(x=>x.setAttribute('aria-pressed',x===b));calc()});
+$('#mxG').addEventListener('input',e=>{v.goal=+e.target.value;calc()});calc();
+
+/* ---------- 7: the engine ---------- */
+const PARTS=[['B','The Bench','Vetted creators, matched by agents, paid in 7 days.',0],['St','The Studio','20 or more distinct ideas a month, cut into many posts.',0],['S','Search','Captions, answer videos, Reddit, YouTube and AI answers.',0],['Sh','Shop','TikTok Shop, affiliates, shopping links and live selling.',1],['Bo','Boost','Paid boosts only on posts that already work.',1],['P','Proof','A Monday scoreboard and a holdout test every month.',0]];
+const SPD=[['Spark speed','$4,000','a month',[['2','platforms'],['Up to 8','creators a month'],['30 to 40','posts a month']]],['Surge speed','$8,000','a month',[['Up to 4','platforms'],['Up to 20','creators a month'],['60 to 80','posts a month']]],['Scale speed','$15,000+','a month',[['Every','platform that fits'],['40+','creators a month'],['Weekly','tests']]]];
+let sp=1;
+function wheel(){const on=i=>PARTS[i][3]===0||sp>0;let g='';const c=300,r1=150,r2=262,gap=.035;
+ PARTS.forEach((p,i)=>{const a0=-Math.PI/2+i*Math.PI/3+gap,a1=-Math.PI/2+(i+1)*Math.PI/3-gap,P=(r,a)=>(c+r*Math.cos(a)).toFixed(1)+','+(c+r*Math.sin(a)).toFixed(1);
+  g+='<path class="sg" d="M'+P(r1,a0)+' L'+P(r2,a0)+' A'+r2+','+r2+' 0 0 1 '+P(r2,a1)+' L'+P(r1,a1)+' A'+r1+','+r1+' 0 0 0 '+P(r1,a0)+' Z" fill="'+(on(i)?(i%2?'#FF9BD2':'#FAF7F2'):'rgba(250,247,242,.12)')+'"/>';
+  const am=(a0+a1)/2,tx=c+(r1+r2)/2*Math.cos(am),ty=c+(r1+r2)/2*Math.sin(am);
+  g+='<text x="'+tx.toFixed(1)+'" y="'+(ty+6).toFixed(1)+'" text-anchor="middle" font-family="Unbounded,sans-serif" font-weight="700" font-size="19" fill="'+(on(i)?'#0B0B12':'rgba(250,247,242,.5)')+'">'+p[1].replace('The ','')+'</text>'});
+ $('#wheel').innerHTML=g;const s=SPD[sp];$('#wS').textContent=s[0];$('#wP').textContent=s[1];$('#wN').textContent=s[2];
+ $('#spec').innerHTML=s[3].map(x=>'<div><b>'+x[0]+'</b><small>'+x[1]+'</small></div>').join('');
+ $('#parts').innerHTML=PARTS.map((p,i)=>'<li class="'+(on(i)?'':'off')+'"><i>'+(i+1)+'</i><div><b>'+p[1]+(on(i)?'':' · at Surge and Scale')+'</b><span>'+p[2]+'</span></div></li>').join('')}
+$('#spS').innerHTML=SPD.map((s,i)=>'<button type="button" data-i="'+i+'" aria-pressed="'+(i===sp)+'">'+s[0].replace(' speed','')+'</button>').join('');
+$('#spS').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sp=+b.dataset.i;$$('#spS button').forEach(x=>x.setAttribute('aria-pressed',x===b));wheel()});wheel();
+
+/* ---------- 8: payout race and locked rules ---------- */
+seen($('#race'),()=>$$('#race .tk span').forEach(s=>s.style.width=s.dataset.w+'%'),.3);
+const RULES=['Every paid post is disclosed.','No bots, no bought followers, no fake reviews.','No rage bait, no shaming, no fear selling.','Creators are 18 or older and paid in 7 days.','Every price is on this page.','We forecast outcomes. We never promise guaranteed revenue.','Every number on your scoreboard shows its source.'];
+$('#tgl').innerHTML=RULES.map((r,i)=>'<label for="tg'+i+'"><span>'+r+'</span><input type="checkbox" role="switch" id="tg'+i+'" checked></label>').join('');
+$('#tgl').addEventListener('change',e=>{const c=e.target;if(c.type!=='checkbox')return;c.classList.remove('no');void c.offsetWidth;c.classList.add('no');setTimeout(()=>{c.checked=true},280);$('#lockM').textContent='Locked on for every brand and every budget.'});
+
+/* ---------- 9: live site frames ---------- */
+const fit=()=>$$('.vp[data-w]').forEach(vp=>{const f=vp.querySelector('iframe'),w=+vp.dataset.w,s=vp.clientWidth/w;f.style.width=w+'px';f.style.height=(vp.clientHeight/s)+'px';f.style.transform='scale('+s+')'});
+addEventListener('resize',fit);fit();
+$$('.vp iframe').forEach(f=>seen(f.parentNode,()=>{f.src=f.dataset.src;fit()},0.01));
+
+/* ---------- film ---------- */
+{const vd=$('#reel'),b=$('#reelb');let loaded=false,user=false;const load=()=>{if(!loaded){vd.src=vd.dataset.src;loaded=true}};
+ const ico=p=>{b.innerHTML=p?'<svg viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M2 1h4v16H2zM10 1h4v16h-4z"/></svg>':'<svg viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M3 1l13 8-13 8z"/></svg>';b.setAttribute('aria-label',p?'Pause the film':'Play the film')};
+ b.addEventListener('click',()=>{user=true;load();if(vd.paused){vd.play().catch(()=>{});ico(1)}else{vd.pause();ico(0)}});
+ if(!calm&&'IntersectionObserver' in window)new IntersectionObserver(es=>es.forEach(e=>{if(user)return;if(e.isIntersecting){load();vd.play().then(()=>ico(1)).catch(()=>{})}else{vd.pause();ico(0)}}),{threshold:.35}).observe(vd)}
+}
+</script>
+</body>
+</html>
