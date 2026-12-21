@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Privie. Private AI agents for retail.</title>
+<meta name="description" content="Privie gives every sales associate an AI agent that reads the moment before a sale, plugged into your store's own brain. Your team serves every shopper like a regular, and nobody's name or face is ever kept.">
+<meta name="theme-color" content="#04111A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1000 1000%22%3E%3Ctitle%3EPrivie%3C/title%3E%3Crect width=%221000%22 height=%221000%22 rx=%22220%22 fill=%22%230B2433%22/%3E%3Cg transform=%22translate%28290.3 760.0%29 scale%280.6992%29%22%3E%3Cpath fill=%22%23EAF0F2%22 d=%22M579 -500Q594 -500 594 -485V-455Q594 -440 579 -440H564Q548 -440 535.5 -428.0Q523 -416 506 -378L337 -11Q332 0 322 0H265Q254 0 249 -11L81 -377Q64 -415 53.5 -427.5Q43 -440 23 -440H21Q6 -440 6 -455V-485Q6 -500 21 -500H252Q267 -500 267 -485V-455Q267 -440 252 -440H250Q231 -440 223.5 -432.5Q216 -425 216 -411Q216 -398 221.5 -382.0Q227 -366 237 -345L329 -150L413 -345Q423 -368 430.0 -387.0Q437 -406 437 -419Q437 -440 415 -440H395Q380 -440 380 -455V-485Q380 -500 395 -500Z%22/%3E%3Crect x=%2223.6%22 y=%22-743.8%22 width=%22552.7%22 height=%22157.5%22 rx=%2278.8%22 fill=%22%231FB5A6%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--abyss:#04111A;--night:#0B2433;--deep:#071A26;--teal:#1FB5A6;--signal:#7CF7EC;--tealD:#0B7A70;--mist:#EAF0F2;--slate:#9FB3BD;--ember:#F2874A;--line:rgba(124,247,236,.16);
+--f:"Geist",ui-sans-serif,system-ui,sans-serif;--s:"Instrument Serif",Georgia,serif;--m:"Geist Mono",ui-monospace,monospace;--pad:max(5vw,20px);--hd:68px;
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .6 0 0 0 0 .9 0 0 0 0 .9 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hd);background:var(--abyss)}
+body{margin:0;background:var(--abyss) var(--grain);color:var(--mist);font:400 17px/1.6 var(--f);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg,canvas{display:block;max-width:100%}p,h1,h2,h3,h4{margin:0}ul,ol{margin:0;padding:0;list-style:none}a{color:inherit}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+.pv{fill:currentColor}
+.w{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.mono{font:500 12px/1.3 var(--m);letter-spacing:.12em;text-transform:uppercase}
+.ser{font-family:var(--s);font-style:italic;font-weight:400;letter-spacing:-.005em}
+.glass{background:linear-gradient(180deg,rgba(20,64,76,.42),rgba(8,30,40,.38));-webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3);border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(124,247,236,.12),0 30px 60px rgba(0,0,0,.35)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:10px;border:0;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.t{background:var(--teal);color:var(--abyss);box-shadow:0 0 0 1px rgba(124,247,236,.5),0 10px 30px rgba(31,181,166,.35)}.btn.t:hover{background:var(--signal);transform:translateY(-2px)}
+.btn.g{background:rgba(124,247,236,.06);box-shadow:inset 0 0 0 1px rgba(124,247,236,.35)}.btn.g:hover{background:rgba(124,247,236,.12);transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+.who{position:relative;display:inline-block;color:var(--abyss);padding:0 .14em 0 .08em;z-index:0}
+.who::before{content:"";position:absolute;left:0;right:0;top:.17em;bottom:.03em;z-index:-1;border-radius:.05em;background:var(--teal);box-shadow:0 0 30px rgba(31,181,166,.55)}
+
+header{position:fixed;left:0;right:0;top:0;z-index:30;height:var(--hd);background:rgba(4,17,26,.55);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid rgba(124,247,236,.1)}
+header .w{display:flex;align-items:center;gap:28px;height:100%}
+.logo{display:block;color:var(--mist);--bar:var(--teal)}.logo svg{height:31px;width:auto;aspect-ratio:2930/944}
+header nav{display:flex;gap:4px;margin-left:auto;font-size:15px;font-weight:500}header nav a{text-decoration:none;padding:8px 12px;border-radius:8px;color:#B9CAD2;transition:color .2s,background .2s}header nav a:hover{color:#fff;background:rgba(124,247,236,.07)}
+header .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media(max-width:900px){header nav{display:none}header .btn{margin-left:auto}}@media(max-width:400px){header .btn{font-size:14px;padding:0 12px}.logo svg{height:26px}}
+
+/* hero */
+.hero{position:relative;min-height:min(100svh,940px);padding-top:var(--hd);overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(50% 60% at 70% 52%,rgba(31,181,166,.2),transparent 70%),radial-gradient(40% 50% at 8% 0%,rgba(17,52,74,.9),transparent 70%)}
+#store{position:absolute;inset:0;z-index:-1;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(4,17,26,.94) 0%,rgba(4,17,26,.8) 36%,rgba(4,17,26,0) 58%),linear-gradient(0deg,rgba(4,17,26,.9),rgba(4,17,26,0) 22%)}
+.hero .w{position:relative;display:grid;grid-template-columns:minmax(0,520px);align-content:center;min-height:calc(min(100svh,940px) - var(--hd));padding-top:40px;padding-bottom:40px;pointer-events:none}
+.hero .w>*{pointer-events:auto}
+.eb{display:inline-flex;align-items:center;gap:12px;color:var(--signal)}.eb i{width:26px;height:5px;border-radius:1px;background:var(--teal);box-shadow:0 0 12px var(--teal)}
+.hero h1{margin-top:22px;font:600 clamp(44px,5.4vw,78px)/1.0 var(--f);letter-spacing:-.045em;text-wrap:balance;text-shadow:0 4px 40px rgba(4,17,26,.8)}
+.hero h1 .ser{font-size:1.1em;letter-spacing:-.01em;color:var(--signal)}.hero h1 .who{color:var(--abyss)}
+.sol{margin-top:22px;font-size:clamp(18px,1.4vw,20px);line-height:1.55;color:#CBD8DE;max-width:31em;text-shadow:0 2px 20px rgba(4,17,26,.9)}.sol b{color:#fff;font-weight:600}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hud{display:grid;grid-template-columns:repeat(3,auto);gap:8px 26px;margin-top:34px;padding:16px 18px;border-radius:14px;width:max-content;max-width:100%}
+.hud div{display:flex;flex-direction:column;gap:4px}.hud b{font:600 26px/1 var(--f);letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:#fff}.hud b.z{color:var(--signal)}.hud span{font:500 10.5px/1.2 var(--m);letter-spacing:.12em;text-transform:uppercase;color:var(--slate)}
+.gatesw{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:14.5px;color:#B9CAD2}
+.sw{position:relative;width:46px;height:26px;border-radius:8px;border:0;background:var(--teal);cursor:pointer;box-shadow:0 0 14px rgba(31,181,166,.6);transition:background .3s,box-shadow .3s;flex:none}.sw::after{content:"";position:absolute;top:4px;left:24px;width:18px;height:18px;border-radius:5px;background:#fff;transition:left .3s}
+.sw[aria-checked=false]{background:#5A3A28;box-shadow:0 0 14px rgba(242,135,74,.5)}.sw[aria-checked=false]::after{left:4px}
+.acard{position:absolute;z-index:5;width:280px;border-radius:14px;padding:14px 16px;pointer-events:auto;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s}
+.acard.on{opacity:1;transform:none}
+.acard .tp{display:flex;justify-content:space-between;align-items:center;gap:8px}.acard h3{font:600 17px/1.2 var(--f)}.st{display:inline-flex;align-items:center;gap:6px;font:500 10.5px var(--m);letter-spacing:.12em;color:var(--signal);text-transform:uppercase}.st i{width:7px;height:7px;border-radius:50%;background:var(--signal);box-shadow:0 0 8px var(--signal);animation:pl 1.4s infinite}
+@keyframes pl{50%{opacity:.35}}
+.acard p{margin-top:10px;font:500 10.5px/1 var(--m);letter-spacing:.12em;color:var(--slate);text-transform:uppercase}.acard .ob{margin-top:5px;font:400 14.5px/1.4 var(--f);letter-spacing:0;text-transform:none;color:#fff}
+.bar{height:5px;border-radius:3px;background:rgba(124,247,236,.12);margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--signal));border-radius:3px}
+.acard dl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:13px;line-height:1.35}.acard dt{font:500 10px var(--m);letter-spacing:.12em;text-transform:uppercase;color:var(--signal);margin-bottom:3px}.acard dt.n{color:var(--ember)}.acard dd{margin:0}
+.hint{position:absolute;right:var(--pad);bottom:22px;font:500 11px var(--m);letter-spacing:.12em;text-transform:uppercase;color:rgba(234,240,242,.5);pointer-events:none}
+@media(max-width:900px){.hero::after{display:none}.hero{min-height:0}.hero .w{min-height:0;padding-top:36px;padding-bottom:0}#store{position:relative;inset:auto;height:480px;margin-top:8px}.hud{grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:8px 14px}.hud b{font-size:22px}.hint{bottom:auto;top:458px}.acard{left:12px!important;right:12px;width:auto}}
+
+/* sections */
+.sec{padding:clamp(80px,10vw,150px) 0;position:relative;isolation:isolate}
+.sec::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(40% 50% at 85% 20%,rgba(31,181,166,.09),transparent 70%)}.sec:nth-of-type(even)::before{background:radial-gradient(40% 50% at 10% 70%,rgba(31,181,166,.08),transparent 70%)}
+.kick{display:flex;align-items:center;gap:12px;color:var(--signal);margin-bottom:22px}.kick i{width:22px;height:4px;border-radius:1px;background:var(--teal);box-shadow:0 0 10px var(--teal)}
+h2{font:600 clamp(36px,4.4vw,62px)/1.04 var(--f);letter-spacing:-.04em;text-wrap:balance}
+h2 .ser{font-size:1.08em;color:var(--signal)}
+.lead{font-size:clamp(18px,1.35vw,20px);line-height:1.6;color:#B9CAD2;max-width:34em}
+.hd2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px 64px;align-items:end}
+@media(max-width:860px){.hd2{grid-template-columns:1fr}}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(40px,5vw,64px)}
+.three>div{border-radius:18px;padding:26px 24px}
+.three b{display:block;font:600 clamp(56px,6vw,88px)/.9 var(--f);letter-spacing:-.05em;color:#fff;text-shadow:0 0 30px rgba(124,247,236,.35)}.three b.z{color:var(--signal)}
+.three h3{margin-top:14px;font:600 20px/1.2 var(--f);letter-spacing:-.02em}.three p{margin-top:8px;font-size:15.5px;color:#B9CAD2;line-height:1.55}
+@media(max-width:860px){.three{grid-template-columns:1fr}}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(48px,6vw,80px)}
+.step{border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.step .n{font:500 12px/1 var(--m);letter-spacing:.12em;color:var(--signal)}
+.step h3{font:600 26px/1.1 var(--f);letter-spacing:-.025em;margin-top:6px}
+.step p{font-size:15.5px;color:#B9CAD2;line-height:1.55}
+.bub{margin-top:auto;background:rgba(4,17,26,.7);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14.5px;line-height:1.7;color:#DDE7EB;min-height:122px}
+.bub .x{display:inline-block;height:1em;vertical-align:-.12em;border-radius:3px;background:var(--teal);box-shadow:0 0 10px rgba(31,181,166,.5)}
+.bub .k{color:var(--signal);font-weight:600}
+.bub .rt{display:flex;align-items:center;gap:8px;font:500 11px var(--m);letter-spacing:.1em;text-transform:uppercase;color:var(--signal);margin-bottom:8px}.bub .rt i{width:7px;height:7px;border-radius:50%;background:var(--signal);box-shadow:0 0 8px var(--signal)}
+.bub ol{display:grid;gap:5px}.bub ol li{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;padding:5px 8px;border-radius:6px;background:rgba(124,247,236,.06)}.bub ol li span{color:var(--signal);font:13px var(--m)}
+@media(max-width:900px){.how{grid-template-columns:1fr}}
+.agents{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:clamp(48px,6vw,80px)}
+.ag{border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,border-color .25s}
+.ag:hover{transform:translateY(-4px);border-color:rgba(124,247,236,.45)}
+.ag .tp{display:flex;justify-content:space-between;align-items:center}.ag .ic{width:38px;height:38px;border-radius:10px;background:rgba(124,247,236,.08);border:1px solid var(--line);display:grid;place-items:center;color:var(--signal)}.ag .ic svg{width:20px;height:20px}
+.ag h3{font:600 17px/1.2 var(--f);letter-spacing:-.015em}
+.ag .lb{font:500 10px/1 var(--m);letter-spacing:.12em;text-transform:uppercase;color:var(--slate)}
+.ag .ob{font-size:14px;line-height:1.4;color:#fff;min-height:2.8em;transition:opacity .4s}
+.ag dl{display:grid;gap:6px;margin:auto 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:13px;line-height:1.35}.ag dt{font:500 10px var(--m);letter-spacing:.12em;text-transform:uppercase;color:var(--signal);margin-bottom:2px}.ag dt.n{color:var(--ember)}.ag dd{margin:0 0 4px;color:#DDE7EB}
+.ag dd.k{position:relative;justify-self:start;color:#8DA2AD}.ag dd.k::after{content:"";position:absolute;left:-2px;right:-2px;top:55%;height:2px;margin-top:-1px;border-radius:1px;background:var(--teal);box-shadow:0 0 6px var(--teal)}
+@media(max-width:1100px){.agents{grid-template-columns:repeat(3,minmax(0,1fr))}.ag:first-child,.ag:last-child{grid-column:span 2}}@media(max-width:640px){.agents{grid-template-columns:1fr 1fr}.ag:first-child,.ag:last-child{grid-column:1/-1}}@media(max-width:400px){.agents{grid-template-columns:1fr}}
+.nv{margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
+.nv li{display:grid;grid-template-columns:90px 1fr;gap:20px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line)}
+.nv b{font:500 13px/1 var(--m);color:var(--signal);letter-spacing:.1em}
+.nv span{font:500 clamp(24px,3vw,42px)/1.15 var(--f);letter-spacing:-.03em;color:#fff}.nv span em{font-family:var(--s);font-weight:400;color:var(--signal)}
+@media(max-width:560px){.nv li{grid-template-columns:1fr;gap:8px;padding:20px 0}}
+.rt_{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(48px,6vw,80px)}
+.rt_ article{border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.rt_ .ic{width:52px;height:52px;border-radius:12px;background:rgba(124,247,236,.08);border:1px solid var(--line);display:grid;place-items:center;color:var(--signal)}.rt_ .ic svg{width:26px;height:26px}
+.rt_ h3{font:600 24px/1.15 var(--f);letter-spacing:-.025em;margin-top:6px}.rt_ p{color:#B9CAD2;font-size:15.5px}
+.rt_ .s{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:14.5px}.rt_ .s b{display:block;font:500 10.5px/1 var(--m);letter-spacing:.12em;text-transform:uppercase;color:var(--signal);margin-bottom:6px}
+@media(max-width:900px){.rt_{grid-template-columns:1fr}}
+.cl{position:relative;overflow:hidden;isolation:isolate;background:var(--teal);color:var(--abyss)}
+.cl::after{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(4,17,26,.16) 1px,transparent 1.4px);background-size:22px 22px}
+.cl .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px 64px;align-items:end;padding-top:clamp(72px,9vw,130px);padding-bottom:clamp(72px,9vw,130px)}
+.cl h2{font-size:clamp(40px,5vw,74px)}.cl h2 .ser{color:var(--abyss)}
+.cl p{margin-top:18px;font-size:18px;max-width:30em;color:#0B3A40}
+form.ea{display:flex;flex-direction:column;gap:10px}form.ea label{font:500 12px/1 var(--m);letter-spacing:.12em;text-transform:uppercase}
+form.ea .rw{display:flex;gap:8px;background:#fff;border-radius:12px;padding:6px}form.ea input{flex:1;min-width:0;border:0;background:none;padding:0 12px;font-size:16px;outline:none;color:var(--abyss)}
+form.ea .btn{background:var(--abyss);color:#fff;min-height:46px}form.ea .ok{font-size:14.5px;min-height:1.5em;color:#0B3A40}
+@media(max-width:860px){.cl .w{grid-template-columns:1fr}}@media(max-width:420px){form.ea .rw{flex-direction:column}form.ea input{min-height:46px}}
+.stat{display:flex;align-items:center;gap:14px;margin:4px 0 2px;max-width:34em}.stat b{flex:none;font:600 clamp(40px,4.4vw,58px)/1 var(--f);letter-spacing:-.04em;color:var(--signal);text-shadow:0 0 24px rgba(124,247,236,.35)}.stat span{font-size:15.5px;line-height:1.45;color:#C9D6DC}.stat small{display:block;margin-top:3px;font:500 11px/1.3 var(--m);letter-spacing:.1em;text-transform:uppercase;color:#8DA2AD}
+.bbox{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:12px;padding:clamp(20px,2.6vw,32px);border-radius:18px}.bbox h3{margin:0 0 14px;font:500 12px/1.3 var(--m);letter-spacing:.14em;text-transform:uppercase;color:var(--signal)}
+.bk{display:flex;flex-wrap:wrap;gap:8px}.bk li{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:rgba(124,247,236,.07);border:1px solid rgba(124,247,236,.22);font-size:14px;line-height:1.3;color:#E3ECEF}.bk li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--signal)}
+.bk.no li{background:rgba(242,135,74,.06);border-color:rgba(242,135,74,.28);color:#C9D6DC;text-decoration:line-through;text-decoration-color:rgba(242,135,74,.8)}.bk.no li::before{background:#F2874A}
+@media(max-width:760px){.bbox{grid-template-columns:1fr}}
+footer{background:#020A10;color:#8DA2AD;font-size:14.5px}footer .w{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;padding-top:40px;padding-bottom:40px}footer .logo svg{height:26px}footer .tl{font-family:var(--s);font-style:italic;font-size:22px;color:var(--mist)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="pvw" viewBox="10 -743.8 2930 943.8"><g><path d="M227 -422Q233 -436 249.0 -457.5Q265 -479 297.0 -496.0Q329 -513 380 -513Q414 -513 452.0 -499.0Q490 -485 524.0 -454.0Q558 -423 579.5 -373.0Q601 -323 601 -250Q601 -158 568.0 -99.5Q535 -41 482.0 -14.0Q429 13 368 13Q292 13 238 -35V45Q238 85 256.0 112.5Q274 140 311 140Q326 140 326 155V185Q326 200 311 200H25Q10 200 10 185V155Q10 140 26 140Q63 140 80.5 112.5Q98 85 98 45V-299Q98 -326 95.0 -351.0Q92 -376 79.5 -393.5Q67 -411 39 -414Q32 -415 30.0 -418.5Q28 -422 28 -427V-461Q28 -474 42 -474Q92 -474 124.0 -478.5Q156 -483 179.5 -492.0Q203 -501 226 -512Q229 -514 231.5 -514.0Q234 -514 235 -514H236Q238 -514 238 -511Q238 -510 237.5 -506.0Q237 -502 235.0 -483.5Q233 -465 227 -422ZM238 -178Q242 -147 255.5 -118.0Q269 -89 293.0 -71.0Q317 -53 350 -53Q398 -53 425.0 -77.0Q452 -101 462.5 -139.0Q473 -177 473 -218Q473 -314 434.5 -370.0Q396 -426 334 -426Q294 -426 269.5 -403.5Q245 -381 238 -360Z"/><path d="M858 -395Q885 -453 933.0 -483.0Q981 -513 1034 -513Q1081 -513 1114.0 -487.0Q1147 -461 1147 -410Q1147 -388 1143.0 -371.0Q1139 -354 1121 -346L1027 -308Q1021 -306 1018 -306Q1009 -306 1009 -315Q1009 -318 1011 -324Q1017 -338 1018.5 -351.0Q1020 -364 1020 -374Q1020 -401 1006.5 -413.5Q993 -426 973 -426Q950 -426 930.0 -412.0Q910 -398 895.0 -378.0Q880 -358 873 -339V-155Q873 -115 891.0 -87.5Q909 -60 946 -60H948Q963 -60 963 -45V-15Q963 0 948 0H657Q642 0 642 -15V-45Q642 -60 657 -60H659Q696 -60 714.0 -87.5Q732 -115 732 -155V-281Q732 -308 728.5 -333.0Q725 -358 713.0 -375.5Q701 -393 673 -396Q661 -397 661 -409V-443Q661 -453 676 -456Q747 -467 800.5 -491.0Q854 -515 873 -529Q876 -531 878 -531H880Q882 -531 882 -529Q882 -528 879.5 -514.0Q877 -500 873.5 -478.5Q870 -457 865.5 -434.5Q861 -412 858 -395Z"/><path d="M1470 -60Q1485 -60 1485 -45V-15Q1485 0 1468 0H1185Q1168 0 1168 -15V-45Q1168 -60 1183 -60H1185Q1222 -60 1239.5 -87.5Q1257 -115 1257 -155V-261Q1257 -284 1253.5 -307.0Q1250 -330 1238.0 -347.0Q1226 -364 1198 -367Q1186 -368 1186 -380V-414Q1186 -420 1190.0 -422.5Q1194 -425 1201 -427Q1280 -453 1322.5 -480.5Q1365 -508 1385 -529Q1387 -531 1389 -531H1392Q1394 -531 1394 -529V-156Q1394 -116 1412.0 -88.0Q1430 -60 1467 -60Z"/><path d="M2075 -500Q2090 -500 2090 -485V-455Q2090 -440 2075 -440H2060Q2044 -440 2031.5 -428.0Q2019 -416 2002 -378L1833 -11Q1828 0 1818 0H1761Q1750 0 1745 -11L1577 -377Q1560 -415 1549.5 -427.5Q1539 -440 1519 -440H1517Q1502 -440 1502 -455V-485Q1502 -500 1517 -500H1748Q1763 -500 1763 -485V-455Q1763 -440 1748 -440H1746Q1727 -440 1719.5 -432.5Q1712 -425 1712 -411Q1712 -398 1717.5 -382.0Q1723 -366 1733 -345L1825 -150L1909 -345Q1919 -368 1926.0 -387.0Q1933 -406 1933 -419Q1933 -440 1911 -440H1891Q1876 -440 1876 -455V-485Q1876 -500 1891 -500Z"/><path d="M2409 -60Q2424 -60 2424 -45V-15Q2424 0 2407 0H2124Q2107 0 2107 -15V-45Q2107 -60 2122 -60H2124Q2161 -60 2178.5 -87.5Q2196 -115 2196 -155V-261Q2196 -284 2192.5 -307.0Q2189 -330 2177.0 -347.0Q2165 -364 2137 -367Q2125 -368 2125 -380V-414Q2125 -420 2129.0 -422.5Q2133 -425 2140 -427Q2219 -453 2261.5 -480.5Q2304 -508 2324 -529Q2326 -531 2328 -531H2331Q2333 -531 2333 -529V-156Q2333 -116 2351.0 -88.0Q2369 -60 2406 -60Z"/><path d="M2610 -179Q2627 -137 2664.5 -104.0Q2702 -71 2760 -71Q2792 -71 2827.0 -89.0Q2862 -107 2888 -145Q2891 -150 2896 -150Q2901 -150 2906.5 -147.0Q2912 -144 2936 -130Q2940 -127 2940 -122Q2940 -115 2934 -105Q2906 -53 2858.0 -20.0Q2810 13 2733 13Q2650 13 2590.0 -24.0Q2530 -61 2497.5 -122.0Q2465 -183 2465 -255Q2465 -324 2485.5 -373.5Q2506 -423 2540.0 -453.5Q2574 -484 2616.5 -498.5Q2659 -513 2703 -513Q2753 -513 2791.0 -493.5Q2829 -474 2855.5 -444.0Q2882 -414 2895.5 -380.5Q2909 -347 2909 -318Q2909 -310 2900 -306ZM2759 -322Q2759 -370 2736.0 -401.0Q2713 -432 2678 -432Q2637 -432 2613.0 -399.5Q2589 -367 2589 -318Q2589 -303 2590.5 -281.0Q2592 -259 2598 -241Z"/></g><g style="fill:var(--bar,#1FB5A6)"><rect x="1252.0" y="-743.8" width="1090.0" height="157.5" rx="78.8"/></g></symbol>
+<symbol id="pvv" viewBox="6.0 -743.8 588.0 743.8"><g><path d="M579 -500Q594 -500 594 -485V-455Q594 -440 579 -440H564Q548 -440 535.5 -428.0Q523 -416 506 -378L337 -11Q332 0 322 0H265Q254 0 249 -11L81 -377Q64 -415 53.5 -427.5Q43 -440 23 -440H21Q6 -440 6 -455V-485Q6 -500 21 -500H252Q267 -500 267 -485V-455Q267 -440 252 -440H250Q231 -440 223.5 -432.5Q216 -425 216 -411Q216 -398 221.5 -382.0Q227 -366 237 -345L329 -150L413 -345Q423 -368 430.0 -387.0Q437 -406 437 -419Q437 -440 415 -440H395Q380 -440 380 -455V-485Q380 -500 395 -500Z"/></g><g style="fill:var(--bar,#1FB5A6)"><rect x="23.6" y="-743.8" width="552.7" height="157.5" rx="78.8"/></g></symbol>
+<symbol id="ar" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-shop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"/><path d="M9 8a3 3 0 0 1 6 0"/></symbol><symbol id="i-loyal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.3l-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z"/></symbol><symbol id="i-stock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></symbol><symbol id="i-fraud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol><symbol id="i-price" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="7.5" r="1.2"/></symbol><symbol id="i-help" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></symbol><symbol id="i-supply" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h11v9H2zM13 10h4l4 3v3h-8z"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></symbol><symbol id="i-ads" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4l12 5V5z"/><path d="M18 9a4 4 0 0 1 0 6M6 14l1 6h3l-1-5"/></symbol><symbol id="i-look" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-sense" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16"/><path d="M8 15l3-4 3 2 5-6"/></symbol><symbol id="i-floor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="6" r="2.2"/><path d="M5 20v-6a4 4 0 0 1 8 0v6"/><circle cx="17.5" cy="7" r="1.6"/><path d="M15 12h5"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l-1.5 9h-13z"/><path d="M8 20h.01M16 20h.01M9 11l2 2 4-4"/></symbol><symbol id="i-reg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></symbol><symbol id="i-aisle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V5M20 20V5M9 20v-4M15 20v-8M12 20V9"/></symbol><symbol id="i-door" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4h14v17"/><path d="M3 21h18M9 21v-9h6v9"/><path d="M4 4h16"/></symbol><symbol id="i-dock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h11v9H2zM13 10h4l4 3v3h-8z"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></symbol><symbol id="i-sign" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="11" rx="1.5"/><path d="M12 14v7M8 21h8M8 8h8M8 11h5"/></symbol><symbol id="i-fit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18H6z"/><path d="M9 3v18M14 12h1"/></symbol><symbol id="i-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.6"/><circle cx="5" cy="5" r="1.8"/><circle cx="19" cy="5" r="1.8"/><circle cx="5" cy="19" r="1.8"/><circle cx="19" cy="19" r="1.8"/><path d="M6.4 6.4l3.7 3.7M17.6 6.4l-3.7 3.7M6.4 17.6l3.7-3.7M17.6 17.6l-3.7-3.7"/></symbol>
+</defs></svg>
+
+<header><div class="w">
+<a class="logo" href="#top" aria-label="Privie home"><svg class="pv" viewBox="0 0 2930 943.8" role="img" aria-label="Privie"><use href="#pvw"/></svg></a>
+<nav aria-label="Main"><a href="#how">How it works</a><a href="#agents">The agents</a><a href="#never">Privacy</a><a href="#retail">For retailers</a></nav>
+<a class="btn t" href="#access">Get early access</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+<canvas id="store" role="img" aria-label="A living store seen from above. Shoppers walk in through a gate topped by a teal bar, which covers each name tag as they pass. Associates in teal work the floor, each with a small glowing agent at the shoulder, all wired to the store brain in the middle. The agents pass notes to the associates: in a rush, just looking, lingered on option 2, loves the fit."></canvas>
+<div class="w">
+<p class="eb mono"><i></i>Private AI agents for retail</p>
+<h1>AI that knows the <span class="ser">want</span>, not the <span class="ser who">who</span>.</h1>
+<p class="stat"><b>82%</b><span>of US retail sales still happen offline, where you can't see the moments before a sale.<small>US Census Bureau, Q3 2026</small></span></p>
+<p class="sol"><b>Privie gives every associate an AI agent that reads the moment, not the person.</b> Who wants help and who wants space, which of three shoes someone held the longest. Every agent plugs into your store's own brain. Shoppers are told at the door, and nobody's name or face is ever kept.</p>
+<div class="cta"><a class="btn t" href="#access">Get early access <svg aria-hidden="true"><use href="#ar"/></svg></a><a class="btn g" href="#agents">Meet the agents</a></div>
+<div class="hud glass"><div><b id="h1n">0</b><span>Walked in</span></div><div><b id="h2n">0%</b><span>True conversion</span></div><div><b class="z" id="h3n">0</b><span>Kept about anyone</span></div></div>
+<p class="gatesw"><button class="sw" id="gate" role="switch" aria-checked="true" aria-label="The Privie gate"></button><span id="gatet">The gate is on. Switch it off to see the usual way.</span></p>
+</div>
+<div class="acard glass" id="acard" aria-live="polite"></div>
+<p class="hint">Tap an associate</p>
+</section>
+
+<section class="sec" id="what"><div class="w">
+<div class="hd2"><div><p class="kick mono"><i></i>What Privie is</p><h2>An agent each. One brain. <span class="ser">Zero files.</span></h2></div>
+<p class="lead">Every store gets three things. An agent for every associate. A brain the agents plug into. And a gate at the door that keeps the who out of all of it.</p></div>
+<div class="three"><div class="glass"><b>1</b><h3>Agent per associate</h3><p>It reads the floor and gives the next move: help when someone wants it, space when they don't. It learns your store, not your shoppers.</p></div>
+<div class="glass"><b>1</b><h3>Store brain</h3><p>A privatized language model that knows your inventory, your last 30 days of prices, what's selling, your layout, your area and what's on in town. Your data only. Nothing is pooled with other stores.</p></div>
+<div class="glass"><b class="z">0</b><h3>Shopper files</h3><p>No names, no face prints, no profiles. The gate takes out who someone is before any agent reads the moment. There is nothing to keep, sell or lose.</p></div></div>
+</div></section>
+
+<section class="sec" id="how"><div class="w">
+<div class="hd2"><div><p class="kick mono"><i></i>How it works</p><h2>See. Strip. <span class="ser">Serve.</span></h2></div>
+<p class="lead">Every moment goes through the same gate. The agents only ever see what is left: the pace, the path and the reaction, never the person.</p></div>
+<ol class="how">
+<li class="step glass"><div><p class="n">01</p><h3>See</h3></div><p>A shopper walks up to the trail wall. The floor shows a lot more than you need.</p>
+<div class="bub">Dana Price, loyalty member, camera 3. In fast, checked the time twice. Held option 2 for 6 seconds.</div></li>
+<li class="step glass"><div><p class="n">02</p><h3>Strip</h3></div><p>The gate takes the who out first. Names, faces, cards and loyalty IDs never reach an agent.</p>
+<div class="bub"><span class="x" style="width:84px"></span>, <span class="x" style="width:112px"></span>, <span class="x" style="width:70px"></span>. <span class="k">In fast, checked the time twice. Held option 2 for 6 seconds.</span></div></li>
+<li class="step glass"><div><p class="n">03</p><h3>Serve</h3></div><p>The associate's agent, with the store brain behind it, gives the next move.</p>
+<div class="bub"><p class="rt"><i></i>Floor associate's agent</p><ol><li>Lead with option 2<span>Held 6s</span></li><li>Size 10 wide<span>4 in back</span></li><li>$139<span>Lowest in 30 days</span></li></ol></div></li></ol>
+</div></section>
+
+<section class="sec" id="agents"><div class="w">
+<div class="hd2"><div><p class="kick mono"><i></i>The agents</p><h2>Meet your <span class="ser">team.</span></h2></div>
+<p class="lead">One agent for every associate, all plugged into one store brain. Each card shows what the agent uses and what it never keeps. Every agent works for its associate and never grades them. Start with the floor. Add the rest when you need them.</p></div>
+<ol class="agents" id="ags"></ol>
+<div class="bbox glass"><div><h3>What the brain knows</h3><ul class="bk"><li>Inventory on hand</li><li>The back room and nearby stores</li><li>Prices over the last 30 days</li><li>Sales and sell through</li><li>Promotions and markdowns</li><li>Deliveries due</li><li>The layout and planogram</li><li>Foot traffic by hour</li><li>True conversion by department</li><li>Returns by item</li><li>Weather</li><li>Mall and local events</li></ul></div>
+<div><h3>What it never holds</h3><ul class="bk no"><li>Names</li><li>Faces or face prints</li><li>Shopper files</li><li>Phone or card numbers</li><li>Guesses about age, race, gender or health</li></ul></div></div>
+<p class="lead" style="margin-top:22px;font-size:14.5px">Tasks shown are samples.</p>
+</div></section>
+
+<section class="sec" id="never"><div class="w">
+<div class="hd2"><div><p class="kick mono"><i></i>Privacy</p><h2>Seven things Privie will <span class="ser">never</span> do.</h2></div>
+<p class="lead">Not in the fine print. Here, in big type, where your customers and your lawyers can both read it.</p></div>
+<ol class="nv"><li><b>01</b><span>Know who anyone is.</span></li><li><b>02</b><span>Keep, sell or share a face, a video or a file.</span></li><li><b>03</b><span>Guess anyone's age, race, gender or health.</span></li><li><b>04</b><span>Use a read to push a sale. <em>Help, or space. Never pressure.</em></span></li><li><b>05</b><span>Change a price because of who is looking.</span></li><li><b>06</b><span>Grade the associates. <em>Each agent works for its associate.</em></span></li><li><b>07</b><span>Read anyone in secret. <em>Signs go up at every door.</em></span></li></ol>
+</div></section>
+
+<section class="sec" id="retail"><div class="w">
+<div class="hd2"><div><p class="kick mono"><i></i>For retailers</p><h2>Built for every size of <span class="ser">store.</span></h2></div>
+<p class="lead">The same gate from the flagship to the corner shop. The difference is how big the floor is and which agents you start with.</p></div>
+<div class="rt_">
+<article class="glass"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 21V9l9-5 9 5v12M8 21v-7h8v7M3 21h18"/></svg></span><h3>Retail chains</h3><p>An agent for every associate and a brain for every store, on your private model, on premises or in your private cloud.</p><p class="s"><b>Start with</b>The door, floor and fitting room agents</p></article>
+<article class="glass"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 21V7l8-4 8 4v14M3 21h18M8 11h2M14 11h2M8 15h2M14 15h2M11 21v-3h2v3"/></svg></span><h3>Department stores</h3><p>Big floors, many teams. The brain knows every department and sends each moment to the associate who can help.</p><p class="s"><b>Start with</b>The floor agents and the store brain</p></article>
+<article class="glass"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 10h16l-1-5H5zM5 10v10h14V10M10 20v-5h4v5"/></svg></span><h3>Independent shops</h3><p>A small team that reads the floor like a big one. See your true conversion rate from the first day.</p><p class="s"><b>Start with</b>One agent per associate</p></article>
+</div>
+</div></section>
+
+<section class="cl" id="access"><div class="w">
+<div><h2>Your customers are not data. <span class="ser">They are customers.</span></h2><p>Privie is in development. Leave an email and we'll tell you when early access opens.</p></div>
+<form class="ea" id="ea" novalidate><label for="em">Work email</label><div class="rw"><input id="em" type="email" placeholder="you@yourstore.com" autocomplete="email"><button class="btn" type="submit">Get early access</button></div><p class="ok" id="ok" role="status"></p></form>
+</div></section>
+</main>
+
+<footer><div class="w"><a class="logo" href="#top" aria-label="Privie home"><svg class="pv" viewBox="0 0 2930 943.8" role="img" aria-label="Privie"><use href="#pvw"/></svg></a><span class="tl">The want, not the who.</span><span>© 2026 Privie. In development.</span></div></footer>
+
+<script src="store.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const ICON=k=>`<svg aria-hidden="true"><use href="#i-${k}"/></svg>`;
+const cv=$("#store"),hero=$(".hero"),card=$("#acard");
+const tog=[[0,true]];const pa=t=>{let v=true;for(const [a,b] of tog)if(a<=t)v=b;return v};
+const T0=36,start=performance.now();const now=()=>calm?44:T0+(performance.now()-start)/1000;
+const S=PrivieStore.make(cv,{since:T0-40,privacyAt:pa});
+const lay=()=>{const r=cv.getBoundingClientRect(),ph=innerWidth<900;S.size(r.width,r.height);S.opt.anchor=ph?[.5,.5]:[Math.min(.9,.81+Math.max(0,1440-r.width)/1440*.6),.56];S.opt.zoom=ph?1.5:1.0;S.opt.center=ph?[5.8,9.2]:[8,6.5]};
+lay();addEventListener("resize",()=>{lay();draw()});
+let vis=true;new IntersectionObserver(e=>{vis=e[0].isIntersecting},{threshold:0}).observe(cv);
+const fmt=n=>n.toLocaleString("en-US");
+const hud=t=>{const s=S.stats(t);$("#h1n").textContent=fmt(s.walked);$("#h2n").textContent=s.conv+"%";const k=$("#h3n");k.textContent=fmt(s.kept);k.style.color=s.kept?"#F2874A":""};
+const showCard=t=>{const i=S.sel;if(i<0){card.classList.remove("on");return}const c=S.card(i,t),p=S.screen()[i];if(!p)return;
+ card.innerHTML=`<div class="tp"><h3>${c.name}</h3><span class="st"><i></i>Live</span></div><p>Current task<span class="ob" style="display:block">${c.task}</span></p><div class="bar"><i style="width:${Math.round((c.busy?c.prog:.15+.7*((t*.13+i*.3)%1))*100)}%"></i></div><dl><div><dt>Uses</dt><dd>${c.uses}</dd></div><div><dt class="n">Never keeps</dt><dd>${c.never}</dd></div></dl>`;
+ const r=cv.getBoundingClientRect(),hr=hero.getBoundingClientRect();
+ if(innerWidth>=900){let x=p.x+24,y=p.y-40+(r.top-hr.top);if(x+290>r.width)x=p.x-304;card.style.left=x+"px";card.style.top=Math.max(80,y)+"px"}else{card.style.top=(r.top-hr.top+r.height-200)+"px";card.style.left=""}
+ card.classList.add("on")};
+let last=-1;
+function draw(){const t=now();S.draw(t);hud(t);if(S.sel>=0&&(t-last>.25||last<0)){showCard(t);last=t}}
+function loop(){if(vis)draw();requestAnimationFrame(loop)}
+document.fonts.ready.then(()=>{lay();draw();if(!calm)requestAnimationFrame(loop)});
+const pos=e=>{const r=cv.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]};
+cv.addEventListener("pointermove",e=>{const [x,y]=pos(e),h=S.hit(x,y);S.hover=h;cv.style.cursor=h>=0?"pointer":"default";if(calm)draw()});
+cv.addEventListener("pointerleave",()=>{S.hover=-1});
+cv.addEventListener("click",e=>{const [x,y]=pos(e),h=S.hit(x,y);S.sel=h===S.sel?-1:h;last=-1;showCard(now());if(calm)draw()});
+$("#gate").addEventListener("click",()=>{const b=$("#gate"),on=b.getAttribute("aria-checked")!=="true";b.setAttribute("aria-checked",on);tog.push([now(),on]);
+ $("#gatet").textContent=on?"The gate is on. Nothing about anyone gets kept.":"The gate is off. This is how most stores work. Watch the profiles pile up.";if(calm)draw()});
+const AG=PrivieStore.AG,ags=$("#ags");
+ags.innerHTML=AG.map((a,i)=>`<li class="ag glass"><div class="tp"><span class="ic">${ICON(a.k)}</span><span class="st"><i></i>Live</span></div><h3>${a.n}</h3><p class="lb">Current task</p><p class="ob">${a.tasks[0]}</p><div class="bar"><i style="width:${20+i*7}%"></i></div><dl><div><dt>Uses</dt><dd>${a.uses}</dd></div><div><dt class="n">Never keeps</dt><dd class="k">${a.never}</dd></div></dl></li>`).join("");
+if(!calm){let n=0;setInterval(()=>{n++;ags.querySelectorAll(".ag").forEach((li,i)=>{const b=li.querySelector(".bar i"),w=parseFloat(b.style.width),nw=w+8+((i*7+n*3)%9);if(nw>=100){b.style.transition="none";b.style.width="6%";const o=li.querySelector(".ob");o.style.opacity=0;setTimeout(()=>{o.textContent=AG[i].tasks[(Math.floor(n/3)+i)%AG[i].tasks.length];o.style.opacity=1},300)}else{b.style.transition="width .9s cubic-bezier(.2,.8,.2,1)";b.style.width=nw+"%"}})},900)}
+$("#ea").addEventListener("submit",e=>{e.preventDefault();const v=$("#em").value.trim();$("#ok").textContent=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)?"Thank you. This page is a preview, so nothing was sent or saved.":"Check the email address and try again."});
+}
+</script>
+</body>
+</html>
