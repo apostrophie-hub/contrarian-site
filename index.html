@@ -256,6 +256,8 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}legend{font-weight:600
 .ok{display:none;border:2px solid var(--red);padding:22px;background:#1b1917;margin-top:28px}.ok.on{display:grid;gap:10px}.ok h3{font-size:clamp(28px,3vw,40px)}
 .dark :focus-visible{outline-color:var(--paper)}
 @media(max-width:900px){.bgrid{grid-template-columns:1fr}}@media(max-width:560px){.two,.pk{grid-template-columns:1fr}}
+.pk.nd{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.gen{background:var(--red);color:var(--ink);padding:18px 20px}.gen b{display:block;font:400 clamp(28px,3vw,42px)/1 "Anton",sans-serif;text-transform:uppercase;overflow-wrap:anywhere}.gen p{margin:8px 0 0;font-weight:600}.gen a{color:inherit}
 </style>
 <section class="band dark" id="brief"><div class="wrap">
 <div class="sec lab"><span><svg viewBox="0 0 144 28" class="gr" aria-hidden="true" style="color:var(--paper)"><use href="#grain"/></svg>05 / Start</span><span>Two minutes, tops</span></div>
@@ -264,18 +266,27 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}legend{font-weight:600
 <p class="lede mute">Fill this in. A real person reads it and writes back to set up a time to talk. No account. No hard sell.</p>
 <p class="lede mute">Rather just email? <a href="mailto:jason@apostrophie.org">jason@apostrophie.org</a></p></div>
 <form id="f" novalidate>
+<div class="gen" id="gen" hidden><b id="gnm"></b><p>Your brand from the generator is attached to this brief. <a id="glk" target="_blank" rel="noopener">See it again</a></p></div>
 <div class="two"><label><span>Your name <b class="req" aria-hidden="true">*</b></span><input id="nm" name="nm" autocomplete="name" required></label>
 <label><span>Business name <b class="req" aria-hidden="true">*</b></span><input id="bz" name="bz" autocomplete="organization" required></label></div>
 <div class="two"><label><span>Your email <b class="req" aria-hidden="true">*</b></span><input id="em" name="em" type="email" autocomplete="email" inputmode="email" required></label>
 <label>Current website (if you have one)<input id="ur" name="ur" type="url" inputmode="url" placeholder="https://"></label></div>
 <label class="hp" aria-hidden="true">Company fax<input id="hp" name="company_fax" tabindex="-1" autocomplete="off"></label>
+<fieldset><legend>What do you need first?</legend><div class="pk nd">
+<label><input type="checkbox" name="nd" value="Website" checked><span>Website</span></label>
+<label><input type="checkbox" name="nd" value="Whole brand"><span>Whole brand</span></label>
+<label><input type="checkbox" name="nd" value="Packaging"><span>Packaging</span></label>
+<label><input type="checkbox" name="nd" value="Campaign"><span>Campaign</span></label>
+<label><input type="checkbox" name="nd" value="Something else"><span>Something else</span></label>
+</div></fieldset>
 <fieldset><legend>How far do you want to go?</legend><div class="pk">
 <label><input type="radio" name="pk" value="Build it: one project, start to launch" checked><span>Build it<small>One project, start to launch</small></span></label>
 <label><input type="radio" name="pk" value="Grow it: launch, then stay on"><span>Grow it<small>Launch, then we stay on</small></span></label>
 <label><input type="radio" name="pk" value="Not sure yet"><span>Not sure yet<small>Help me pick</small></span></label>
 </div></fieldset>
-<div class="two"><label>The site's main job<select id="gl" name="gl"><option>Get calls or inquiries</option><option>Take bookings</option><option>Sell products</option><option>Collect sign ups</option><option>Look legit when people search us</option><option>Launch something new</option></select></label>
-<label>When do you need it?<select id="dl" name="dl"><option>As soon as possible</option><option>In the next 3 months</option><option>More than 3 months out</option><option>Just exploring</option></select></label></div>
+<div class="two"><label id="glw">The site's main job<select id="gl" name="gl"><option>Get calls or inquiries</option><option>Take bookings</option><option>Sell products</option><option>Collect sign ups</option><option>Look legit when people search us</option><option>Launch something new</option></select></label>
+<label>When do you need it?<select id="dl" name="dl"><option>As soon as possible</option><option>In the next 3 months</option><option>More than 3 months out</option><option>Just exploring</option></select></label>
+<label>Budget range (if you know it)<select id="bu" name="bu"><option>Not sure yet</option><option>Under $2,000</option><option>$2,000 to $5,000</option><option>$5,000 to $10,000</option><option>More than $10,000</option></select></label></div>
 <label><span>What do you sell, and who buys it? <b class="req" aria-hidden="true">*</b></span><textarea id="nt" name="nt" required placeholder="We bake sourdough for the neighborhood and want preorders online."></textarea></label>
 <p class="err" id="er" role="alert"></p>
 <button class="btn" type="submit" id="sb"><i>→</i><span id="sbt">Send my brief</span></button>
@@ -395,6 +406,16 @@ if(matchMedia("(hover: none)").matches){const io=new IntersectionObserver(es=>{f
 /* ways to work buttons preselect the brief */
 for(const x of document.querySelectorAll("[data-pkg]"))x.addEventListener("click",()=>{document.querySelectorAll('input[name=pk]')[x.dataset.pkg==="grow"?1:0].checked=true});
 /* brief */
+/* a visitor from the brand generator brings the name, the answers and the brand. Everything is read as plain text, and the brand code has to look like one */
+let brand="";const MAKER="https://claude.ai/artifact/Sxiez4hMPXybkaX2Kd2LUs";
+const needs=()=>[...document.querySelectorAll("input[name=nd]")],jobs=()=>{document.getElementById("glw").hidden=!needs()[0].checked};
+{const q=new URLSearchParams(location.search),g=(k,n)=>(q.get(k)||"").replace(/\s+/g," ").trim().slice(0,n);
+if(q.get("from")==="generator"){const nm=g("bz",40),what=g("what",80),hate=g("hate",110),code=g("brand",2000),want=g("need",80).split(" "),K=["website","brand","packaging","campaign","other"];
+if(nm){document.getElementById("bz").value=nm;document.getElementById("gnm").textContent=nm;document.getElementById("gen").hidden=false}
+if(what)document.getElementById("nt").value="We are starting: "+what+"."+(hate?"\nTired of: "+hate+".":"")+"\nWho buys it: ";
+needs().forEach((x,i)=>{x.checked=want.includes(K[i])});
+const a=document.getElementById("glk");if(/^b-[a-z2-7]{20,1990}$/.test(code)){brand=MAKER+"#"+code;a.href=brand}else a.remove()}}
+needs().forEach(x=>x.addEventListener("change",jobs));jobs();
 /* ENDPOINT: the Google Apps Script web app URL. Empty means fall back to the email draft. */
 const ENDPOINT="";
 const f=document.getElementById("f"),out=document.getElementById("out"),ok=document.getElementById("ok"),pv=document.getElementById("pv"),ml=document.getElementById("ml"),er=document.getElementById("er"),sb=document.getElementById("sb"),sbt=document.getElementById("sbt");
@@ -405,12 +426,12 @@ f.addEventListener("submit",async e=>{e.preventDefault();const v=id=>document.ge
 const miss=[["nm","your name"],["bz","your business name"],["em","your email"],["nt","what you sell"]].filter(([id])=>!v(id));
 if(miss.length){er.textContent="Add "+miss.map(m=>m[1]).join(", ")+" and try again.";document.getElementById(miss[0][0]).focus();return}
 if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v("em"))){er.textContent="Check your email address and try again.";document.getElementById("em").focus();return}
-er.textContent="";const pk=f.querySelector("input[name=pk]:checked").value;
-body=`Hi Contrarian,\n\nName: ${v("nm")}\nEmail: ${v("em")}\nBusiness: ${v("bz")}\nLooking for: ${pk}\nMain job of the site: ${v("gl")}\nTiming: ${v("dl")}\nCurrent site: ${v("ur")||"None yet"}\n\nWhat we sell and who buys it:\n${v("nt")}\n`;
+er.textContent="";const pk=f.querySelector("input[name=pk]:checked").value,nd=needs().filter(x=>x.checked).map(x=>x.value).join(", ")||"Not said",site=needs()[0].checked;
+body=`Hi Contrarian,\n\nName: ${v("nm")}\nEmail: ${v("em")}\nBusiness: ${v("bz")}\nNeeds first: ${nd}\nLooking for: ${pk}\n${site?`Main job of the site: ${v("gl")}\n`:""}Timing: ${v("dl")}\nBudget: ${v("bu")}\nCurrent site: ${v("ur")||"None yet"}\n\nWhat we sell and who buys it:\n${v("nt")}\n${brand?`\nBrand from the generator:\n${brand}\n`:""}`;
 pv.textContent=body;ml.href="mailto:jason@apostrophie.org?subject="+encodeURIComponent("New brief: "+v("bz"))+"&body="+encodeURIComponent(body);
 if(!ENDPOINT){fallback();return}
 sb.disabled=true;sbt.textContent="Sending...";
-try{await fetch(ENDPOINT,{method:"POST",mode:"no-cors",body:new URLSearchParams({nm:v("nm"),em:v("em"),bz:v("bz"),pk,gl:v("gl"),dl:v("dl"),ur:v("ur"),nt:v("nt"),company_fax:v("hp"),src:location.href})});
+try{const r=await fetch(ENDPOINT,{method:"POST",body:new URLSearchParams({nm:v("nm"),em:v("em"),bz:v("bz"),nd,pk,gl:site?v("gl"):"",dl:v("dl"),bu:v("bu"),ur:v("ur"),nt:v("nt"),brand,company_fax:v("hp"),src:brand?"Brand generator":"Website"})}),j=await r.json();if(!j||j.ok!==true)throw new Error("not sent");
 f.hidden=true;ok.classList.add("on");ok.scrollIntoView({behavior:motion(),block:"nearest"})}
 catch(err){fallback()}
 finally{sb.disabled=false;sbt.textContent="Send my brief"}});
