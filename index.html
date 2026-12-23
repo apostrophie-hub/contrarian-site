@@ -414,10 +414,10 @@ if(q.get("from")==="generator"){const nm=g("bz",40),what=g("what",80),hate=g("ha
 if(nm){document.getElementById("bz").value=nm;document.getElementById("gnm").textContent=nm;document.getElementById("gen").hidden=false}
 if(what)document.getElementById("nt").value="We are starting: "+what+"."+(hate?"\nTired of: "+hate+".":"")+"\nWho buys it: ";
 needs().forEach((x,i)=>{x.checked=want.includes(K[i])});
-const a=document.getElementById("glk");if(/^b-[a-z2-7]{20,1990}$/.test(code)){brand=MAKER+"#"+code;a.href=brand}else a.remove()}}
+const a=document.getElementById("glk");if(/^b-[a-z2-7]{20,1990}$/.test(code)){brand=MAKER+"#"+code;a.href=brand}else a.parentNode.textContent="Your name and answers from the generator are filled in."}}
 needs().forEach(x=>x.addEventListener("change",jobs));jobs();
 /* ENDPOINT: the Google Apps Script web app URL. Empty means fall back to the email draft. */
-const ENDPOINT="";
+const ENDPOINT="https://script.google.com/macros/s/AKfycbwHY-mm82h0RzzjMv199z9R-Fy1RqQ269luoAYoPp5J1oMtNxbdRq5cMe3Ir0Vbi42_vQ/exec";
 const f=document.getElementById("f"),out=document.getElementById("out"),ok=document.getElementById("ok"),pv=document.getElementById("pv"),ml=document.getElementById("ml"),er=document.getElementById("er"),sb=document.getElementById("sb"),sbt=document.getElementById("sbt");
 const motion=()=>matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth";
 let body="";
